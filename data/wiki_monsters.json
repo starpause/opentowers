@@ -1,0 +1,7341 @@
+[
+ {
+  "index": 1,
+  "name": "Miniman Watcher",
+  "species": "humanoid",
+  "rarity": "common",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Iron Skin"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 798,
+   "def": 21,
+   "hp": 3150
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Miniman_Watcher",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 1
+  },
+  "growth": {
+   "atk": 36,
+   "def": 1,
+   "hp": 47
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 2,
+  "name": "Dwarf Soldier",
+  "species": "humanoid",
+  "rarity": "common",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Immune"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 599,
+   "def": 190,
+   "hp": 1980
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dwarf_Soldier",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 2
+  },
+  "growth": {
+   "atk": 27,
+   "def": 10,
+   "hp": 30
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 3,
+  "name": "Zombie",
+  "species": "undead",
+  "rarity": "common",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Regeneration"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": 331,
+   "def": 0,
+   "hp": 3600
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Zombie",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 3
+  },
+  "growth": {
+   "atk": 15,
+   "def": 0,
+   "hp": 54
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 4,
+  "name": "Skeleton",
+  "species": "undead",
+  "rarity": "common",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Critical"
+  ],
+  "leader_bonus": "Light Footsteps",
+  "base_stats": {
+   "atk": 992,
+   "def": 0,
+   "hp": 1600
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Skeleton",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 4
+  },
+  "growth": {
+   "atk": 45,
+   "def": 0,
+   "hp": 24
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 5,
+  "name": "Goblin",
+  "species": "wild beast",
+  "rarity": "uncommon",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Weak Point"
+  ],
+  "leader_bonus": "Light Footsteps",
+  "base_stats": {
+   "atk": 1304,
+   "def": 0,
+   "hp": 2875
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Goblin",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 59,
+   "def": 0,
+   "hp": 43
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 6,
+  "name": "Cobolt",
+  "species": "wild beast",
+  "rarity": "uncommon",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Weapon Guard"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 737,
+   "def": 202,
+   "hp": 3680
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Cobolt",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 33,
+   "def": 10,
+   "hp": 55
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 7,
+  "name": "Automaton",
+  "species": "immortal",
+  "rarity": "uncommon",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Disarm"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 903,
+   "def": 29,
+   "hp": 4180
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Automaton",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 41,
+   "def": 1,
+   "hp": 63
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 8,
+  "name": "Brownie",
+  "species": "spirit",
+  "rarity": "uncommon",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Regeneration"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 449,
+   "def": 0,
+   "hp": 4400
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Brownie",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 20,
+   "def": 0,
+   "hp": 66
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 9,
+  "name": "Fairy",
+  "species": "spirit",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Ignition",
+   "Taunt"
+  ],
+  "leader_bonus": "Intensify",
+  "base_stats": {
+   "atk": 798,
+   "def": 418,
+   "hp": 3168
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Fairy",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 9
+  },
+  "growth": {
+   "atk": 36,
+   "def": 21,
+   "hp": 48
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 10,
+  "name": "Alraune",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Charge",
+   "Interruption"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 1155,
+   "def": 48,
+   "hp": 5400
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Alraune",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 10
+  },
+  "growth": {
+   "atk": 52,
+   "def": 2,
+   "hp": 81
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 11,
+  "name": "Cavian",
+  "species": "wild beast",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Critical",
+   "Blocking"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 513,
+   "def": 0,
+   "hp": 10120
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Cavian",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 11
+  },
+  "growth": {
+   "atk": 23,
+   "def": 0,
+   "hp": 152
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 12,
+  "name": "Cupid",
+  "species": "immortal",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Regeneration",
+   "Critical"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 1045,
+   "def": 53,
+   "hp": 4500
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Cupid",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 12
+  },
+  "growth": {
+   "atk": 47,
+   "def": 3,
+   "hp": 68
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 13,
+  "name": "Fire Elemental",
+  "species": "spirit",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Soul",
+   "Fireball"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 1596,
+   "def": 0,
+   "hp": 2464
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Fire_Elemental",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 13
+  },
+  "growth": {
+   "atk": 72,
+   "def": 0,
+   "hp": 37
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 14,
+  "name": "Fire Drake",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Immune",
+   "Critical"
+  ],
+  "leader_bonus": "Aura of Counterattack",
+  "base_stats": {
+   "atk": 760,
+   "def": 380,
+   "hp": 4752
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Fire_Drake",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 14
+  },
+  "growth": {
+   "atk": 34,
+   "def": 19,
+   "hp": 71
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 15,
+  "name": "Cat Woman",
+  "species": "wild beast",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Dodge",
+   "Critical",
+   "Finish Move"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 1283,
+   "def": 71,
+   "hp": 5750
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Cat_Woman",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 15
+  },
+  "growth": {
+   "atk": 58,
+   "def": 4,
+   "hp": 86
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 16,
+  "name": "Imp",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Finish Move",
+   "Haste",
+   "Fireball"
+  ],
+  "leader_bonus": "Intensify",
+  "base_stats": {
+   "atk": 893,
+   "def": 475,
+   "hp": 4000
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Imp",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 16
+  },
+  "growth": {
+   "atk": 40,
+   "def": 24,
+   "hp": 60
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 17,
+  "name": "Water Elemental",
+  "species": "spirit",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Regeneration",
+   "Haste",
+   "Brandish"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 599,
+   "def": 0,
+   "hp": 8360
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Water_Elemental",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 17
+  },
+  "growth": {
+   "atk": 27,
+   "def": 0,
+   "hp": 125
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 18,
+  "name": "Poltergeist",
+  "species": "undead",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Dodge",
+   "Smash",
+   "Meteor"
+  ],
+  "leader_bonus": "Divine Protection",
+  "base_stats": {
+   "atk": 1890,
+   "def": 0,
+   "hp": 2400
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Poltergeist",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 18
+  },
+  "growth": {
+   "atk": 85,
+   "def": 0,
+   "hp": 36
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 19,
+  "name": "Pegasus",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Critical",
+   "Soul",
+   "Regeneration"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 665,
+   "def": 0,
+   "hp": 14400
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Pegasus",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 19
+  },
+  "growth": {
+   "atk": 30,
+   "def": 0,
+   "hp": 216
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 20,
+  "name": "Wizard",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Soul",
+   "Meteor",
+   "Fireball"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 1496,
+   "def": 105,
+   "hp": 6750
+  },
+  "tower": "Beginner's Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Wizard",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beginner's Tower",
+   "floor": 20
+  },
+  "growth": {
+   "atk": 67,
+   "def": 5,
+   "hp": 101
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 21,
+  "name": "Wood-Elf Ranger",
+  "species": "humanoid",
+  "rarity": "common",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Critical"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 798,
+   "def": 21,
+   "hp": 3150
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Wood-Elf_Ranger",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 1
+  },
+  "growth": {
+   "atk": 36,
+   "def": 1,
+   "hp": 47
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 22,
+  "name": "Dark Stalker",
+  "species": "undead",
+  "rarity": "common",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Contact Guard"
+  ],
+  "leader_bonus": "Safeguard",
+  "base_stats": {
+   "atk": 513,
+   "def": 228,
+   "hp": 1760
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dark_Stalker",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 6
+  },
+  "growth": {
+   "atk": 23,
+   "def": 11,
+   "hp": 26
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 23,
+  "name": "Blood Hunter",
+  "species": "undead",
+  "rarity": "common",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Life Steal"
+  ],
+  "leader_bonus": "Light Footsteps",
+  "base_stats": {
+   "atk": 992,
+   "def": 0,
+   "hp": 1600
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Blood_Hunter",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 8
+  },
+  "growth": {
+   "atk": 45,
+   "def": 0,
+   "hp": 24
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 24,
+  "name": "Orc",
+  "species": "wild beast",
+  "rarity": "common",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Iron Skin"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 397,
+   "def": 0,
+   "hp": 5175
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Orc",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 11
+  },
+  "growth": {
+   "atk": 18,
+   "def": 0,
+   "hp": 78
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 25,
+  "name": "Buddy Bear",
+  "species": "wild beast",
+  "rarity": "uncommon",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Iron Skin"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 462,
+   "def": 0,
+   "hp": 6325
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Buddy_Bear",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 21,
+   "def": 0,
+   "hp": 95
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 26,
+  "name": "Lesser Demon",
+  "species": "immortal",
+  "rarity": "uncommon",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Finish Move"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 998,
+   "def": 29,
+   "hp": 3800
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Lesser_Demon",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 45,
+   "def": 1,
+   "hp": 57
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 27,
+  "name": "Wood Golem",
+  "species": "immortal",
+  "rarity": "uncommon",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Interruption"
+  ],
+  "leader_bonus": "Guardian",
+  "base_stats": {
+   "atk": 618,
+   "def": 263,
+   "hp": 3200
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Wood_Golem",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 28,
+   "def": 13,
+   "hp": 48
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 28,
+  "name": "Earth Elemental",
+  "species": "spirit",
+  "rarity": "uncommon",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Inner Shock"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 1147,
+   "def": 0,
+   "hp": 2200
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Earth_Elemental",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 52,
+   "def": 0,
+   "hp": 33
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 29,
+  "name": "Wind Elemental",
+  "species": "spirit",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Weak Point",
+   "Critical"
+  ],
+  "leader_bonus": "Null Force",
+  "base_stats": {
+   "atk": 1596,
+   "def": 0,
+   "hp": 2464
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Wind_Elemental",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 31
+  },
+  "growth": {
+   "atk": 72,
+   "def": 0,
+   "hp": 37
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 30,
+  "name": "Fir Bolg",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Immune",
+   "Spiral"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 1045,
+   "def": 53,
+   "hp": 5400
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Fir_Bolg",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 36
+  },
+  "growth": {
+   "atk": 47,
+   "def": 3,
+   "hp": 81
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 31,
+  "name": "Thief",
+  "species": "humanoid",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Haste",
+   "Weak Point"
+  ],
+  "leader_bonus": "Wind Whisper",
+  "base_stats": {
+   "atk": 1596,
+   "def": 0,
+   "hp": 2772
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Thief",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 12
+  },
+  "growth": {
+   "atk": 72,
+   "def": 0,
+   "hp": 42
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 32,
+  "name": "Vampire Spawn",
+  "species": "undead",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Dodge",
+   "Blood Thirst"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 473,
+   "def": 0,
+   "hp": 6400
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Vampire_Spawn",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 10
+  },
+  "growth": {
+   "atk": 21,
+   "def": 0,
+   "hp": 96
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 33,
+  "name": "Angelic Soldier",
+  "species": "immortal",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Shield Bash",
+   "Interruption"
+  ],
+  "leader_bonus": "Light Guardian",
+  "base_stats": {
+   "atk": 760,
+   "def": 420,
+   "hp": 3600
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Angelic_Soldier",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 20
+  },
+  "growth": {
+   "atk": 34,
+   "def": 21,
+   "hp": 54
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 34,
+  "name": "White Dragon",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Finish Move",
+   "Regeneration"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 525,
+   "def": 0,
+   "hp": 9600
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/White_Dragon",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 30
+  },
+  "growth": {
+   "atk": 24,
+   "def": 0,
+   "hp": 144
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 35,
+  "name": "Dark-Elf Mage",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Copycat",
+   "Fireball",
+   "Soul"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 2205,
+   "def": 0,
+   "hp": 2700
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dark-Elf_Mage",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 18
+  },
+  "growth": {
+   "atk": 99,
+   "def": 0,
+   "hp": 40
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 36,
+  "name": "Werefox",
+  "species": "wild beast",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Dodge",
+   "Provoke",
+   "Blood Thirst"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 616,
+   "def": 0,
+   "hp": 12018
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Werefox",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 27
+  },
+  "growth": {
+   "atk": 28,
+   "def": 0,
+   "hp": 180
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 37,
+  "name": "Harpie",
+  "species": "ancient",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Critical",
+   "Smash",
+   "Strong Recovery"
+  ],
+  "leader_bonus": "Outstanding Defense",
+  "base_stats": {
+   "atk": 1188,
+   "def": 76,
+   "hp": 6600
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Harpie",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 38
+  },
+  "growth": {
+   "atk": 53,
+   "def": 4,
+   "hp": 99
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 38,
+  "name": "Little Archon",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Critical",
+   "Regeneration",
+   "Soul"
+  ],
+  "leader_bonus": "Light Boost",
+  "base_stats": {
+   "atk": 808,
+   "def": 525,
+   "hp": 4000
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Little_Archon",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 28
+  },
+  "growth": {
+   "atk": 36,
+   "def": 26,
+   "hp": 60
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 39,
+  "name": "Red Cap",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Fury",
+   "Soul",
+   "Dodge"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 2756,
+   "def": 0,
+   "hp": 2800
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Red_Cap",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 39
+  },
+  "growth": {
+   "atk": 124,
+   "def": 0,
+   "hp": 42
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 40,
+  "name": "Wight",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Dodge",
+   "Soul",
+   "Life Steal"
+  ],
+  "leader_bonus": "Undead's Will",
+  "base_stats": {
+   "atk": 855,
+   "def": 741,
+   "hp": 3960
+  },
+  "tower": "Silent Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Wight",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Silent Tower",
+   "floor": 40
+  },
+  "growth": {
+   "atk": 38,
+   "def": 37,
+   "hp": 59
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 41,
+  "name": "Dwarf Knight",
+  "species": "humanoid",
+  "rarity": "common",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Charge"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 349,
+   "def": 0,
+   "hp": 4050
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dwarf_Knight",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 3
+  },
+  "growth": {
+   "atk": 16,
+   "def": 0,
+   "hp": 61
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 42,
+  "name": "D. Dwarf Guardian",
+  "species": "humanoid",
+  "rarity": "common",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Shield Bash"
+  ],
+  "leader_bonus": "Sacrifice",
+  "base_stats": {
+   "atk": 662,
+   "def": 190,
+   "hp": 1800
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/D._Dwarf_Guardian",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 6
+  },
+  "growth": {
+   "atk": 30,
+   "def": 10,
+   "hp": 27
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 43,
+  "name": "Ghoul",
+  "species": "undead",
+  "rarity": "common",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Void"
+  ],
+  "leader_bonus": "War Cry",
+  "base_stats": {
+   "atk": 992,
+   "def": 0,
+   "hp": 1600
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Ghoul",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 8
+  },
+  "growth": {
+   "atk": 45,
+   "def": 0,
+   "hp": 24
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 44,
+  "name": "Skeleton Warrior",
+  "species": "undead",
+  "rarity": "common",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Critical"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 331,
+   "def": 0,
+   "hp": 3600
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Skeleton_Warrior",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 11
+  },
+  "growth": {
+   "atk": 15,
+   "def": 0,
+   "hp": 54
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 45,
+  "name": "Siren",
+  "species": "wild beast",
+  "rarity": "uncommon",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Taunt"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 510,
+   "def": 0,
+   "hp": 6325
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Siren",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 23,
+   "def": 0,
+   "hp": 95
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 46,
+  "name": "Werewolf",
+  "species": "wild beast",
+  "rarity": "uncommon",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Charge"
+  ],
+  "leader_bonus": "Aura of Fury",
+  "base_stats": {
+   "atk": 1180,
+   "def": 0,
+   "hp": 3163
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Werewolf",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 53,
+   "def": 0,
+   "hp": 47
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 47,
+  "name": "Clockwork Soldier",
+  "species": "immortal",
+  "rarity": "uncommon",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Weapon Guard"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 618,
+   "def": 238,
+   "hp": 3520
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Clockwork_Soldier",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 28,
+   "def": 12,
+   "hp": 53
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 48,
+  "name": "Gnome",
+  "species": "spirit",
+  "rarity": "uncommon",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Taunt"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 948,
+   "def": 35,
+   "hp": 3040
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Gnome",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 43,
+   "def": 2,
+   "hp": 46
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 49,
+  "name": "Hill Giant",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Iron Skin",
+   "Smash"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 525,
+   "def": 0,
+   "hp": 9600
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Hill_Giant",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 29
+  },
+  "growth": {
+   "atk": 24,
+   "def": 0,
+   "hp": 144
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 50,
+  "name": "Griffon",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Critical",
+   "Recovery"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 1045,
+   "def": 48,
+   "hp": 5940
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Griffon",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 38
+  },
+  "growth": {
+   "atk": 47,
+   "def": 2,
+   "hp": 89
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 51,
+  "name": "Monk",
+  "species": "humanoid",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Dodge",
+   "Haste"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 1596,
+   "def": 0,
+   "hp": 2520
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Monk",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 5
+  },
+  "growth": {
+   "atk": 72,
+   "def": 0,
+   "hp": 38
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 52,
+  "name": "Agathion",
+  "species": "immortal",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Recovery",
+   "Ignition"
+  ],
+  "leader_bonus": "Power Source",
+  "base_stats": {
+   "atk": 1045,
+   "def": 53,
+   "hp": 4500
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Agathion",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 15
+  },
+  "growth": {
+   "atk": 47,
+   "def": 3,
+   "hp": 68
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 53,
+  "name": "Light Elemental",
+  "species": "spirit",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Critical",
+   "Contact Guard"
+  ],
+  "leader_bonus": "Null Guardian",
+  "base_stats": {
+   "atk": 798,
+   "def": 418,
+   "hp": 3168
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Light_Elemental",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 25
+  },
+  "growth": {
+   "atk": 36,
+   "def": 21,
+   "hp": 48
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 54,
+  "name": "Green Dragon",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Interruption",
+   "Intimidate"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": 525,
+   "def": 0,
+   "hp": 9600
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Green_Dragon",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 35
+  },
+  "growth": {
+   "atk": 24,
+   "def": 0,
+   "hp": 144
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 55,
+  "name": "Mermaid",
+  "species": "wild beast",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Critical",
+   "Recovery",
+   "Copycat"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 1283,
+   "def": 71,
+   "hp": 5750
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Mermaid",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 17
+  },
+  "growth": {
+   "atk": 58,
+   "def": 4,
+   "hp": 86
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 56,
+  "name": "Shadow Elemental",
+  "species": "spirit",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Mind Twist",
+   "Ignition",
+   "Meteor"
+  ],
+  "leader_bonus": "Null Guardian",
+  "base_stats": {
+   "atk": 848,
+   "def": 523,
+   "hp": 3520
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Shadow_Elemental",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 27
+  },
+  "growth": {
+   "atk": 38,
+   "def": 26,
+   "hp": 53
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 57,
+  "name": "Empousa",
+  "species": "ancient",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Charge",
+   "Metamorphosis",
+   "Penetration"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 570,
+   "def": 0,
+   "hp": 12540
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Empousa",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 37
+  },
+  "growth": {
+   "atk": 26,
+   "def": 0,
+   "hp": 188
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 58,
+  "name": "Witch",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Ignition",
+   "Fireball",
+   "Meteor"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 1995,
+   "def": 0,
+   "hp": 2970
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Witch",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 26
+  },
+  "growth": {
+   "atk": 90,
+   "def": 0,
+   "hp": 45
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 59,
+  "name": "Mummy",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Life Steal",
+   "Mind Twist",
+   "Blood Thirst"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 1283,
+   "def": 114,
+   "hp": 6600
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Mummy",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 59
+  },
+  "growth": {
+   "atk": 58,
+   "def": 6,
+   "hp": 99
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 60,
+  "name": "Fallen Angel",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Critical",
+   "Fury",
+   "Soul"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 2625,
+   "def": 0,
+   "hp": 3500
+  },
+  "tower": "Corrupt Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Fallen_Angel",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Corrupt Tower",
+   "floor": 60
+  },
+  "growth": {
+   "atk": 118,
+   "def": 0,
+   "hp": 52
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 61,
+  "name": "Wood-Elf Druid",
+  "species": "humanoid",
+  "rarity": "common",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Recovery"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 798,
+   "def": 19,
+   "hp": 3465
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Wood-Elf_Druid",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 2
+  },
+  "growth": {
+   "atk": 36,
+   "def": 1,
+   "hp": 52
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 62,
+  "name": "Dread Merchant",
+  "species": "undead",
+  "rarity": "common",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Death Stalker"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 898,
+   "def": 0,
+   "hp": 1760
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dread_Merchant",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 9
+  },
+  "growth": {
+   "atk": 40,
+   "def": 0,
+   "hp": 26
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 63,
+  "name": "Watery Ghost",
+  "species": "undead",
+  "rarity": "common",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Provoke"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 756,
+   "def": 23,
+   "hp": 2800
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Watery_Ghost",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 17
+  },
+  "growth": {
+   "atk": 34,
+   "def": 1,
+   "hp": 42
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 64,
+  "name": "Scorpioner",
+  "species": "wild beast",
+  "rarity": "common",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Rough Skin"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 616,
+   "def": 162,
+   "hp": 2530
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Scorpioner",
+  "max_levels": [
+   20,
+   35,
+   50
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 24
+  },
+  "growth": {
+   "atk": 28,
+   "def": 8,
+   "hp": 38
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 65,
+  "name": "Lizard Man",
+  "species": "wild beast",
+  "rarity": "uncommon",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Fatal Blow"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 1180,
+   "def": 0,
+   "hp": 3163
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Lizard_Man",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 53,
+   "def": 0,
+   "hp": 47
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 66,
+  "name": "Ogre",
+  "species": "wild beast",
+  "rarity": "uncommon",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Contact Guard"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": 510,
+   "def": 0,
+   "hp": 6325
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Ogre",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 23,
+   "def": 0,
+   "hp": 95
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 67,
+  "name": "Melting Fiend",
+  "species": "immortal",
+  "rarity": "uncommon",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Acid Jelly"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 998,
+   "def": 29,
+   "hp": 3800
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Melting_Fiend",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 45,
+   "def": 1,
+   "hp": 57
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 68,
+  "name": "Satyrus",
+  "species": "spirit",
+  "rarity": "uncommon",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Interruption"
+  ],
+  "leader_bonus": "Flexible Move",
+  "base_stats": {
+   "atk": 648,
+   "def": 261,
+   "hp": 2816
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Satyrus",
+  "max_levels": [
+   30,
+   50,
+   70
+  ],
+  "growth": {
+   "atk": 29,
+   "def": 13,
+   "hp": 42
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 69,
+  "name": "Spriggan",
+  "species": "spirit",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Fake Play",
+   "Copycat"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 1213,
+   "def": 52,
+   "hp": 3600
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Spriggan",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 54
+  },
+  "growth": {
+   "atk": 55,
+   "def": 3,
+   "hp": 54
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 70,
+  "name": "Fire Giant",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Contact Guard",
+   "Fireball"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": 475,
+   "def": 0,
+   "hp": 10560
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Fire_Giant",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 63
+  },
+  "growth": {
+   "atk": 21,
+   "def": 0,
+   "hp": 158
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 71,
+  "name": "Ninja",
+  "species": "humanoid",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Fatal Blow",
+   "Weak Point"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 1596,
+   "def": 0,
+   "hp": 2520
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Ninja",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 5
+  },
+  "growth": {
+   "atk": 72,
+   "def": 0,
+   "hp": 38
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 72,
+  "name": "Iron Maid",
+  "species": "immortal",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Weapon Guard",
+   "Disarm"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 760,
+   "def": 380,
+   "hp": 3960
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Iron_Maid",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 15
+  },
+  "growth": {
+   "atk": 34,
+   "def": 19,
+   "hp": 59
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 73,
+  "name": "Salamander",
+  "species": "spirit",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Ignition",
+   "Soul"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 1596,
+   "def": 0,
+   "hp": 2240
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Salamander",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 25
+  },
+  "growth": {
+   "atk": 72,
+   "def": 0,
+   "hp": 34
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 74,
+  "name": "Black Dragon",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Immune",
+   "Finish Move"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 840,
+   "def": 380,
+   "hp": 4320
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Black_Dragon",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 35
+  },
+  "growth": {
+   "atk": 38,
+   "def": 19,
+   "hp": 65
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 75,
+  "name": "Half-Elf Assassin",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Dodge",
+   "Penetration",
+   "Fatal Blow"
+  ],
+  "leader_bonus": "Light Footsteps",
+  "base_stats": {
+   "atk": 1995,
+   "def": 0,
+   "hp": 2970
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Half-Elf_Assassin",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 45
+  },
+  "growth": {
+   "atk": 90,
+   "def": 0,
+   "hp": 45
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 76,
+  "name": "Zombie Lady",
+  "species": "undead",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Life Steal",
+   "Regeneration",
+   "Blood Thirst"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 567,
+   "def": 0,
+   "hp": 7600
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Zombie_Lady",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 55
+  },
+  "growth": {
+   "atk": 26,
+   "def": 0,
+   "hp": 114
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 77,
+  "name": "Sword Angel",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Smash",
+   "Fatal Blow",
+   "Strong Recovery"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 1188,
+   "def": 84,
+   "hp": 5000
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Sword_Angel",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 65
+  },
+  "growth": {
+   "atk": 53,
+   "def": 4,
+   "hp": 75
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 78,
+  "name": "Centaurus",
+  "species": "wild beast",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Charge",
+   "Provoke",
+   "Recovery"
+  ],
+  "leader_bonus": "Light Guardian",
+  "base_stats": {
+   "atk": 872,
+   "def": 446,
+   "hp": 4600
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Centaurus",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 75
+  },
+  "growth": {
+   "atk": 39,
+   "def": 22,
+   "hp": 69
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 79,
+  "name": "Andro Sphinx",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Finish Move",
+   "Intimidate",
+   "Blocking"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 665,
+   "def": 0,
+   "hp": 14400
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Andro_Sphinx",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 79
+  },
+  "growth": {
+   "atk": 30,
+   "def": 0,
+   "hp": 216
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 80,
+  "name": "Dryad",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Soul",
+   "Shield Bash",
+   "Regeneration"
+  ],
+  "leader_bonus": "Safeguard",
+  "base_stats": {
+   "atk": 998,
+   "def": 679,
+   "hp": 3960
+  },
+  "tower": "Green Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dryad",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Green Tower",
+   "floor": 80
+  },
+  "growth": {
+   "atk": 45,
+   "def": 34,
+   "hp": 59
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 81,
+  "name": "D. Dwarf Golfer",
+  "species": "humanoid",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Penetration",
+   "Copycat"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 2646,
+   "def": 0,
+   "hp": 3780
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/D._Dwarf_Golfer",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Sports Tower3",
+   "floor": 1
+  },
+  "growth": {
+   "atk": 119,
+   "def": 0,
+   "hp": 57
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 82,
+  "name": "Cheerleader",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Strong Recovery",
+   "Fake Play",
+   "Smash"
+  ],
+  "leader_bonus": "Power Source",
+  "base_stats": {
+   "atk": 2244,
+   "def": 143,
+   "hp": 11138
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Cheerleader",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 101,
+   "def": 7,
+   "hp": 167
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 83,
+  "name": "Wraith",
+  "species": "undead",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Smash",
+   "Intimidate"
+  ],
+  "leader_bonus": "Null Force",
+  "base_stats": {
+   "atk": 1026,
+   "def": 684,
+   "hp": 4752
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Wraith",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Sports Tower3",
+   "floor": 2
+  },
+  "growth": {
+   "atk": 46,
+   "def": 34,
+   "hp": 71
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 84,
+  "name": "Guardian Spirit",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Meteor",
+   "Contact Guard",
+   "Interruption"
+  ],
+  "leader_bonus": "Sacrifice",
+  "base_stats": {
+   "atk": 1283,
+   "def": 1229,
+   "hp": 5400
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Guardian_Spirit",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 58,
+   "def": 61,
+   "hp": 81
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 85,
+  "name": "Werehawk",
+  "species": "wild beast",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Smash",
+   "Dodge"
+  ],
+  "leader_bonus": "Power Source",
+  "base_stats": {
+   "atk": 770,
+   "def": 0,
+   "hp": 13800
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Werehawk",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 35,
+   "def": 0,
+   "hp": 207
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 86,
+  "name": "Black Widow",
+  "species": "wild_beast",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Haste",
+   "Penetration",
+   "Smash"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 2552,
+   "def": 121,
+   "hp": 12938
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Black_Widow",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 115,
+   "def": 6,
+   "hp": 194
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 87,
+  "name": "Greater Demon",
+  "species": "immortal",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Copycat",
+   "Weak Point"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 2520,
+   "def": 0,
+   "hp": 4200
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Greater_Demon",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Sports Tower3",
+   "floor": 4
+  },
+  "growth": {
+   "atk": 113,
+   "def": 0,
+   "hp": 63
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 88,
+  "name": "Half Golem",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Interruption",
+   "Charge",
+   "Blocking"
+  ],
+  "leader_bonus": "Safeguard",
+  "base_stats": {
+   "atk": 998,
+   "def": 0,
+   "hp": 19800
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Half_Golem",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 45,
+   "def": 0,
+   "hp": 297
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 89,
+  "name": "Dao",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Weak Point",
+   "Regeneration",
+   "Critical"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 1047,
+   "def": 0,
+   "hp": 14400
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dao",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 47,
+   "def": 0,
+   "hp": 216
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 90,
+  "name": "Wendigo",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Contact Guard",
+   "Weapon Guard",
+   "Soul"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 1575,
+   "def": 926,
+   "hp": 8100
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Wendigo",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 71,
+   "def": 46,
+   "hp": 122
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 91,
+  "name": "Sniper",
+  "species": "humanoid",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Critical",
+   "Weak Point"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 2394,
+   "def": 0,
+   "hp": 4158
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Sniper",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Military Tower",
+   "floor": 1
+  },
+  "growth": {
+   "atk": 108,
+   "def": 0,
+   "hp": 62
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 92,
+  "name": "Elf Commander",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Intimidate",
+   "Mind Twist",
+   "Life Steal"
+  ],
+  "leader_bonus": "Power Source",
+  "base_stats": {
+   "atk": 2244,
+   "def": 158,
+   "hp": 10125
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Elf_Commander",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 101,
+   "def": 8,
+   "hp": 152
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 93,
+  "name": "Domovoi",
+  "species": "undead",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Regeneration",
+   "Weapon Guard"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 1026,
+   "def": 758,
+   "hp": 4320
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Domovoi",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 46,
+   "def": 38,
+   "hp": 65
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 94,
+  "name": "Ocean Horror",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Metamorphosis",
+   "Finish Move",
+   "Regeneration"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 992,
+   "def": 0,
+   "hp": 14400
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Ocean_Horror",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 45,
+   "def": 0,
+   "hp": 216
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 95,
+  "name": "Man Scorpion",
+  "species": "wild beast",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Smash",
+   "Fury"
+  ],
+  "leader_bonus": "War Cry",
+  "base_stats": {
+   "atk": 1361,
+   "def": 485,
+   "hp": 6210
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Man_Scorpion",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Military Tower",
+   "floor": 3
+  },
+  "growth": {
+   "atk": 61,
+   "def": 24,
+   "hp": 93
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 96,
+  "name": "Bagheera",
+  "species": "wild beast",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Fury",
+   "Haste",
+   "Critical"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 3848,
+   "def": 0,
+   "hp": 6641
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Bagheera",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 173,
+   "def": 0,
+   "hp": 100
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 97,
+  "name": "Flesh Golem",
+  "species": "immortal",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Strong Recovery",
+   "Metamorphosis"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 1568,
+   "def": 71,
+   "hp": 7425
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Flesh_Golem",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Military Tower",
+   "floor": 4
+  },
+  "growth": {
+   "atk": 71,
+   "def": 4,
+   "hp": 111
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 98,
+  "name": "Dominion",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Interruption",
+   "Shield Bash",
+   "Contact Guard"
+  ],
+  "leader_bonus": "Divine Protection",
+  "base_stats": {
+   "atk": 1425,
+   "def": 1024,
+   "hp": 6750
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dominion",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 64,
+   "def": 51,
+   "hp": 101
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 99,
+  "name": "Ifrit",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Fireball",
+   "Fatal Blow",
+   "Fury"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 4134,
+   "def": 0,
+   "hp": 4200
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Ifrit",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 186,
+   "def": 0,
+   "hp": 63
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 100,
+  "name": "Coastal Giant",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Brandish",
+   "Blocking",
+   "Finish Move"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 998,
+   "def": 0,
+   "hp": 23760
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Coastal_Giant",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 45,
+   "def": 0,
+   "hp": 356
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 101,
+  "name": "Sea-Elf Herald",
+  "species": "humanoid",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Dodge",
+   "Haste"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 1646,
+   "def": 79,
+   "hp": 6075
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Sea-Elf_Herald",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Bikini Tower",
+   "floor": 1
+  },
+  "growth": {
+   "atk": 74,
+   "def": 4,
+   "hp": 91
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 102,
+  "name": "Dreadnaught",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Critical",
+   "Smash",
+   "Fireball"
+  ],
+  "leader_bonus": "War Cry",
+  "base_stats": {
+   "atk": 4134,
+   "def": 0,
+   "hp": 4725
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dreadnaught",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 186,
+   "def": 0,
+   "hp": 71
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 103,
+  "name": "Fifolet",
+  "species": "undead",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Regeneration",
+   "Taunt"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 1134,
+   "def": 684,
+   "hp": 4320
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Fifolet",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Bikini Tower",
+   "floor": 2
+  },
+  "growth": {
+   "atk": 51,
+   "def": 34,
+   "hp": 65
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 104,
+  "name": "Night Shade",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Immune",
+   "Weapon Guard",
+   "Regeneration"
+  ],
+  "leader_bonus": "Undead's Will",
+  "base_stats": {
+   "atk": 1283,
+   "def": 1112,
+   "hp": 5940
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Night_Shade",
+  "growth": {
+   "atk": 58,
+   "def": 56,
+   "hp": 89
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 105,
+  "name": "Aka Oni",
+  "species": "wild beast",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Charge",
+   "Brandish"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 770,
+   "def": 0,
+   "hp": 15180
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Aka_Oni",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 35,
+   "def": 0,
+   "hp": 228
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 106,
+  "name": "Holsteiner",
+  "species": "wild beast",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Life Steal",
+   "Mind Twist",
+   "Meteor"
+  ],
+  "leader_bonus": "Power Source",
+  "base_stats": {
+   "atk": 2309,
+   "def": 134,
+   "hp": 12938
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Holsteiner",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 104,
+   "def": 7,
+   "hp": 194
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 107,
+  "name": "Arch Angel",
+  "species": "immortal",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Regeneration",
+   "Contact Guard"
+  ],
+  "leader_bonus": "Safeguard",
+  "base_stats": {
+   "atk": 1140,
+   "def": 630,
+   "hp": 5400
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Arch_Angel",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 51,
+   "def": 32,
+   "hp": 81
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 108,
+  "name": "Astaroth",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Fireball",
+   "Smash",
+   "Dodge"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 3938,
+   "def": 0,
+   "hp": 5250
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Astaroth",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 177,
+   "def": 0,
+   "hp": 79
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 109,
+  "name": "Marid",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Inner Shock",
+   "Smash",
+   "Fury"
+  ],
+  "leader_bonus": "War Cry",
+  "base_stats": {
+   "atk": 1047,
+   "def": 0,
+   "hp": 15840
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Marid",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 47,
+   "def": 0,
+   "hp": 238
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 110,
+  "name": "Draconian",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Fireball",
+   "Meteor",
+   "Soul"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 3563,
+   "def": 0,
+   "hp": 6300
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Draconian",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 160,
+   "def": 0,
+   "hp": 94
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 111,
+  "name": "Miniman Waitress",
+  "species": "humanoid",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Weak Point",
+   "Critical"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": 1646,
+   "def": 79,
+   "hp": 6075
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Miniman_Waitress",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Uniform Tower",
+   "floor": 1
+  },
+  "growth": {
+   "atk": 74,
+   "def": 4,
+   "hp": 91
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 112,
+  "name": "Dark Elf Nurse",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Recovery",
+   "Weak Point",
+   "Finish Move"
+  ],
+  "leader_bonus": "Power Source",
+  "base_stats": {
+   "atk": 4134,
+   "def": 0,
+   "hp": 4725
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dark_Elf_Nurse",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 186,
+   "def": 0,
+   "hp": 71
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 113,
+  "name": "Hungry Ghost",
+  "species": "undead",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Iron Skin",
+   "Finish Move"
+  ],
+  "leader_bonus": "Undead's Will",
+  "base_stats": {
+   "atk": 2268,
+   "def": 0,
+   "hp": 3360
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Hungry_Ghost",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Uniform Tower",
+   "floor": 2
+  },
+  "growth": {
+   "atk": 102,
+   "def": 0,
+   "hp": 50
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 114,
+  "name": "Crypt Walker",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Haste",
+   "Copycat",
+   "Fake Play"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 1283,
+   "def": 1112,
+   "hp": 5940
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Crypt_Walker",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 58,
+   "def": 56,
+   "hp": 89
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 115,
+  "name": "Blue Devil",
+  "species": "wild beast",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Charge",
+   "Brandish"
+  ],
+  "leader_bonus": "Intensify",
+  "base_stats": {
+   "atk": 770,
+   "def": 0,
+   "hp": 15180
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Blue_Devil",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 35,
+   "def": 0,
+   "hp": 228
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 116,
+  "name": "Orcana",
+  "species": "wild_beast",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Interruption",
+   "Fury",
+   "Critical"
+  ],
+  "leader_bonus": "Guardian",
+  "base_stats": {
+   "atk": 2309,
+   "def": 134,
+   "hp": 12938
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Orcana",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 104,
+   "def": 7,
+   "hp": 194
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 117,
+  "name": "Principalities",
+  "species": "immortal",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Haste",
+   "Penetration"
+  ],
+  "leader_bonus": "Divine Protection",
+  "base_stats": {
+   "atk": 713,
+   "def": 0,
+   "hp": 12000
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Principalities",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 32,
+   "def": 0,
+   "hp": 180
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 118,
+  "name": "Mara",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Smash",
+   "Charge",
+   "Fury"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 1103,
+   "def": 0,
+   "hp": 18000
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Mara",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 50,
+   "def": 0,
+   "hp": 270
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 119,
+  "name": "Genie",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Intimidate",
+   "Strong Recovery",
+   "Interruption"
+  ],
+  "leader_bonus": "Wind Whisper",
+  "base_stats": {
+   "atk": 1496,
+   "def": 1019,
+   "hp": 5940
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Genie",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 67,
+   "def": 51,
+   "hp": 89
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 120,
+  "name": "Cloud Giant",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Brandish",
+   "Headshot",
+   "Fury"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 3563,
+   "def": 0,
+   "hp": 6300
+  },
+  "tower": "Special Theme Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Cloud_Giant",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 160,
+   "def": 0,
+   "hp": 94
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 121,
+  "name": "Blade Witch",
+  "species": "humanoid",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Haste",
+   "Smash"
+  ],
+  "leader_bonus": "Aura of Fury",
+  "base_stats": {
+   "atk": 1455,
+   "def": 57,
+   "hp": 4860
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Blade_Witch",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Pinnacle of Evolution (Humanoid)",
+   "floor": 10
+  },
+  "growth": {
+   "atk": 65,
+   "def": 3,
+   "hp": 73
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 122,
+  "name": "Einherjar",
+  "species": "undead",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Weak Point",
+   "Smash"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 1642,
+   "def": 0,
+   "hp": 2688
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Einherjar",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Lethe of the Dead (Undead)",
+   "floor": 10
+  },
+  "growth": {
+   "atk": 74,
+   "def": 0,
+   "hp": 40
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 123,
+  "name": "Wild Lamia",
+  "species": "wild beast",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Inner Shock",
+   "Mind Attack"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 1354,
+   "def": 48,
+   "hp": 6831
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Wild_Lamia",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beast Oblivion (Wild Beast)",
+   "floor": 10
+  },
+  "growth": {
+   "atk": 61,
+   "def": 2,
+   "hp": 102
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 124,
+  "name": "Alp",
+  "species": "immortal",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Copycat",
+   "Meteor"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Alp",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "(Immortal) Eternal Blessing",
+   "floor": 10
+  }
+ },
+ {
+  "index": 125,
+  "name": "Pixie",
+  "species": "spirit",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Soul",
+   "Dodge"
+  ],
+  "leader_bonus": "Light Force",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Pixie",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Festival of the Spirits (Spirit)",
+   "floor": 10
+  }
+ },
+ {
+  "index": 126,
+  "name": "Swan Maiden",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Interruption",
+   "Critical"
+  ],
+  "leader_bonus": "Sacrifice",
+  "base_stats": {
+   "atk": 1254,
+   "def": 63,
+   "hp": 6480
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Swan_Maiden",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Ancient Ruins (Ancient)",
+   "floor": 10
+  },
+  "growth": {
+   "atk": 56,
+   "def": 3,
+   "hp": 97
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 127,
+  "name": "Elf Fighter",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Weak Point",
+   "Fury",
+   "Fatal Blow"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 2394,
+   "def": 0,
+   "hp": 3240
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Elf_Fighter",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 108,
+   "def": 0,
+   "hp": 49
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 128,
+  "name": "Scarecrow",
+  "species": "undead",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Weak Point",
+   "Critical",
+   "Mind Attack"
+  ],
+  "leader_bonus": "Null Force",
+  "base_stats": {
+   "atk": 2052,
+   "def": 0,
+   "hp": 3168
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Scarecrow",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Lethe of the Dead (Undead)",
+   "floor": 20
+  },
+  "growth": {
+   "atk": 92,
+   "def": 0,
+   "hp": 48
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 129,
+  "name": "Bugbear",
+  "species": "wild beast",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Iron Skin",
+   "Finish Move",
+   "Regeneration"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 816,
+   "def": 0,
+   "hp": 13110
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Bugbear",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beast Oblivion (Wild Beast)",
+   "floor": 20
+  },
+  "growth": {
+   "atk": 37,
+   "def": 0,
+   "hp": 197
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 130,
+  "name": "Aeon",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Fake Play",
+   "Penetration",
+   "Shield Bash"
+  ],
+  "leader_bonus": "Disarm",
+  "base_stats": {
+   "atk": 969,
+   "def": 630,
+   "hp": 4800
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Aeon",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "(Immortal) Eternal Blessing",
+   "floor": 20
+  },
+  "growth": {
+   "atk": 44,
+   "def": 32,
+   "hp": 72
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 131,
+  "name": "Maenad",
+  "species": "spirit",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Meteor",
+   "Fireball",
+   "Dodge"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 794,
+   "def": 0,
+   "hp": 94
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Maenad",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 36,
+   "def": 0,
+   "hp": 1
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 132,
+  "name": "Blue Dragon",
+  "species": "ancient",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Immune",
+   "Rough Skin",
+   "Meteor"
+  ],
+  "leader_bonus": "Safeguard",
+  "base_stats": {
+   "atk": 684,
+   "def": 0,
+   "hp": 15048
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Blue_Dragon",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Ancient Ruins (Ancient)",
+   "floor": 20
+  },
+  "growth": {
+   "atk": 31,
+   "def": 0,
+   "hp": 226
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 133,
+  "name": "Kunoichi",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Dodge",
+   "Haste",
+   "Brandish"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 2993,
+   "def": 0,
+   "hp": 4158
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Kunoichi",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 135,
+   "def": 0,
+   "hp": 62
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 134,
+  "name": "Vampire",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Haste",
+   "Fake Play",
+   "Finish Move"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 2835,
+   "def": 0,
+   "hp": 3360
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Vampire",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 128,
+   "def": 0,
+   "hp": 50
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 135,
+  "name": "Erc Braver",
+  "species": "wild beast",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Shield Bash",
+   "Weapon Guard",
+   "Contact Guard"
+  ],
+  "leader_bonus": "Guardian",
+  "base_stats": {
+   "atk": 862,
+   "def": 0,
+   "hp": 16560
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Erc_Braver",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 39,
+   "def": 0,
+   "hp": 248
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 136,
+  "name": "Android",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Penetration",
+   "Copycat",
+   "Mind Attack"
+  ],
+  "leader_bonus": "Power Source",
+  "base_stats": {
+   "atk": 1140,
+   "def": 741,
+   "hp": 5940
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Android",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 51,
+   "def": 37,
+   "hp": 89
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 137,
+  "name": "Nymph",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Critical",
+   "Regeneration",
+   "Interruption"
+  ],
+  "leader_bonus": "Flexible Move",
+  "base_stats": {
+   "atk": 1796,
+   "def": 139,
+   "hp": 7200
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Nymph",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 81,
+   "def": 7,
+   "hp": 108
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 138,
+  "name": "Frost Giant",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Provoke",
+   "Contact Guard",
+   "Shield Bash"
+  ],
+  "leader_bonus": "Intensify",
+  "base_stats": {
+   "atk": 882,
+   "def": 0,
+   "hp": 17280
+  },
+  "tower": "Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Frost_Giant",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 40,
+   "def": 0,
+   "hp": 259
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 141,
+  "name": "Dwarf Cleric",
+  "species": "humanoid",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Charge",
+   "Rough Skin",
+   "Weak Point"
+  ],
+  "leader_bonus": "Light Force",
+  "base_stats": {
+   "atk": 1047,
+   "def": 0,
+   "hp": 15120
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dwarf_Cleric",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Pinnacle of Evolution (Hellmode)",
+   "floor": 20
+  },
+  "growth": {
+   "atk": 47,
+   "def": 0,
+   "hp": 227
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 142,
+  "name": "Vagabond",
+  "species": "undead",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Intimidate",
+   "Haste",
+   "Acid Jelly"
+  ],
+  "leader_bonus": "Null Force",
+  "base_stats": {
+   "atk": 1975,
+   "def": 120,
+   "hp": 8316
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Vagabond",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 89,
+   "def": 6,
+   "hp": 125
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 143,
+  "name": "Dark Seeker",
+  "species": "wild beast",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Mind Twist",
+   "Inner Shock",
+   "Fatal Blow"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 1905,
+   "def": 678,
+   "hp": 8694
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Dark_Seeker",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beast Oblivion (HellMode)",
+   "floor": 20
+  },
+  "growth": {
+   "atk": 86,
+   "def": 34,
+   "hp": 130
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 144,
+  "name": "Cupid2",
+  "species": "immortal",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Headshot",
+   "Metamorphosis",
+   "Interruption"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 3192,
+   "def": 0,
+   "hp": 5880
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Cupid2",
+  "growth": {
+   "atk": 144,
+   "def": 0,
+   "hp": 88
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 145,
+  "name": "Shade",
+  "species": "spirit",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Life Steal",
+   "Dodge",
+   "Immune"
+  ],
+  "leader_bonus": "Outstanding Defense",
+  "base_stats": {
+   "atk": 2547,
+   "def": 110,
+   "hp": 7560
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Shade",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Festival of the Spirits (Hell Mode)",
+   "floor": 20
+  },
+  "growth": {
+   "atk": 115,
+   "def": 6,
+   "hp": 113
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 146,
+  "name": "Fairy Dragon",
+  "species": "ancient",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Metamorphosis",
+   "Copycat",
+   "Recovery"
+  ],
+  "leader_bonus": "Wind Whisper",
+  "base_stats": {
+   "atk": 998,
+   "def": 0,
+   "hp": 22176
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Fairy_Dragon",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Ancient Ruins (HellMode)",
+   "floor": 20
+  },
+  "growth": {
+   "atk": 45,
+   "def": 0,
+   "hp": 333
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 147,
+  "name": "Royal Guard",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Blood Thirst",
+   "Provoke",
+   "Contact Guard"
+  ],
+  "leader_bonus": "Guardian",
+  "base_stats": {
+   "atk": 1781,
+   "def": 998,
+   "hp": 8316
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Royal_Guard",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Pinnacle of Evolution (Hellmode)",
+   "floor": 30
+  },
+  "growth": {
+   "atk": 80,
+   "def": 50,
+   "hp": 125
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 148,
+  "name": "Undead Equus",
+  "species": "undead",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Blocking",
+   "Haste",
+   "Regeneration"
+  ],
+  "leader_bonus": "Undead's Will",
+  "base_stats": {
+   "atk": 1191,
+   "def": 0,
+   "hp": 15960
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Undead_Equus",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 54,
+   "def": 0,
+   "hp": 239
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 149,
+  "name": "Selkie",
+  "species": "wild beast",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Copycat",
+   "Weak Point",
+   "Fake Play"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 4309,
+   "def": 0,
+   "hp": 7245
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Selkie",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Beast Oblivion (HellMode)",
+   "floor": 30
+  },
+  "growth": {
+   "atk": 194,
+   "def": 0,
+   "hp": 109
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 150,
+  "name": "Living Armor",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Iron Skin",
+   "Contact Guard",
+   "Soul"
+  ],
+  "leader_bonus": "Aura of Fury",
+  "base_stats": {
+   "atk": 1696,
+   "def": 998,
+   "hp": 9240
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Living_Armor",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "(HellMode) Eternal Blessing",
+   "floor": 30
+  },
+  "growth": {
+   "atk": 76,
+   "def": 50,
+   "hp": 139
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 151,
+  "name": "Will-O'-Wisp",
+  "species": "spirit",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Regeneration",
+   "Critical",
+   "Headshot"
+  ],
+  "leader_bonus": "Light Boost",
+  "base_stats": {
+   "atk": 2618,
+   "def": 194,
+   "hp": 8400
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Will-O'-Wisp",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Festival of the Spirits (Hell Mode)",
+   "floor": 30
+  },
+  "growth": {
+   "atk": 118,
+   "def": 10,
+   "hp": 126
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 152,
+  "name": "Minotaurus",
+  "species": "ancient",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Rough Skin",
+   "Disarm",
+   "Regeneration"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": 1323,
+   "def": 0,
+   "hp": 23940
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Minotaurus",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "Ancient Ruins (HellMode)",
+   "floor": 30
+  },
+  "growth": {
+   "atk": 60,
+   "def": 0,
+   "hp": 359
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 153,
+  "name": "Necromancer",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Life Steal",
+   "Fireball",
+   "Mind Twist"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 5788,
+   "def": 0,
+   "hp": 6615
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Necromancer",
+  "growth": {
+   "atk": 260,
+   "def": 0,
+   "hp": 99
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 154,
+  "name": "Mythic Champion",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Provoke",
+   "Taunt",
+   "Critical"
+  ],
+  "leader_bonus": "Wind Whisper",
+  "base_stats": {
+   "atk": 1796,
+   "def": 1720,
+   "hp": 7560
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Mythic_Champion",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 81,
+   "def": 86,
+   "hp": 113
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 155,
+  "name": "Mystic Ooze",
+  "species": "wild beast",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Immune",
+   "Acid Jelly",
+   "Regeneration"
+  ],
+  "leader_bonus": "Null Force",
+  "base_stats": {
+   "atk": 1508,
+   "def": 0,
+   "hp": 31878
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Mystic_Ooze",
+  "growth": {
+   "atk": 68,
+   "def": 0,
+   "hp": 478
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 156,
+  "name": "Pain Maiden",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Fury",
+   "Haste",
+   "Blood Thirst"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 3308,
+   "def": 200,
+   "hp": 15750
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Pain_Maiden",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 149,
+   "def": 10,
+   "hp": 236
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 157,
+  "name": "Great Spirit",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Inner Shock",
+   "Mind Attack",
+   "Soul"
+  ],
+  "leader_bonus": "Safeguard",
+  "base_stats": {
+   "atk": 2095,
+   "def": 1426,
+   "hp": 8316
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Great_Spirit",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 94,
+   "def": 71,
+   "hp": 125
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 158,
+  "name": "Titan",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Strong Recovery",
+   "Brandish",
+   "Finish Move"
+  ],
+  "leader_bonus": "Light Force",
+  "base_stats": {
+   "atk": 4988,
+   "def": 0,
+   "hp": 8820
+  },
+  "tower": "HellMode Species Tower",
+  "source_url": "https://montowers2.fandom.com/wiki/Titan",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 224,
+   "def": 0,
+   "hp": 132
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 161,
+  "name": "Dwarf Deep Lord",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Immune",
+   "Contact Guard",
+   "Weapon Guard"
+  ],
+  "leader_bonus": "Dark Guardian",
+  "base_stats": {
+   "atk": 1077,
+   "def": 0,
+   "hp": 16929
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Dwarf_Deep_Lord",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 48,
+   "def": 0,
+   "hp": 254
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 162,
+  "name": "Lord Dullahan",
+  "species": "undead",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Haste",
+   "Weak Point",
+   "Soul"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 1446,
+   "def": 1026,
+   "hp": 5760
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Lord_Dullahan",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 65,
+   "def": 51,
+   "hp": 86
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 163,
+  "name": "Mermaid Princess",
+  "species": "wild beast",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Penetration",
+   "Intimidate",
+   "Copycat"
+  ],
+  "leader_bonus": "Outstanding Defense",
+  "base_stats": {
+   "atk": 2309,
+   "def": 129,
+   "hp": 10350
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Mermaid_Princess",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 104,
+   "def": 6,
+   "hp": 155
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 164,
+  "name": "Belial",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Fake Play",
+   "Life Steal",
+   "Mind Twist"
+  ],
+  "leader_bonus": "Aura of Counterattack",
+  "base_stats": {
+   "atk": 1134,
+   "def": 0,
+   "hp": 17100
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Belial",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 51,
+   "def": 0,
+   "hp": 256
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 165,
+  "name": "Snow Queen",
+  "species": "spirit",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Fury",
+   "Critical",
+   "Dodge"
+  ],
+  "leader_bonus": "Aura of Fury",
+  "base_stats": {
+   "atk": 1526,
+   "def": 941,
+   "hp": 6336
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Snow_Queen",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 69,
+   "def": 47,
+   "hp": 95
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 166,
+  "name": "Sea Dragon Princess",
+  "species": "ancient",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Meteor",
+   "Immune",
+   "Contact Guard"
+  ],
+  "leader_bonus": "Safeguard",
+  "base_stats": {
+   "atk": 2138,
+   "def": 151,
+   "hp": 10800
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Sea_Dragon_Princess",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 96,
+   "def": 8,
+   "hp": 162
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 167,
+  "name": "Shining Empress",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Metamorphosis",
+   "Charge",
+   "Finish Move"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": 4489,
+   "def": 0,
+   "hp": 5670
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Shining_Empress",
+  "growth": {
+   "atk": 202,
+   "def": 0,
+   "hp": 85
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 168,
+  "name": "Phantom Queen",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Soul",
+   "Dodge",
+   "Critical"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 3848,
+   "def": 0,
+   "hp": 5544
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Phantom_Queen",
+  "growth": {
+   "atk": 173,
+   "def": 0,
+   "hp": 83
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 169,
+  "name": "Queen Hornetia",
+  "species": "wild beast",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Meteor",
+   "Critical",
+   "Soul"
+  ],
+  "leader_bonus": "Light Footsteps",
+  "base_stats": {
+   "atk": 5103,
+   "def": 0,
+   "hp": 7245
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Queen_Hornetia",
+  "growth": {
+   "atk": 230,
+   "def": 0,
+   "hp": 109
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 170,
+  "name": "Ishtar",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Charge",
+   "Regeneration",
+   "Finish Move"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 4275,
+   "def": 0,
+   "hp": 6300
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Ishtar",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 192,
+   "def": 0,
+   "hp": 94
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 171,
+  "name": "Titania",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Fury",
+   "Weak Point",
+   "Mind Attack"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 4489,
+   "def": 0,
+   "hp": 5544
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Titania",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 202,
+   "def": 0,
+   "hp": 83
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 172,
+  "name": "Garuda",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Fury",
+   "Inner Shock",
+   "Fatal Blow"
+  ],
+  "leader_bonus": "Null Force",
+  "base_stats": {
+   "atk": 4275,
+   "def": 0,
+   "hp": 8316
+  },
+  "tower": "Tower of King",
+  "source_url": "https://montowers2.fandom.com/wiki/Garuda",
+  "growth": {
+   "atk": 192,
+   "def": 0,
+   "hp": 125
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 181,
+  "name": "Holy Avenger",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Interruption",
+   "Shield Bash",
+   "Contact Guard"
+  ],
+  "leader_bonus": "Sacrifice",
+  "base_stats": {
+   "atk": 1995,
+   "def": 1365,
+   "hp": 8100
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Holy_Avenger",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 90,
+   "def": 68,
+   "hp": 122
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 182,
+  "name": "Great Tentacle",
+  "species": "wild beast",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Fake Play",
+   "Blood Thirst",
+   "Acid Rain"
+  ],
+  "leader_bonus": "Outstanding Defense",
+  "base_stats": {
+   "atk": 3078,
+   "def": 162,
+   "hp": 18975
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Great_Tentacle",
+  "growth": {
+   "atk": 139,
+   "def": 8,
+   "hp": 285
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 183,
+  "name": "Vampire Lord",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Mind Twist",
+   "Life Steal",
+   "Strong Recovery"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 4725,
+   "def": 0,
+   "hp": 5600
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Vampire_Lord",
+  "growth": {
+   "atk": 213,
+   "def": 0,
+   "hp": 84
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 184,
+  "name": "Bahamut",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Fireball",
+   "Fatal Blow",
+   "Fury"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 4750,
+   "def": 0,
+   "hp": 8400
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Bahamut",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 214,
+   "def": 0,
+   "hp": 126
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 185,
+  "name": "Oberon",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Intimidate",
+   "Mind Twist",
+   "Strong Recovery"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 2993,
+   "def": 209,
+   "hp": 13200
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Oberon",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 135,
+   "def": 10,
+   "hp": 198
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 186,
+  "name": "Lilith",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Dodge",
+   "Rough Skin",
+   "Regeneration"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 2100,
+   "def": 1235,
+   "hp": 9000
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Lilith",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 94,
+   "def": 62,
+   "hp": 135
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 187,
+  "name": "Catos M1",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Contact Guard",
+   "Copycat",
+   "Strong Recovery"
+  ],
+  "leader_bonus": "Light Guardian",
+  "base_stats": {
+   "atk": 1222,
+   "def": 0,
+   "hp": 18900
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Catos_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 55,
+   "def": 0,
+   "hp": 284
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 188,
+  "name": "Ninetail M1",
+  "species": "wild beast",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Blood Thirst",
+   "Penetration",
+   "Mind Attack"
+  ],
+  "leader_bonus": "Null Guardian",
+  "base_stats": {
+   "atk": 4489,
+   "def": 0,
+   "hp": 7748
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Ninetail_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 202,
+   "def": 0,
+   "hp": 116
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 189,
+  "name": "Vampire Lord M1",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Life Steal",
+   "Haste",
+   "Dodge"
+  ],
+  "leader_bonus": "Dark Guardian",
+  "base_stats": {
+   "atk": 2481,
+   "def": 200,
+   "hp": 10500
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Vampire_Lord_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 112,
+   "def": 10,
+   "hp": 158
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 190,
+  "name": "Thunderbird M1",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Copycat",
+   "Penetration",
+   "Immune"
+  ],
+  "leader_bonus": "Light Force",
+  "base_stats": {
+   "atk": 2993,
+   "def": 231,
+   "hp": 12000
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Thunderbird_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 135,
+   "def": 12,
+   "hp": 180
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 191,
+  "name": "Badhdh Cath M1",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Dodge",
+   "Fatal Blow",
+   "Soul"
+  ],
+  "leader_bonus": "Null Force",
+  "base_stats": {
+   "atk": 4750,
+   "def": 0,
+   "hp": 9240
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Badhdh_Cath_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 214,
+   "def": 0,
+   "hp": 139
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 192,
+  "name": "Succubus M1",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Immune",
+   "Soul",
+   "Regeneration"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 1470,
+   "def": 0,
+   "hp": 24000
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Succubus_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 66,
+   "def": 0,
+   "hp": 360
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 193,
+  "name": "Mecharoid",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Fatal Blow",
+   "Intimidate",
+   "Weapon Guard"
+  ],
+  "leader_bonus": "Outstanding Defense",
+  "base_stats": {
+   "atk": 1496,
+   "def": 1433,
+   "hp": 6300
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Mecharoid",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 67,
+   "def": 72,
+   "hp": 94
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 194,
+  "name": "Catos Magician",
+  "species": "wild beast",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Fake Play",
+   "Copycat",
+   "Soul"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Catos_Magician",
+  "max_levels": [
+   50,
+   75,
+   100
+  ]
+ },
+ {
+  "index": 195,
+  "name": "Magus",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Immune",
+   "Rough Skin",
+   "Strong Recovery"
+  ],
+  "leader_bonus": "Sacrifice",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Magus",
+  "max_levels": [
+   50,
+   75,
+   100
+  ]
+ },
+ {
+  "index": 196,
+  "name": "Storm",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Regeneration",
+   "Charge",
+   "Copycat"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Storm",
+  "max_levels": [
+   50,
+   75,
+   100
+  ]
+ },
+ {
+  "index": 197,
+  "name": "Snow Lady",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Life Steal",
+   "Mind Twist",
+   "Weak Point"
+  ],
+  "leader_bonus": "Guardian",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Snow_Lady",
+  "max_levels": [
+   50,
+   75,
+   100
+  ]
+ },
+ {
+  "index": 198,
+  "name": "Lilith Lynn",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Haste",
+   "Immune",
+   "Dodge"
+  ],
+  "leader_bonus": "Divine Protection",
+  "base_stats": {
+   "atk": 5250,
+   "def": 0,
+   "hp": 7000
+  },
+  "tower": "Raid Boss",
+  "source_url": "https://montowers2.fandom.com/wiki/Lilith_Lynn",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 236,
+   "def": 0,
+   "hp": 105
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 201,
+  "name": "<nowiki>Thief [M1",
+  "species": "humanoid",
+  "rarity": "common",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Haste"
+  ],
+  "leader_bonus": "Wind Whisper",
+  "base_stats": {
+   "atk": 1571,
+   "def": 0,
+   "hp": 2970
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/<nowiki>Thief_[M1",
+  "growth": {
+   "atk": 71,
+   "def": 0,
+   "hp": 45
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 202,
+  "name": "<nowiki>Brownie [M1",
+  "species": "spirit",
+  "rarity": "common",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Regeneration"
+  ],
+  "leader_bonus": "Strengthen",
+  "base_stats": {
+   "atk": 524,
+   "def": 0,
+   "hp": 5940
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/<nowiki>Brownie_[M1",
+  "growth": {
+   "atk": 24,
+   "def": 0,
+   "hp": 89
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 203,
+  "name": "Half Elf M1",
+  "species": "humanoid",
+  "rarity": "common",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Shield Bash"
+  ],
+  "leader_bonus": "Sacrifice",
+  "base_stats": {
+   "atk": 898,
+   "def": 285,
+   "hp": 2970
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Half_Elf_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 3
+  },
+  "growth": {
+   "atk": 40,
+   "def": 14,
+   "hp": 45
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 204,
+  "name": "<nowiki>OwlBear [M1",
+  "species": "wild beast",
+  "rarity": "uncommon",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Iron Skin"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": 693,
+   "def": 0,
+   "hp": 10436
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/<nowiki>OwlBear_[M1",
+  "growth": {
+   "atk": 31,
+   "def": 0,
+   "hp": 157
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 205,
+  "name": "<nowiki>Cockatrice [M1",
+  "species": "wild beast",
+  "rarity": "uncommon",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Critical"
+  ],
+  "leader_bonus": "War Cry",
+  "base_stats": {
+   "atk": 1462,
+   "def": 36,
+   "hp": 7211
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/<nowiki>Cockatrice_[M1",
+  "growth": {
+   "atk": 66,
+   "def": 2,
+   "hp": 108
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 206,
+  "name": "<nowiki>Carrion Crawler [M1",
+  "species": "ancient",
+  "rarity": "uncommon",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Contact Guard"
+  ],
+  "leader_bonus": "Safeguard",
+  "base_stats": {
+   "atk": 929,
+   "def": 356,
+   "hp": 6336
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/<nowiki>Carrion_Crawler_[M1",
+  "growth": {
+   "atk": 42,
+   "def": 18,
+   "hp": 95
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 207,
+  "name": "<nowiki>Wight [M1",
+  "species": "undead",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Dodge",
+   "Soul"
+  ],
+  "leader_bonus": "Undead's Will",
+  "base_stats": {
+   "atk": 1026,
+   "def": 684,
+   "hp": 4752
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/<nowiki>Wight_[M1",
+  "growth": {
+   "atk": 46,
+   "def": 34,
+   "hp": 71
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 208,
+  "name": "Fallen Angel M1",
+  "species": "undead",
+  "rarity": "rare",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Critical",
+   "Fury"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 2268,
+   "def": 0,
+   "hp": 3360
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Fallen_Angel_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 2
+  },
+  "growth": {
+   "atk": 102,
+   "def": 0,
+   "hp": 50
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 209,
+  "name": "<nowiki>Knight [M1",
+  "species": "humanoid",
+  "rarity": "rare",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Shield Bash",
+   "Smash"
+  ],
+  "leader_bonus": "Outstanding Defense",
+  "base_stats": {
+   "atk": 1197,
+   "def": 630,
+   "hp": 4860
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/<nowiki>Knight_[M1",
+  "growth": {
+   "atk": 54,
+   "def": 32,
+   "hp": 73
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 210,
+  "name": "<nowiki>Mummy [M1",
+  "species": "undead",
+  "rarity": "rare",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Life Steal",
+   "Mind Twist"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 1411,
+   "def": 86,
+   "hp": 5940
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/<nowiki>Mummy_[M1",
+  "growth": {
+   "atk": 63,
+   "def": 4,
+   "hp": 89
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 211,
+  "name": "High Elf M1",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Copycat",
+   "Smash",
+   "Weak Point"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 2993,
+   "def": 0,
+   "hp": 4050
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/High_Elf_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 1
+  },
+  "growth": {
+   "atk": 135,
+   "def": 0,
+   "hp": 61
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 212,
+  "name": "Efreet M1",
+  "species": "spirit",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Fireball",
+   "Fatal Blow",
+   "Fury"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 3308,
+   "def": 0,
+   "hp": 3600
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Efreet_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 2
+  },
+  "growth": {
+   "atk": 149,
+   "def": 0,
+   "hp": 54
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 213,
+  "name": "Shadow Elf M1",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Haste",
+   "Fury",
+   "Mind Attack"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 2067,
+   "def": 114,
+   "hp": 6750
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Shadow_Elf_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 3
+  },
+  "growth": {
+   "atk": 93,
+   "def": 6,
+   "hp": 101
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 214,
+  "name": "Houri M1",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Iron Skin",
+   "Regeneration",
+   "Blocking"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 855,
+   "def": 0,
+   "hp": 14250
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Houri_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 4
+  },
+  "growth": {
+   "atk": 38,
+   "def": 0,
+   "hp": 214
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 215,
+  "name": "Dark Elf Priest M1",
+  "species": "humanoid",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Weak Point",
+   "Intimidate",
+   "Headshot"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 2244,
+   "def": 328,
+   "hp": null
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Dark_Elf_Priest_M1",
+  "growth": {
+   "atk": 101,
+   "def": 16,
+   "hp": 1
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 216,
+  "name": "Vampire M1",
+  "species": "undead",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Haste",
+   "Fake Play",
+   "Finish Move"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 3544,
+   "def": 0,
+   "hp": 4200
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Vampire_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 6
+  },
+  "growth": {
+   "atk": 159,
+   "def": 0,
+   "hp": 63
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 217,
+  "name": "Minotaur King M1",
+  "species": "wild beast",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Rough Skin",
+   "Disarm",
+   "Regeneration"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": 1077,
+   "def": 0,
+   "hp": 22770
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Minotaur_King_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 7
+  },
+  "growth": {
+   "atk": 48,
+   "def": 0,
+   "hp": 342
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 218,
+  "name": "Astaroth M1",
+  "species": "immortal",
+  "rarity": "unique",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Fireball",
+   "Smash",
+   "Dodge"
+  ],
+  "leader_bonus": "Magician's Blessing",
+  "base_stats": {
+   "atk": 3938,
+   "def": 0,
+   "hp": 5250
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Astaroth_M1",
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 8
+  },
+  "growth": {
+   "atk": 177,
+   "def": 0,
+   "hp": 79
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 219,
+  "name": "Marid M1",
+  "species": "spirit",
+  "rarity": "unique",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Inner Shock",
+   "Smash",
+   "Fury"
+  ],
+  "leader_bonus": "War Cry",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Marid_M1",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 9
+  }
+ },
+ {
+  "index": 220,
+  "name": "Dragonian M1",
+  "species": "ancient",
+  "rarity": "unique",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Fireball",
+   "Meteor",
+   "Soul"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 3563,
+   "def": 0,
+   "hp": 6300
+  },
+  "tower": "MonTowers1 Collabo.",
+  "source_url": "https://montowers2.fandom.com/wiki/Dragonian_M1",
+  "first_encounter": {
+   "tower": "MonTowers Collab 01",
+   "floor": 10
+  },
+  "growth": {
+   "atk": 160,
+   "def": 0,
+   "hp": 94
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 221,
+  "name": "Catos",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Fake Play",
+   "Recovery",
+   "Haste"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 1496,
+   "def": 101,
+   "hp": 5400
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Catos",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 67,
+   "def": 5,
+   "hp": 81
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 222,
+  "name": "Death Watcher",
+  "species": "undead",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Death Stalker",
+   "Mind Attack",
+   "Blood Thirst"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": 2268,
+   "def": 0,
+   "hp": 2880
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Death_Watcher",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 102,
+   "def": 0,
+   "hp": 43
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 223,
+  "name": "Alchemic Jelly",
+  "species": "",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "hp",
+  "abilities": [
+   "Provoke",
+   "Contact Guard",
+   "Recovery"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Alchemic_Jelly",
+  "max_levels": [
+   50,
+   75,
+   100
+  ]
+ },
+ {
+  "index": 224,
+  "name": "Hell Puppet",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Finish Move",
+   "Smash",
+   "Rough Skin"
+  ],
+  "leader_bonus": "Attack & Defense",
+  "base_stats": {
+   "atk": 1071,
+   "def": 570,
+   "hp": 4800
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Hell_Puppet",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 48,
+   "def": 28,
+   "hp": 72
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 225,
+  "name": "Homunculus",
+  "species": "spirit",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "normal",
+  "abilities": [
+   "Penetration",
+   "Fury",
+   "Meteor"
+  ],
+  "leader_bonus": "Blue Wing Force",
+  "base_stats": {
+   "atk": 1496,
+   "def": 100,
+   "hp": 5280
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Homunculus",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 67,
+   "def": 5,
+   "hp": 79
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 226,
+  "name": "Dragonewt",
+  "species": "ancient",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Contact Guard",
+   "Blocking",
+   "Immune"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": 684,
+   "def": 0,
+   "hp": 13680
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Dragonewt",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 31,
+   "def": 0,
+   "hp": 205
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 227,
+  "name": "Duelist",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "attack",
+  "abilities": [
+   "Fatal Blow",
+   "Inner Shock",
+   "Mind Attack"
+  ],
+  "leader_bonus": "Light Footsteps",
+  "base_stats": {
+   "atk": 2394,
+   "def": null,
+   "hp": 3240
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Duelist",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 108,
+   "def": 0,
+   "hp": 49
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 228,
+  "name": "Ghouleh",
+  "species": "undead",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "defense",
+  "abilities": [
+   "Ignition",
+   "Fatal Blow",
+   "Soul"
+  ],
+  "leader_bonus": "Hit and Away",
+  "base_stats": {
+   "atk": 964,
+   "def": 684,
+   "hp": 3840
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Ghouleh",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 43,
+   "def": 34,
+   "hp": 58
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 229,
+  "name": "Mermaid Warrior",
+  "species": "wild beast",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Smash",
+   "Soul",
+   "Fury"
+  ],
+  "leader_bonus": "War Cry",
+  "base_stats": {
+   "atk": 2462,
+   "def": 0,
+   "hp": 4554
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Mermaid_Warrior",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 111,
+   "def": 0,
+   "hp": 68
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 230,
+  "name": "Moon Rabbit",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "normal",
+  "abilities": [
+   "Recovery",
+   "Fake Play",
+   "Copycat"
+  ],
+  "leader_bonus": "Lucky Dice",
+  "base_stats": {
+   "atk": 1425,
+   "def": 101,
+   "hp": 6000
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Moon_Rabbit",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 64,
+   "def": 5,
+   "hp": 90
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 231,
+  "name": "Alseid",
+  "species": "spirit",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Provoke",
+   "Rough Skin",
+   "Blocking"
+  ],
+  "leader_bonus": "Strong Body",
+  "base_stats": {
+   "atk": 794,
+   "def": 0,
+   "hp": 9120
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Alseid",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 36,
+   "def": 0,
+   "hp": 137
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 232,
+  "name": "Chimera",
+  "species": "ancient",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "defense",
+  "abilities": [
+   "Fury",
+   "Fireball",
+   "Meteor"
+  ],
+  "leader_bonus": "Null Guardian",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Chimera",
+  "max_levels": [
+   50,
+   75,
+   100
+  ]
+ },
+ {
+  "index": 233,
+  "name": "Gremlin",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Critical",
+   "Finish Move",
+   "Haste"
+  ],
+  "leader_bonus": "Hit & Away",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Gremlin",
+  "max_levels": [
+   50,
+   75,
+   100
+  ]
+ },
+ {
+  "index": 234,
+  "name": "Huldra",
+  "species": "spirit",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "defense",
+  "abilities": [
+   "Immune",
+   "Blood Thirst",
+   "Strong Recovery"
+  ],
+  "leader_bonus": "Light Guardian",
+  "base_stats": {
+   "atk": 1017,
+   "def": 693,
+   "hp": 3840
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Huldra",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 46,
+   "def": 35,
+   "hp": 58
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 235,
+  "name": "Pirate",
+  "species": "humanoid",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "hp",
+  "abilities": [
+   "Contact Guard",
+   "Provoke",
+   "Regeneration"
+  ],
+  "leader_bonus": "Aura of Fortitude",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Pirate",
+  "max_levels": [
+   50,
+   75,
+   100
+  ]
+ },
+ {
+  "index": 236,
+  "name": "Virgin Ghost",
+  "species": "undead",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "normal",
+  "abilities": [
+   "Blocking",
+   "Copycat",
+   "Disarm"
+  ],
+  "leader_bonus": "Undead's Will",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Virgin_Ghost",
+  "max_levels": [
+   50,
+   75,
+   100
+  ]
+ },
+ {
+  "index": 237,
+  "name": "Weremouse",
+  "species": "wild beast",
+  "rarity": "legend",
+  "attribute": "neutral",
+  "type": "attack",
+  "abilities": [
+   "Dodge",
+   "Immune",
+   "Copycat"
+  ],
+  "leader_bonus": "Dark Force",
+  "base_stats": {
+   "atk": null,
+   "def": null,
+   "hp": null
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Weremouse",
+  "max_levels": [
+   50,
+   75,
+   100
+  ]
+ },
+ {
+  "index": 238,
+  "name": "Apsara",
+  "species": "immortal",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Haste",
+   "Soul",
+   "Blood Thirst"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 684,
+   "def": 0,
+   "hp": 11400
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Apsara",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 31,
+   "def": 0,
+   "hp": 171
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 239,
+  "name": "Unseelie Court",
+  "species": "spirit",
+  "rarity": "legend",
+  "attribute": "dark",
+  "type": "attack",
+  "abilities": [
+   "Dodge",
+   "Fake Play",
+   "Soul"
+  ],
+  "leader_bonus": "Null Force",
+  "base_stats": {
+   "atk": 2646,
+   "def": 0,
+   "hp": 2880
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Unseelie_Court",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 119,
+   "def": 0,
+   "hp": 43
+  },
+  "growth_source": "derived-from-base"
+ },
+ {
+  "index": 240,
+  "name": "Wyvern",
+  "species": "ancient",
+  "rarity": "legend",
+  "attribute": "light",
+  "type": "hp",
+  "abilities": [
+   "Ignition",
+   "Death Stalker",
+   "Blood Thirst"
+  ],
+  "leader_bonus": "Advance",
+  "base_stats": {
+   "atk": 684,
+   "def": 0,
+   "hp": 13680
+  },
+  "tower": "Mix",
+  "source_url": "https://montowers2.fandom.com/wiki/Wyvern",
+  "max_levels": [
+   50,
+   75,
+   100
+  ],
+  "growth": {
+   "atk": 31,
+   "def": 0,
+   "hp": 205
+  },
+  "growth_source": "derived-from-base"
+ }
+]

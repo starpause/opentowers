@@ -1,0 +1,2775 @@
+[
+ {
+  "name": "(HellMode) Eternal Blessing",
+  "floor_count": 40,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Melting Fiend"
+   },
+   {
+    "floor": 2,
+    "monster": "Lesser Demon"
+   },
+   {
+    "floor": 3,
+    "monster": "Wood Golem"
+   },
+   {
+    "floor": 4,
+    "monster": "Clockwork Soldier"
+   },
+   {
+    "floor": 5,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 6,
+    "monster": "Angelic Soldier"
+   },
+   {
+    "floor": 7,
+    "monster": "Agathion"
+   },
+   {
+    "floor": 8,
+    "monster": "Iron Maid"
+   },
+   {
+    "floor": 9,
+    "monster": "Imp"
+   },
+   {
+    "floor": 10,
+    "monster": "Little Archon"
+   },
+   {
+    "floor": 11,
+    "monster": "Sword Angel"
+   },
+   {
+    "floor": 12,
+    "monster": "Hell Puppet"
+   },
+   {
+    "floor": 13,
+    "monster": "Moon Rabbit"
+   },
+   {
+    "floor": 14,
+    "monster": "Gremlin"
+   },
+   {
+    "floor": 15,
+    "monster": "Apsara"
+   },
+   {
+    "floor": 16,
+    "monster": "Fallen Angel"
+   },
+   {
+    "floor": 17,
+    "monster": "Alp"
+   },
+   {
+    "floor": 18,
+    "monster": "Aeon"
+   },
+   {
+    "floor": 19,
+    "monster": "Android"
+   },
+   {
+    "floor": 20,
+    "monster": "Cupid 2"
+   },
+   {
+    "floor": 21,
+    "monster": "Sword Angel"
+   },
+   {
+    "floor": 22,
+    "monster": "Hell Puppet"
+   },
+   {
+    "floor": 23,
+    "monster": "Moon Rabbit"
+   },
+   {
+    "floor": 24,
+    "monster": "Gremlin"
+   },
+   {
+    "floor": 25,
+    "monster": "Apsara"
+   },
+   {
+    "floor": 26,
+    "monster": "Fallen Angel"
+   },
+   {
+    "floor": 27,
+    "monster": "Alp"
+   },
+   {
+    "floor": 28,
+    "monster": "Aeon"
+   },
+   {
+    "floor": 29,
+    "monster": "Android"
+   },
+   {
+    "floor": 30,
+    "monster": "Living Armor"
+   },
+   {
+    "floor": 31,
+    "monster": "Sword Angel"
+   },
+   {
+    "floor": 32,
+    "monster": "Hell Puppet"
+   },
+   {
+    "floor": 33,
+    "monster": "Moon Rabbit"
+   },
+   {
+    "floor": 34,
+    "monster": "Gremlin"
+   },
+   {
+    "floor": 35,
+    "monster": "Apsara"
+   },
+   {
+    "floor": 36,
+    "monster": "Fallen Angel"
+   },
+   {
+    "floor": 37,
+    "monster": "Alp"
+   },
+   {
+    "floor": 38,
+    "monster": "Aeon"
+   },
+   {
+    "floor": 39,
+    "monster": "Android"
+   },
+   {
+    "floor": 40,
+    "monster": "Pain Maiden"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/(HellMode)_Eternal_Blessing"
+ },
+ {
+  "name": "(Immortal) Eternal Blessing",
+  "floor_count": 30,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Automaton"
+   },
+   {
+    "floor": 2,
+    "monster": "Lesser Demon"
+   },
+   {
+    "floor": 3,
+    "monster": "Wood Golem"
+   },
+   {
+    "floor": 4,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 5,
+    "monster": "Agathion"
+   },
+   {
+    "floor": 6,
+    "monster": "Iron Maid"
+   },
+   {
+    "floor": 7,
+    "monster": "Imp"
+   },
+   {
+    "floor": 8,
+    "monster": "Little Archon"
+   },
+   {
+    "floor": 9,
+    "monster": "Sword Angel"
+   },
+   {
+    "floor": 10,
+    "monster": "Alp"
+   },
+   {
+    "floor": 11,
+    "monster": "Automaton"
+   },
+   {
+    "floor": 12,
+    "monster": "Lesser Demon"
+   },
+   {
+    "floor": 13,
+    "monster": "Wood Golem"
+   },
+   {
+    "floor": 14,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 15,
+    "monster": "Agathion"
+   },
+   {
+    "floor": 16,
+    "monster": "Iron Maid"
+   },
+   {
+    "floor": 17,
+    "monster": "Imp"
+   },
+   {
+    "floor": 18,
+    "monster": "Little Archon"
+   },
+   {
+    "floor": 19,
+    "monster": "Sword Angel"
+   },
+   {
+    "floor": 20,
+    "monster": "Aeon"
+   },
+   {
+    "floor": 21,
+    "monster": "Automaton"
+   },
+   {
+    "floor": 22,
+    "monster": "Lesser Demon"
+   },
+   {
+    "floor": 23,
+    "monster": "Wood Golem"
+   },
+   {
+    "floor": 24,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 25,
+    "monster": "Agathion"
+   },
+   {
+    "floor": 26,
+    "monster": "Iron Maid"
+   },
+   {
+    "floor": 27,
+    "monster": "Imp"
+   },
+   {
+    "floor": 28,
+    "monster": "Little Archon"
+   },
+   {
+    "floor": 29,
+    "monster": "Sword Angel"
+   },
+   {
+    "floor": 30,
+    "monster": "Android"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/(Immortal)_Eternal_Blessing"
+ },
+ {
+  "name": "Ancient Ruins (Ancient)",
+  "floor_count": 30,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Alraune"
+   },
+   {
+    "floor": 2,
+    "monster": "Fire Drake"
+   },
+   {
+    "floor": 3,
+    "monster": "Fir Bolg"
+   },
+   {
+    "floor": 4,
+    "monster": "White Dragon"
+   },
+   {
+    "floor": 5,
+    "monster": "Green Dragon"
+   },
+   {
+    "floor": 6,
+    "monster": "Black Dragon"
+   },
+   {
+    "floor": 7,
+    "monster": "Harpie"
+   },
+   {
+    "floor": 8,
+    "monster": "Empousa"
+   },
+   {
+    "floor": 9,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 10,
+    "monster": "Swan Maiden"
+   },
+   {
+    "floor": 11,
+    "monster": "Alraune"
+   },
+   {
+    "floor": 12,
+    "monster": "Fire Drake"
+   },
+   {
+    "floor": 13,
+    "monster": "Fir Bolg"
+   },
+   {
+    "floor": 14,
+    "monster": "White Dragon"
+   },
+   {
+    "floor": 15,
+    "monster": "Green Dragon"
+   },
+   {
+    "floor": 16,
+    "monster": "Black Dragon"
+   },
+   {
+    "floor": 17,
+    "monster": "Harpie"
+   },
+   {
+    "floor": 18,
+    "monster": "Empousa"
+   },
+   {
+    "floor": 19,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 20,
+    "monster": "Blue Dragon"
+   },
+   {
+    "floor": 21,
+    "monster": "Alraune"
+   },
+   {
+    "floor": 22,
+    "monster": "Fire Drake"
+   },
+   {
+    "floor": 23,
+    "monster": "Fir Bolg"
+   },
+   {
+    "floor": 24,
+    "monster": "White Dragon"
+   },
+   {
+    "floor": 25,
+    "monster": "Green Dragon"
+   },
+   {
+    "floor": 26,
+    "monster": "Black Dragon"
+   },
+   {
+    "floor": 27,
+    "monster": "Harpie"
+   },
+   {
+    "floor": 28,
+    "monster": "Empousa"
+   },
+   {
+    "floor": 29,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 30,
+    "monster": "Frost Giant"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Ancient_Ruins_(Ancient)"
+ },
+ {
+  "name": "Ancient Ruins (HellMode)",
+  "floor_count": 40,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Alraune"
+   },
+   {
+    "floor": 2,
+    "monster": "Fire Drake"
+   },
+   {
+    "floor": 3,
+    "monster": "Earth Elemental"
+   },
+   {
+    "floor": 4,
+    "monster": "White Dragon"
+   },
+   {
+    "floor": 5,
+    "monster": "Hill Giant"
+   },
+   {
+    "floor": 6,
+    "monster": "Griffon"
+   },
+   {
+    "floor": 7,
+    "monster": "Green Dragon"
+   },
+   {
+    "floor": 8,
+    "monster": "Griffon"
+   },
+   {
+    "floor": 9,
+    "monster": "Black Dragon"
+   },
+   {
+    "floor": 10,
+    "monster": "Harpie"
+   },
+   {
+    "floor": 11,
+    "monster": "Empousa"
+   },
+   {
+    "floor": 12,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 13,
+    "monster": "Andro Sphinx"
+   },
+   {
+    "floor": 14,
+    "monster": "Griffon"
+   },
+   {
+    "floor": 15,
+    "monster": "Harpie"
+   },
+   {
+    "floor": 16,
+    "monster": "Andro Sphinx"
+   },
+   {
+    "floor": 17,
+    "monster": "Swan Maiden"
+   },
+   {
+    "floor": 18,
+    "monster": "Blue Dragon"
+   },
+   {
+    "floor": 19,
+    "monster": "Frost Giant"
+   },
+   {
+    "floor": 20,
+    "monster": "Fairy Dragon"
+   },
+   {
+    "floor": 21,
+    "monster": "Griffon"
+   },
+   {
+    "floor": 22,
+    "monster": "Black Dragon"
+   },
+   {
+    "floor": 23,
+    "monster": "Harpie"
+   },
+   {
+    "floor": 24,
+    "monster": "Empousa"
+   },
+   {
+    "floor": 25,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 26,
+    "monster": "Andro Sphinx"
+   },
+   {
+    "floor": 27,
+    "monster": "Swan Maiden"
+   },
+   {
+    "floor": 28,
+    "monster": "Blue Dragon"
+   },
+   {
+    "floor": 29,
+    "monster": "Frost Giant"
+   },
+   {
+    "floor": 30,
+    "monster": "Minotaurus"
+   },
+   {
+    "floor": 31,
+    "monster": "Griffon"
+   },
+   {
+    "floor": 32,
+    "monster": "Black Dragon"
+   },
+   {
+    "floor": 33,
+    "monster": "Harpie"
+   },
+   {
+    "floor": 34,
+    "monster": "Empousa"
+   },
+   {
+    "floor": 35,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 36,
+    "monster": "Andro Sphinx"
+   },
+   {
+    "floor": 37,
+    "monster": "Swan Maiden"
+   },
+   {
+    "floor": 38,
+    "monster": "Blue Dragon"
+   },
+   {
+    "floor": 39,
+    "monster": "Frost Giant"
+   },
+   {
+    "floor": 40,
+    "monster": "Titan"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Ancient_Ruins_(HellMode)"
+ },
+ {
+  "name": "Beast Oblivion (HellMode)",
+  "floor_count": 40,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Scorpioner"
+   },
+   {
+    "floor": 2,
+    "monster": "Orc"
+   },
+   {
+    "floor": 3,
+    "monster": "Goblin"
+   },
+   {
+    "floor": 4,
+    "monster": "Cobolt"
+   },
+   {
+    "floor": 5,
+    "monster": "Buddy Bear"
+   },
+   {
+    "floor": 6,
+    "monster": "Siren"
+   },
+   {
+    "floor": 7,
+    "monster": "Werewolf"
+   },
+   {
+    "floor": 8,
+    "monster": "Lizard Man"
+   },
+   {
+    "floor": 9,
+    "monster": "Ogre"
+   },
+   {
+    "floor": 10,
+    "monster": "Cat Woman"
+   },
+   {
+    "floor": 11,
+    "monster": "Werefox"
+   },
+   {
+    "floor": 12,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 13,
+    "monster": "Centaurus"
+   },
+   {
+    "floor": 14,
+    "monster": "Werefox"
+   },
+   {
+    "floor": 15,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 16,
+    "monster": "Centaurus"
+   },
+   {
+    "floor": 17,
+    "monster": "Wild Lamia"
+   },
+   {
+    "floor": 18,
+    "monster": "Bugbear"
+   },
+   {
+    "floor": 19,
+    "monster": "Erc Braver"
+   },
+   {
+    "floor": 20,
+    "monster": "Dark Seeker"
+   },
+   {
+    "floor": 21,
+    "monster": "Werefox"
+   },
+   {
+    "floor": 22,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 23,
+    "monster": "Centaurus"
+   },
+   {
+    "floor": 24,
+    "monster": "Werefox"
+   },
+   {
+    "floor": 25,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 26,
+    "monster": "Centaurus"
+   },
+   {
+    "floor": 27,
+    "monster": "Wild Lamia"
+   },
+   {
+    "floor": 28,
+    "monster": "Bugbear"
+   },
+   {
+    "floor": 29,
+    "monster": "Erc Braver"
+   },
+   {
+    "floor": 30,
+    "monster": "Selkie"
+   },
+   {
+    "floor": 31,
+    "monster": "Werefox"
+   },
+   {
+    "floor": 32,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 33,
+    "monster": "Centaurus"
+   },
+   {
+    "floor": 34,
+    "monster": "Werefox"
+   },
+   {
+    "floor": 35,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 36,
+    "monster": "Centaurus"
+   },
+   {
+    "floor": 37,
+    "monster": "Wild Lamia"
+   },
+   {
+    "floor": 38,
+    "monster": "Bugbear"
+   },
+   {
+    "floor": 39,
+    "monster": "Erc Braver"
+   },
+   {
+    "floor": 40,
+    "monster": "Mystic Ooze"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Beast_Oblivion_(HellMode)"
+ },
+ {
+  "name": "Beast Tower",
+  "floor_count": 60,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 2,
+    "monster": "Brownie"
+   },
+   {
+    "floor": 3,
+    "monster": "Wood-Elf Ranger"
+   },
+   {
+    "floor": 4,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 5,
+    "monster": "Buddy Bear"
+   },
+   {
+    "floor": 6,
+    "monster": "Wood Golem"
+   },
+   {
+    "floor": 7,
+    "monster": "Fir Bolg"
+   },
+   {
+    "floor": 8,
+    "monster": "Angelic Soldier"
+   },
+   {
+    "floor": 9,
+    "monster": "Dwarf Knight"
+   },
+   {
+    "floor": 10,
+    "monster": "Gnome"
+   },
+   {
+    "floor": 11,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 12,
+    "monster": "Monk"
+   },
+   {
+    "floor": 13,
+    "monster": "Brownie"
+   },
+   {
+    "floor": 14,
+    "monster": "Wood-Elf Ranger"
+   },
+   {
+    "floor": 15,
+    "monster": "Buddy Bear"
+   },
+   {
+    "floor": 16,
+    "monster": "Agathion"
+   },
+   {
+    "floor": 17,
+    "monster": "Wood Golem"
+   },
+   {
+    "floor": 18,
+    "monster": "Fir Bolg"
+   },
+   {
+    "floor": 19,
+    "monster": "Dwarf Knight"
+   },
+   {
+    "floor": 20,
+    "monster": "Ninja"
+   },
+   {
+    "floor": 21,
+    "monster": "Gnome"
+   },
+   {
+    "floor": 22,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 23,
+    "monster": "Brownie"
+   },
+   {
+    "floor": 24,
+    "monster": "Salamander"
+   },
+   {
+    "floor": 25,
+    "monster": "Wood-Elf Ranger"
+   },
+   {
+    "floor": 26,
+    "monster": "Buddy Bear"
+   },
+   {
+    "floor": 27,
+    "monster": "Wood Golem"
+   },
+   {
+    "floor": 28,
+    "monster": "Cat Woman"
+   },
+   {
+    "floor": 29,
+    "monster": "Fir Bolg"
+   },
+   {
+    "floor": 30,
+    "monster": "Dwarf Knight"
+   },
+   {
+    "floor": 31,
+    "monster": "Gnome"
+   },
+   {
+    "floor": 32,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 33,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 34,
+    "monster": "Angelic Soldier"
+   },
+   {
+    "floor": 35,
+    "monster": "Monk"
+   },
+   {
+    "floor": 36,
+    "monster": "Sword Angel"
+   },
+   {
+    "floor": 37,
+    "monster": "Agathion"
+   },
+   {
+    "floor": 38,
+    "monster": "Ninja"
+   },
+   {
+    "floor": 39,
+    "monster": "Salamander"
+   },
+   {
+    "floor": 40,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 41,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 42,
+    "monster": "Angelic Soldier"
+   },
+   {
+    "floor": 43,
+    "monster": "Monk"
+   },
+   {
+    "floor": 44,
+    "monster": "Little Archon"
+   },
+   {
+    "floor": 45,
+    "monster": "Agathion"
+   },
+   {
+    "floor": 46,
+    "monster": "Ninja"
+   },
+   {
+    "floor": 47,
+    "monster": "Salamander"
+   },
+   {
+    "floor": 48,
+    "monster": "Cat Woman"
+   },
+   {
+    "floor": 49,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 50,
+    "monster": "Sword Angel"
+   },
+   {
+    "floor": 51,
+    "monster": "Centaurus"
+   },
+   {
+    "floor": 52,
+    "monster": "Cat Woman"
+   },
+   {
+    "floor": 53,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 54,
+    "monster": "Sword Angel"
+   },
+   {
+    "floor": 55,
+    "monster": "Andro Sphinx"
+   },
+   {
+    "floor": 56,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 57,
+    "monster": "Little Archon"
+   },
+   {
+    "floor": 58,
+    "monster": "Centaurus"
+   },
+   {
+    "floor": 59,
+    "monster": "Andro Sphinx"
+   },
+   {
+    "floor": 60,
+    "monster": "Wizard"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Beast_Tower"
+ },
+ {
+  "name": "Beginner's Tower",
+  "floor_count": 20,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 2,
+    "monster": "Dwarf Soldier"
+   },
+   {
+    "floor": 3,
+    "monster": "Zombie"
+   },
+   {
+    "floor": 4,
+    "monster": "Skeleton"
+   },
+   {
+    "floor": 5,
+    "monster": "Goblin"
+   },
+   {
+    "floor": 6,
+    "monster": "Cobolt"
+   },
+   {
+    "floor": 7,
+    "monster": "Automaton"
+   },
+   {
+    "floor": 8,
+    "monster": "Brownie"
+   },
+   {
+    "floor": 9,
+    "monster": "Fairy"
+   },
+   {
+    "floor": 10,
+    "monster": "Alraune"
+   },
+   {
+    "floor": 11,
+    "monster": "Cavian"
+   },
+   {
+    "floor": 12,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 13,
+    "monster": "Fire Elemental"
+   },
+   {
+    "floor": 14,
+    "monster": "Fire Drake"
+   },
+   {
+    "floor": 15,
+    "monster": "Cat Woman"
+   },
+   {
+    "floor": 16,
+    "monster": "Imp"
+   },
+   {
+    "floor": 17,
+    "monster": "Water Elemental"
+   },
+   {
+    "floor": 18,
+    "monster": "Poltergeist"
+   },
+   {
+    "floor": 19,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 20,
+    "monster": "Wizard"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Beginner's_Tower"
+ },
+ {
+  "name": "Bikini Tower",
+  "floor_count": null,
+  "floors": [],
+  "source_url": "https://montowers2.fandom.com/wiki/Bikini_Tower"
+ },
+ {
+  "name": "Corrupt Tower",
+  "floor_count": 60,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Dwarf Soldier"
+   },
+   {
+    "floor": 2,
+    "monster": "Goblin"
+   },
+   {
+    "floor": 3,
+    "monster": "Dwarf Knight"
+   },
+   {
+    "floor": 4,
+    "monster": "Zombie"
+   },
+   {
+    "floor": 5,
+    "monster": "Monk"
+   },
+   {
+    "floor": 6,
+    "monster": "D. Dwarf Guardian"
+   },
+   {
+    "floor": 7,
+    "monster": "Skeleton"
+   },
+   {
+    "floor": 8,
+    "monster": "Ghoul"
+   },
+   {
+    "floor": 9,
+    "monster": "Cavian"
+   },
+   {
+    "floor": 10,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 11,
+    "monster": "Skeleton Warrior"
+   },
+   {
+    "floor": 12,
+    "monster": "Cobolt"
+   },
+   {
+    "floor": 13,
+    "monster": "Siren"
+   },
+   {
+    "floor": 14,
+    "monster": "Automaton"
+   },
+   {
+    "floor": 15,
+    "monster": "Agathion"
+   },
+   {
+    "floor": 16,
+    "monster": "Poltergeist"
+   },
+   {
+    "floor": 17,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 18,
+    "monster": "Werewolf"
+   },
+   {
+    "floor": 19,
+    "monster": "Brownie"
+   },
+   {
+    "floor": 20,
+    "monster": "Fire Elemental"
+   },
+   {
+    "floor": 21,
+    "monster": "Cat Woman"
+   },
+   {
+    "floor": 22,
+    "monster": "Clockwork Soldier"
+   },
+   {
+    "floor": 23,
+    "monster": "Fairy"
+   },
+   {
+    "floor": 24,
+    "monster": "Gnome"
+   },
+   {
+    "floor": 25,
+    "monster": "Light Elemental"
+   },
+   {
+    "floor": 26,
+    "monster": "Witch"
+   },
+   {
+    "floor": 27,
+    "monster": "Shadow Elemental"
+   },
+   {
+    "floor": 28,
+    "monster": "Alraune"
+   },
+   {
+    "floor": 29,
+    "monster": "Hill Giant"
+   },
+   {
+    "floor": 30,
+    "monster": "Fire Drake"
+   },
+   {
+    "floor": 31,
+    "monster": "Imp"
+   },
+   {
+    "floor": 32,
+    "monster": "Wood-Elf Ranger"
+   },
+   {
+    "floor": 33,
+    "monster": "Hill Giant"
+   },
+   {
+    "floor": 34,
+    "monster": "Dark Stalker"
+   },
+   {
+    "floor": 35,
+    "monster": "Green Dragon"
+   },
+   {
+    "floor": 36,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 37,
+    "monster": "Empousa"
+   },
+   {
+    "floor": 38,
+    "monster": "Griffon"
+   },
+   {
+    "floor": 39,
+    "monster": "Blood Hunter"
+   },
+   {
+    "floor": 40,
+    "monster": "Thief"
+   },
+   {
+    "floor": 41,
+    "monster": "Water Elemental"
+   },
+   {
+    "floor": 42,
+    "monster": "Blood Hunter"
+   },
+   {
+    "floor": 43,
+    "monster": "Orc"
+   },
+   {
+    "floor": 44,
+    "monster": "Buddy Bear"
+   },
+   {
+    "floor": 45,
+    "monster": "Vampire Spawn"
+   },
+   {
+    "floor": 46,
+    "monster": "Little Archon"
+   },
+   {
+    "floor": 47,
+    "monster": "Dark-Elf Mage"
+   },
+   {
+    "floor": 48,
+    "monster": "Wood Golem"
+   },
+   {
+    "floor": 49,
+    "monster": "Earth Elemental"
+   },
+   {
+    "floor": 50,
+    "monster": "Angelic Soldier"
+   },
+   {
+    "floor": 51,
+    "monster": "Werefox"
+   },
+   {
+    "floor": 52,
+    "monster": "Red Cap"
+   },
+   {
+    "floor": 53,
+    "monster": "Wind Elemental"
+   },
+   {
+    "floor": 54,
+    "monster": "Fir Bolg"
+   },
+   {
+    "floor": 55,
+    "monster": "White Dragon"
+   },
+   {
+    "floor": 56,
+    "monster": "Lesser Demon"
+   },
+   {
+    "floor": 57,
+    "monster": "Wood-Elf Ranger"
+   },
+   {
+    "floor": 58,
+    "monster": "Harpie"
+   },
+   {
+    "floor": 59,
+    "monster": "Mummy"
+   },
+   {
+    "floor": 60,
+    "monster": "Fallen Angel"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Corrupt_Tower"
+ },
+ {
+  "name": "Evolution Tower (Ancient)",
+  "floor_count": 3,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Petit Anciential"
+   },
+   {
+    "floor": 2,
+    "monster": "Anciential"
+   },
+   {
+    "floor": 3,
+    "monster": "Grand Anciential"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Evolution_Tower_(Ancient)"
+ },
+ {
+  "name": "Evolution Tower (Elemental)",
+  "floor_count": 9,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Petit Lirial"
+   },
+   {
+    "floor": 2,
+    "monster": "Petit Naturial"
+   },
+   {
+    "floor": 3,
+    "monster": "Petit Darkrial"
+   },
+   {
+    "floor": 4,
+    "monster": "Lirial"
+   },
+   {
+    "floor": 5,
+    "monster": "Naturial"
+   },
+   {
+    "floor": 6,
+    "monster": "Darkrial"
+   },
+   {
+    "floor": 7,
+    "monster": "Grand Lirial"
+   },
+   {
+    "floor": 8,
+    "monster": "Grand Naturial"
+   },
+   {
+    "floor": 9,
+    "monster": "Grand Darkrial"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Evolution_Tower_(Elemental)"
+ },
+ {
+  "name": "Evolution Tower (Humanoid)",
+  "floor_count": 3,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Petit Humarial"
+   },
+   {
+    "floor": 2,
+    "monster": "Humarial"
+   },
+   {
+    "floor": 3,
+    "monster": "Grand Humarial"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Evolution_Tower_(Humanoid)"
+ },
+ {
+  "name": "Evolution Tower (Immortal)",
+  "floor_count": 3,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Petit Immortarial"
+   },
+   {
+    "floor": 2,
+    "monster": "Immortarial"
+   },
+   {
+    "floor": 3,
+    "monster": "Grand Immortarial"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Evolution_Tower_(Immortal)"
+ },
+ {
+  "name": "Evolution Tower (Spirit)",
+  "floor_count": 3,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Petit Spirial"
+   },
+   {
+    "floor": 2,
+    "monster": "Spirial"
+   },
+   {
+    "floor": 3,
+    "monster": "Grand Spirial"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Evolution_Tower_(Spirit)"
+ },
+ {
+  "name": "Evolution Tower (Undead)",
+  "floor_count": 3,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Petit Undearial"
+   },
+   {
+    "floor": 2,
+    "monster": "Undearial"
+   },
+   {
+    "floor": 3,
+    "monster": "Grand Undearial"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Evolution_Tower_(Undead)"
+ },
+ {
+  "name": "Evolution Tower (Wild Beast)",
+  "floor_count": 3,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Petit Beastrial"
+   },
+   {
+    "floor": 2,
+    "monster": "Beastrial"
+   },
+   {
+    "floor": 3,
+    "monster": "Grand Beastrial"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Evolution_Tower_(Wild_Beast)"
+ },
+ {
+  "name": "Festival of the Spirits (Spirit)",
+  "floor_count": 30,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Brownie"
+   },
+   {
+    "floor": 2,
+    "monster": "Gnome"
+   },
+   {
+    "floor": 3,
+    "monster": "Earth Elemental"
+   },
+   {
+    "floor": 4,
+    "monster": "Fire Elemental"
+   },
+   {
+    "floor": 5,
+    "monster": "Wind Elemental"
+   },
+   {
+    "floor": 6,
+    "monster": "Light Elemental"
+   },
+   {
+    "floor": 7,
+    "monster": "Water Elemental"
+   },
+   {
+    "floor": 8,
+    "monster": "Shadow Elemental"
+   },
+   {
+    "floor": 9,
+    "monster": "Alseid"
+   },
+   {
+    "floor": 10,
+    "monster": "Pixie"
+   },
+   {
+    "floor": 11,
+    "monster": "Brownie"
+   },
+   {
+    "floor": 12,
+    "monster": "Gnome"
+   },
+   {
+    "floor": 13,
+    "monster": "Earth Elemental"
+   },
+   {
+    "floor": 14,
+    "monster": "Fire Elemental"
+   },
+   {
+    "floor": 15,
+    "monster": "Wind Elemental"
+   },
+   {
+    "floor": 16,
+    "monster": "Light Elemental"
+   },
+   {
+    "floor": 17,
+    "monster": "Water Elemental"
+   },
+   {
+    "floor": 18,
+    "monster": "Shadow Elemental"
+   },
+   {
+    "floor": 19,
+    "monster": "Alseid"
+   },
+   {
+    "floor": 20,
+    "monster": "Maenad"
+   },
+   {
+    "floor": 21,
+    "monster": "Brownie"
+   },
+   {
+    "floor": 22,
+    "monster": "Gnome"
+   },
+   {
+    "floor": 23,
+    "monster": "Earth Elemental"
+   },
+   {
+    "floor": 24,
+    "monster": "Fire Elemental"
+   },
+   {
+    "floor": 25,
+    "monster": "Wind Elemental"
+   },
+   {
+    "floor": 26,
+    "monster": "Light Elemental"
+   },
+   {
+    "floor": 27,
+    "monster": "Water Elemental"
+   },
+   {
+    "floor": 28,
+    "monster": "Shadow Elemental"
+   },
+   {
+    "floor": 29,
+    "monster": "Alseid"
+   },
+   {
+    "floor": 30,
+    "monster": "Nymph"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Festival_of_the_Spirits_(Spirit)"
+ },
+ {
+  "name": "Green Tower",
+  "floor_count": 80,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Dwarf Knight"
+   },
+   {
+    "floor": 2,
+    "monster": "Wood-Elf Druid"
+   },
+   {
+    "floor": 3,
+    "monster": "D. Dwarf Guardian"
+   },
+   {
+    "floor": 4,
+    "monster": "Siren"
+   },
+   {
+    "floor": 5,
+    "monster": "Ninja"
+   },
+   {
+    "floor": 6,
+    "monster": "Ghoul"
+   },
+   {
+    "floor": 7,
+    "monster": "Dark Stalker"
+   },
+   {
+    "floor": 8,
+    "monster": "Monk"
+   },
+   {
+    "floor": 9,
+    "monster": "Dread Merchant"
+   },
+   {
+    "floor": 10,
+    "monster": "Skeleton Warrior"
+   },
+   {
+    "floor": 11,
+    "monster": "Agathion"
+   },
+   {
+    "floor": 12,
+    "monster": "Blood Hunter"
+   },
+   {
+    "floor": 13,
+    "monster": "Fire Elemental"
+   },
+   {
+    "floor": 14,
+    "monster": "Blood Hunter"
+   },
+   {
+    "floor": 15,
+    "monster": "Iron Maid"
+   },
+   {
+    "floor": 16,
+    "monster": "Orc"
+   },
+   {
+    "floor": 17,
+    "monster": "Watery Ghost"
+   },
+   {
+    "floor": 18,
+    "monster": "Light Elemental"
+   },
+   {
+    "floor": 19,
+    "monster": "Fire Drake"
+   },
+   {
+    "floor": 20,
+    "monster": "Wood-Elf Ranger"
+   },
+   {
+    "floor": 21,
+    "monster": "Cat Woman"
+   },
+   {
+    "floor": 22,
+    "monster": "Werewolf"
+   },
+   {
+    "floor": 23,
+    "monster": "Green Dragon"
+   },
+   {
+    "floor": 24,
+    "monster": "Scorpioner"
+   },
+   {
+    "floor": 25,
+    "monster": "Salamander"
+   },
+   {
+    "floor": 26,
+    "monster": "Empousa"
+   },
+   {
+    "floor": 27,
+    "monster": "Clockwork Soldier"
+   },
+   {
+    "floor": 28,
+    "monster": "Thief"
+   },
+   {
+    "floor": 29,
+    "monster": "Lizard Man"
+   },
+   {
+    "floor": 30,
+    "monster": "Dark-Elf Mage"
+   },
+   {
+    "floor": 31,
+    "monster": "Buddy Bear"
+   },
+   {
+    "floor": 32,
+    "monster": "Vampire Spawn"
+   },
+   {
+    "floor": 33,
+    "monster": "Wood Golem"
+   },
+   {
+    "floor": 34,
+    "monster": "Ogre"
+   },
+   {
+    "floor": 35,
+    "monster": "Black Dragon"
+   },
+   {
+    "floor": 36,
+    "monster": "Imp"
+   },
+   {
+    "floor": 37,
+    "monster": "Gnome"
+   },
+   {
+    "floor": 38,
+    "monster": "Angelic Soldier"
+   },
+   {
+    "floor": 39,
+    "monster": "Melting Fiend"
+   },
+   {
+    "floor": 40,
+    "monster": "Hill Giant"
+   },
+   {
+    "floor": 41,
+    "monster": "Earth Elemental"
+   },
+   {
+    "floor": 42,
+    "monster": "Thief"
+   },
+   {
+    "floor": 43,
+    "monster": "Wind Elemental"
+   },
+   {
+    "floor": 44,
+    "monster": "Hill Giant"
+   },
+   {
+    "floor": 45,
+    "monster": "Half-Elf Assasin"
+   },
+   {
+    "floor": 46,
+    "monster": "Cavian"
+   },
+   {
+    "floor": 47,
+    "monster": "Satyrus"
+   },
+   {
+    "floor": 48,
+    "monster": "White Dragon"
+   },
+   {
+    "floor": 49,
+    "monster": "Fir Bolg"
+   },
+   {
+    "floor": 50,
+    "monster": "Lesser Demon"
+   },
+   {
+    "floor": 51,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 52,
+    "monster": "Water Elemental"
+   },
+   {
+    "floor": 53,
+    "monster": "Dwarf Soldier"
+   },
+   {
+    "floor": 54,
+    "monster": "Spriggan"
+   },
+   {
+    "floor": 55,
+    "monster": "Zombie Lady"
+   },
+   {
+    "floor": 56,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 57,
+    "monster": "Empousa"
+   },
+   {
+    "floor": 58,
+    "monster": "Zombie"
+   },
+   {
+    "floor": 59,
+    "monster": "Werefox"
+   },
+   {
+    "floor": 60,
+    "monster": "Harpie"
+   },
+   {
+    "floor": 61,
+    "monster": "Skeleton"
+   },
+   {
+    "floor": 62,
+    "monster": "Mermaid"
+   },
+   {
+    "floor": 63,
+    "monster": "Fire Giant"
+   },
+   {
+    "floor": 64,
+    "monster": "Dwarf Knight"
+   },
+   {
+    "floor": 65,
+    "monster": "Sword Angel"
+   },
+   {
+    "floor": 66,
+    "monster": "Shadow Elemental"
+   },
+   {
+    "floor": 67,
+    "monster": "Griffon"
+   },
+   {
+    "floor": 68,
+    "monster": "Poltergeist"
+   },
+   {
+    "floor": 69,
+    "monster": "Goblin"
+   },
+   {
+    "floor": 70,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 71,
+    "monster": "Cobolt"
+   },
+   {
+    "floor": 72,
+    "monster": "Automaton"
+   },
+   {
+    "floor": 73,
+    "monster": "Brownie"
+   },
+   {
+    "floor": 74,
+    "monster": "Little Archon"
+   },
+   {
+    "floor": 75,
+    "monster": "Centaurus"
+   },
+   {
+    "floor": 76,
+    "monster": "Fairy"
+   },
+   {
+    "floor": 77,
+    "monster": "Alraune"
+   },
+   {
+    "floor": 78,
+    "monster": "Ghoul"
+   },
+   {
+    "floor": 79,
+    "monster": "Andro Sphinx"
+   },
+   {
+    "floor": 80,
+    "monster": "Dryad"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Green_Tower"
+ },
+ {
+  "name": "HellMode Species Tower",
+  "floor_count": null,
+  "floors": [],
+  "source_url": "https://montowers2.fandom.com/wiki/HellMode_Species_Tower"
+ },
+ {
+  "name": "HellMode Species Tower 2",
+  "floor_count": null,
+  "floors": [],
+  "source_url": "https://montowers2.fandom.com/wiki/HellMode_Species_Tower_2"
+ },
+ {
+  "name": "King Tower",
+  "floor_count": null,
+  "floors": [],
+  "source_url": "https://montowers2.fandom.com/wiki/King_Tower"
+ },
+ {
+  "name": "King Tower 2",
+  "floor_count": null,
+  "floors": [],
+  "source_url": "https://montowers2.fandom.com/wiki/King_Tower_2"
+ },
+ {
+  "name": "Lethe of the Dead (HellMode)",
+  "floor_count": 40,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Watery Ghost"
+   },
+   {
+    "floor": 2,
+    "monster": "Dread Merchant"
+   },
+   {
+    "floor": 3,
+    "monster": "Skeleton Warrior"
+   },
+   {
+    "floor": 4,
+    "monster": "Ghoul"
+   },
+   {
+    "floor": 5,
+    "monster": "Blood Hunter"
+   },
+   {
+    "floor": 6,
+    "monster": "Dark Stalker"
+   },
+   {
+    "floor": 7,
+    "monster": "Vampire Spawn"
+   },
+   {
+    "floor": 8,
+    "monster": "Poltergeist"
+   },
+   {
+    "floor": 9,
+    "monster": "Zombie Lady"
+   },
+   {
+    "floor": 10,
+    "monster": "Wight"
+   },
+   {
+    "floor": 11,
+    "monster": "Mummy"
+   },
+   {
+    "floor": 12,
+    "monster": "Vampire Spawn"
+   },
+   {
+    "floor": 13,
+    "monster": "Poltergeist"
+   },
+   {
+    "floor": 14,
+    "monster": "Zombie Lady"
+   },
+   {
+    "floor": 15,
+    "monster": "Wight"
+   },
+   {
+    "floor": 16,
+    "monster": "Mummy"
+   },
+   {
+    "floor": 17,
+    "monster": "Einherjar"
+   },
+   {
+    "floor": 18,
+    "monster": "Scarecrow"
+   },
+   {
+    "floor": 19,
+    "monster": "Vampire"
+   },
+   {
+    "floor": 20,
+    "monster": "Vagabond"
+   },
+   {
+    "floor": 21,
+    "monster": "Dark Stalker"
+   },
+   {
+    "floor": 22,
+    "monster": "Vampire Spawn"
+   },
+   {
+    "floor": 23,
+    "monster": "Poltergeist"
+   },
+   {
+    "floor": 24,
+    "monster": "Zombie Lady"
+   },
+   {
+    "floor": 25,
+    "monster": "Wight"
+   },
+   {
+    "floor": 26,
+    "monster": "Mummy"
+   },
+   {
+    "floor": 27,
+    "monster": "Einherjar"
+   },
+   {
+    "floor": 28,
+    "monster": "Scarecrow"
+   },
+   {
+    "floor": 29,
+    "monster": "Vampire"
+   },
+   {
+    "floor": 30,
+    "monster": "Undead Equus"
+   },
+   {
+    "floor": 40,
+    "monster": "Mythic_Champion"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Lethe_of_the_Dead_(HellMode)"
+ },
+ {
+  "name": "Military Tower",
+  "floor_count": 19,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Sniper"
+   },
+   {
+    "floor": 2,
+    "monster": "Domovoi"
+   },
+   {
+    "floor": 3,
+    "monster": "Man Scorpion"
+   },
+   {
+    "floor": 4,
+    "monster": "Flesh Golem"
+   },
+   {
+    "floor": 5,
+    "monster": "D. Dwarf Guardian"
+   },
+   {
+    "floor": 6,
+    "monster": "Skeleton Warrior"
+   },
+   {
+    "floor": 7,
+    "monster": "Sniper"
+   },
+   {
+    "floor": 8,
+    "monster": "Domovoi"
+   },
+   {
+    "floor": 9,
+    "monster": "Man Scorpion"
+   },
+   {
+    "floor": 1,
+    "monster": "Sniper"
+   },
+   {
+    "floor": 2,
+    "monster": "Domovoi"
+   },
+   {
+    "floor": 3,
+    "monster": "Man Scorpion"
+   },
+   {
+    "floor": 4,
+    "monster": "Flesh Golem"
+   },
+   {
+    "floor": 5,
+    "monster": "Elf Commander"
+   },
+   {
+    "floor": 6,
+    "monster": "Ocean Horror"
+   },
+   {
+    "floor": 7,
+    "monster": "Bagheera"
+   },
+   {
+    "floor": 8,
+    "monster": "Dominion"
+   },
+   {
+    "floor": 9,
+    "monster": "Ifrit"
+   },
+   {
+    "floor": 1,
+    "monster": "Sniper"
+   },
+   {
+    "floor": 2,
+    "monster": "Domovoi"
+   },
+   {
+    "floor": 3,
+    "monster": "Man Scorpion"
+   },
+   {
+    "floor": 4,
+    "monster": "Flesh Golem"
+   },
+   {
+    "floor": 5,
+    "monster": "Elf Commander"
+   },
+   {
+    "floor": 6,
+    "monster": "Ocean Horror"
+   },
+   {
+    "floor": 7,
+    "monster": "Bagheera"
+   },
+   {
+    "floor": 8,
+    "monster": "Dominion"
+   },
+   {
+    "floor": 9,
+    "monster": "Ifrit"
+   },
+   {
+    "floor": 10,
+    "monster": "Coastal Giant"
+   },
+   {
+    "floor": 11,
+    "monster": "Sniper"
+   },
+   {
+    "floor": 12,
+    "monster": "Domovoi"
+   },
+   {
+    "floor": 13,
+    "monster": "Man Scorpion"
+   },
+   {
+    "floor": 14,
+    "monster": "Flesh Golem"
+   },
+   {
+    "floor": 15,
+    "monster": "Elf Commander"
+   },
+   {
+    "floor": 16,
+    "monster": "Ocean Horror"
+   },
+   {
+    "floor": 17,
+    "monster": "Bagheera"
+   },
+   {
+    "floor": 18,
+    "monster": "Dominion"
+   },
+   {
+    "floor": 19,
+    "monster": "Ifrit"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Military_Tower"
+ },
+ {
+  "name": "Military Tower 2",
+  "floor_count": null,
+  "floors": [],
+  "source_url": "https://montowers2.fandom.com/wiki/Military_Tower_2"
+ },
+ {
+  "name": "MonTowers Collab 01",
+  "floor_count": null,
+  "floors": [],
+  "source_url": "https://montowers2.fandom.com/wiki/MonTowers_Collab_01"
+ },
+ {
+  "name": "Pinnacle of Evolution (Hellmode)",
+  "floor_count": 40,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Wood-Elf Druid"
+   },
+   {
+    "floor": 2,
+    "monster": "D. Dwarf Guardian"
+   },
+   {
+    "floor": 3,
+    "monster": "Dwarf Knight"
+   },
+   {
+    "floor": 4,
+    "monster": "Wood-Elf Ranger"
+   },
+   {
+    "floor": 5,
+    "monster": "Dwarf Soldier"
+   },
+   {
+    "floor": 6,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 7,
+    "monster": "Blade Witch"
+   },
+   {
+    "floor": 8,
+    "monster": "Elf Fighter"
+   },
+   {
+    "floor": 9,
+    "monster": "Kunoichi"
+   },
+   {
+    "floor": 10,
+    "monster": "Monk"
+   },
+   {
+    "floor": 11,
+    "monster": "Ninja"
+   },
+   {
+    "floor": 12,
+    "monster": "Thief"
+   },
+   {
+    "floor": 13,
+    "monster": "Half-Elf Assasin"
+   },
+   {
+    "floor": 14,
+    "monster": "Dark-Elf Mage"
+   },
+   {
+    "floor": 15,
+    "monster": "Witch"
+   },
+   {
+    "floor": 16,
+    "monster": "Wizard"
+   },
+   {
+    "floor": 17,
+    "monster": "Blade Witch"
+   },
+   {
+    "floor": 18,
+    "monster": "Elf Fighter"
+   },
+   {
+    "floor": 19,
+    "monster": "Kunoichi"
+   },
+   {
+    "floor": 20,
+    "monster": "Dwarf Cleric"
+   },
+   {
+    "floor": 21,
+    "monster": "Ninja"
+   },
+   {
+    "floor": 22,
+    "monster": "Thief"
+   },
+   {
+    "floor": 23,
+    "monster": "Half-Elf Assasin"
+   },
+   {
+    "floor": 24,
+    "monster": "Dark-Elf Mage"
+   },
+   {
+    "floor": 25,
+    "monster": "Witch"
+   },
+   {
+    "floor": 26,
+    "monster": "Wizard"
+   },
+   {
+    "floor": 27,
+    "monster": "Blade Witch"
+   },
+   {
+    "floor": 28,
+    "monster": "Elf Fighter"
+   },
+   {
+    "floor": 29,
+    "monster": "Kunoichi"
+   },
+   {
+    "floor": 30,
+    "monster": "Royal Guard"
+   },
+   {
+    "floor": 31,
+    "monster": "Ninja"
+   },
+   {
+    "floor": 32,
+    "monster": "Thief"
+   },
+   {
+    "floor": 33,
+    "monster": "Half-Elf Assasin"
+   },
+   {
+    "floor": 34,
+    "monster": "Dark-Elf Mage"
+   },
+   {
+    "floor": 35,
+    "monster": "Witch"
+   },
+   {
+    "floor": 36,
+    "monster": "Wizard"
+   },
+   {
+    "floor": 37,
+    "monster": "Blade Witch"
+   },
+   {
+    "floor": 38,
+    "monster": "Elf Fighter"
+   },
+   {
+    "floor": 39,
+    "monster": "Kunoichi"
+   },
+   {
+    "floor": 40,
+    "monster": "Necromancer"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Pinnacle_of_Evolution_(Hellmode)"
+ },
+ {
+  "name": "Pinnacle of Evolution (Humanoid)",
+  "floor_count": 30,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 2,
+    "monster": "Dwarf Knight"
+   },
+   {
+    "floor": 3,
+    "monster": "D. Dwarf Guardian"
+   },
+   {
+    "floor": 4,
+    "monster": "Wood-Elf Druid"
+   },
+   {
+    "floor": 5,
+    "monster": "Thief"
+   },
+   {
+    "floor": 6,
+    "monster": "Monk"
+   },
+   {
+    "floor": 7,
+    "monster": "Ninja"
+   },
+   {
+    "floor": 8,
+    "monster": "Witch"
+   },
+   {
+    "floor": 9,
+    "monster": "Half-Elf Assasin"
+   },
+   {
+    "floor": 10,
+    "monster": "Blade Witch"
+   },
+   {
+    "floor": 11,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 12,
+    "monster": "Dwarf Knight"
+   },
+   {
+    "floor": 13,
+    "monster": "D. Dwarf Guardian"
+   },
+   {
+    "floor": 14,
+    "monster": "Wood-Elf Druid"
+   },
+   {
+    "floor": 15,
+    "monster": "Thief"
+   },
+   {
+    "floor": 16,
+    "monster": "Monk"
+   },
+   {
+    "floor": 17,
+    "monster": "Ninja"
+   },
+   {
+    "floor": 18,
+    "monster": "Witch"
+   },
+   {
+    "floor": 19,
+    "monster": "Half-Elf Assasin"
+   },
+   {
+    "floor": 20,
+    "monster": "Elf Fighter"
+   },
+   {
+    "floor": 21,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 22,
+    "monster": "Dwarf Knight"
+   },
+   {
+    "floor": 23,
+    "monster": "D. Dwarf Guardian"
+   },
+   {
+    "floor": 24,
+    "monster": "Wood-Elf Druid"
+   },
+   {
+    "floor": 25,
+    "monster": "Thief"
+   },
+   {
+    "floor": 26,
+    "monster": "Monk"
+   },
+   {
+    "floor": 27,
+    "monster": "Ninja"
+   },
+   {
+    "floor": 28,
+    "monster": "Witch"
+   },
+   {
+    "floor": 29,
+    "monster": "Half-Elf Assasin"
+   },
+   {
+    "floor": 30,
+    "monster": "Kunoichi"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Pinnacle_of_Evolution_(Humanoid)"
+ },
+ {
+  "name": "Silent Tower",
+  "floor_count": 40,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Wood-Elf Ranger"
+   },
+   {
+    "floor": 2,
+    "monster": "Goblin"
+   },
+   {
+    "floor": 3,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 4,
+    "monster": "Dwarf Soldier"
+   },
+   {
+    "floor": 5,
+    "monster": "Cavian"
+   },
+   {
+    "floor": 6,
+    "monster": "Dark Stalker"
+   },
+   {
+    "floor": 7,
+    "monster": "Zombie"
+   },
+   {
+    "floor": 8,
+    "monster": "Blood Hunter"
+   },
+   {
+    "floor": 9,
+    "monster": "Skeleton"
+   },
+   {
+    "floor": 10,
+    "monster": "Vampire Spawn"
+   },
+   {
+    "floor": 11,
+    "monster": "Orc"
+   },
+   {
+    "floor": 12,
+    "monster": "Thief"
+   },
+   {
+    "floor": 13,
+    "monster": "Cat Woman"
+   },
+   {
+    "floor": 14,
+    "monster": "Buddy Bear"
+   },
+   {
+    "floor": 15,
+    "monster": "Cupid"
+   },
+   {
+    "floor": 16,
+    "monster": "Cobolt"
+   },
+   {
+    "floor": 17,
+    "monster": "Lesser Demon"
+   },
+   {
+    "floor": 18,
+    "monster": "Dark-Elf Mage"
+   },
+   {
+    "floor": 19,
+    "monster": "Automaton"
+   },
+   {
+    "floor": 20,
+    "monster": "Angelic Soldier"
+   },
+   {
+    "floor": 21,
+    "monster": "Wood Golem"
+   },
+   {
+    "floor": 22,
+    "monster": "Brownie"
+   },
+   {
+    "floor": 23,
+    "monster": "Imp"
+   },
+   {
+    "floor": 24,
+    "monster": "Poltergeist"
+   },
+   {
+    "floor": 25,
+    "monster": "Fire Elemental"
+   },
+   {
+    "floor": 26,
+    "monster": "Earth Elemental"
+   },
+   {
+    "floor": 27,
+    "monster": "Werefox"
+   },
+   {
+    "floor": 28,
+    "monster": "Little Archon"
+   },
+   {
+    "floor": 29,
+    "monster": "Fairy"
+   },
+   {
+    "floor": 30,
+    "monster": "White Dragon"
+   },
+   {
+    "floor": 31,
+    "monster": "Wind Elemental"
+   },
+   {
+    "floor": 32,
+    "monster": "Alraune"
+   },
+   {
+    "floor": 33,
+    "monster": "Water Elemental"
+   },
+   {
+    "floor": 34,
+    "monster": "Pegasus"
+   },
+   {
+    "floor": 35,
+    "monster": "Fire Drake"
+   },
+   {
+    "floor": 36,
+    "monster": "Fir Bolg"
+   },
+   {
+    "floor": 37,
+    "monster": "Miniman Watcher"
+   },
+   {
+    "floor": 38,
+    "monster": "Harpie"
+   },
+   {
+    "floor": 39,
+    "monster": "Red Cap"
+   },
+   {
+    "floor": 40,
+    "monster": "Wight"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Silent_Tower"
+ },
+ {
+  "name": "Sports Tower",
+  "floor_count": null,
+  "floors": [],
+  "source_url": "https://montowers2.fandom.com/wiki/Sports_Tower"
+ },
+ {
+  "name": "Tower of the Humanoid Queen",
+  "floor_count": 6,
+  "floors": [
+   {
+    "floor": 1,
+    "monster": "Catos"
+   },
+   {
+    "floor": 2,
+    "monster": "Duelist"
+   },
+   {
+    "floor": 3,
+    "monster": "Half-Elf Assasin"
+   },
+   {
+    "floor": 4,
+    "monster": "Wizard"
+   },
+   {
+    "floor": 5,
+    "monster": "Dwarf Deep Lord"
+   },
+   {
+    "floor": 6,
+    "monster": "Shining Empress"
+   }
+  ],
+  "source_url": "https://montowers2.fandom.com/wiki/Tower_of_the_Humanoid_Queen"
+ }
+]

@@ -1,0 +1,14 @@
+{
+  "id": "example-monster",
+  "name": "Example Monster",
+  "artist": "Your Name",
+  "license": "CC-BY-4.0",
+  "rarity": "rare",
+  "attribute": "light",
+  "species": "spirit",
+  "type": "normal",
+  "abilities": ["critical", "dodge", "regeneration"],
+  "stats": {"hp": 3200, "atk": 900, "def": 120},
+  "growth": {"hp": 45, "atk": 30, "def": 3},
+  "flavor": "Replace this with one or two sentences of your own."
+}

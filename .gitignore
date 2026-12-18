@@ -1,0 +1,9 @@
+# Placeholder art from the original games: local development only, never commit
+montowers-monsters/
+*.apk
+save*.json
+opentowers-save.json
+.DS_Store
+
+# Generated PWA icons (tools/make_icons.py)
+icons/*.png

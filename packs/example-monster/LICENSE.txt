@@ -1,0 +1,3 @@
+Art in this pack is licensed CC-BY-4.0 by the artist named in
+monster.json. Replace form1.png, form2.png, form3.png with your own
+original art before submitting.

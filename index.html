@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenTowers</title>
+<meta name="description" content="Offline-first open-source monster tower game. No gacha, no timers, no server.">
+<meta name="theme-color" content="#221a38">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>OpenTowers</h1>
+    <p id="status" aria-live="polite">Loading…</p>
+    <p>
+      <button id="installBtn" hidden>Install app</button>
+      <span id="netBadge" class="badge"></span>
+    </p>
+    <nav id="tabs">
+      <button data-tab="battle" class="sel">Battle</button>
+      <button data-tab="party">Party</button>
+      <button data-tab="collection">Collection</button>
+      <button data-tab="mix">Mix lab</button>
+      <button data-tab="field">Field</button>
+      <button data-tab="packs">Packs &amp; save</button>
+    </nav>
+  </header>
+
+  <section id="tab-battle" class="tab">
+    <div class="grid">
+      <div class="card">
+        <h2>Towers</h2>
+        <label>Tower <select id="towerSel"></select></label>
+        <div id="floors"></div>
+        <p class="small">30 floors per tower, boss every 10th. Clear floors in order,
+        replay any cleared floor to farm its capture coin. Pity guarantees a coin
+        after enough wins, shown per monster in Collection.</p>
+      </div>
+      <div class="card">
+        <h2 id="battleTitle">Choose a floor</h2>
+        <div id="enemy"></div>
+        <div class="party" id="partyArt"></div>
+        <p id="formationLine" class="small"></p>
+        <div id="bar" role="img" aria-label="Pendulum timing bar, green center is the sweet spot"><div id="needle"></div></div>
+        <button id="attackBtn" disabled>Attack (stop the pendulum)</button>
+        <button id="potionBtn">Use HP potion</button>
+        <button id="restBtn">Rest party (20 coins)</button>
+        <div id="log" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-party" class="tab" hidden>
+    <div class="card">
+      <h2>Party</h2>
+      <p class="small">Three primary monsters fight. Each can have a support monster
+      behind it granting +10% of its stats. Tap a slot to clear it, then tap a
+      monster below to assign it to the first empty slot of the chosen kind.</p>
+      <p>Assign to:
+        <button id="assignPrimary" class="sel">Primary</button>
+        <button id="assignSupport">Support</button>
+      </p>
+      <div id="slots"></div>
+      <h3>Your monsters</h3>
+      <div id="owned"></div>
+    </div>
+  </section>
+
+  <section id="tab-collection" class="tab" hidden>
+    <div class="card">
+      <h2>Collection</h2>
+      <p>
+        <input id="search" type="search" placeholder="Search name, species, attribute…">
+        <select id="rarityFilter">
+          <option value="">All rarities</option><option>common</option><option>uncommon</option>
+          <option>rare</option><option>legend</option><option>unique</option>
+        </select>
+        <label><input type="checkbox" id="ownedOnly"> Owned only</label>
+      </p>
+      <div id="collection"></div>
+    </div>
+  </section>
+
+  <section id="tab-mix" class="tab" hidden>
+    <div class="card">
+      <h2>Mix lab</h2>
+      <p class="small">Recipes from the original games. Ingredients are not consumed;
+      mixing costs 50 coins and the result joins at level 5. Recipes whose
+      ingredients are not in the roster yet wait for contributor equivalents.</p>
+      <div id="mixList"></div>
+    </div>
+  </section>
+
+  <section id="tab-field" class="tab" hidden>
+    <div class="card">
+      <h2>Field</h2>
+      <p class="small">Harvest evolution stones. No energy, no waiting: each run
+      costs 10 coins and yields 1 to 3 stones, sometimes a potion.</p>
+      <button id="fieldBtn">Harvest stones (10 coins)</button>
+      <div id="fieldLog"></div>
+      <h3>Evolution</h3>
+      <p class="small">Form 2 at level 10 (200 coins, 3 stones), form 3 at level 25
+      (800 coins, 10 stones). Rebirth at form 3 level 30 resets to level 1 with
+      +20% stats per rebirth, so early favorites stay viable. Evolve and rebirth
+      buttons are on each monster in the Party tab.</p>
+    </div>
+  </section>
+
+  <section id="tab-packs" class="tab" hidden>
+    <div class="card">
+      <h2>Contribute a monster</h2>
+      <p class="small">Import a contributor pack: select its <code>monster.json</code>
+      plus <code>form1.png</code>, <code>form2.png</code>, <code>form3.png</code> together.
+      Original art only, CC0 or CC-BY. See CONTRIBUTING_ART.md in the repo.
+      Imported monsters are stored locally in IndexedDB and join your collection.</p>
+      <input id="packInput" type="file" multiple accept=".json,image/png,image/jpeg,image/webp">
+      <div id="packLog"></div>
+      <h2>Save</h2>
+      <p class="small">Save lives in IndexedDB on this device. Export regularly;
+      import restores on any device. No account, no server.</p>
+      <button id="exportBtn">Export save JSON</button>
+      <label class="buttonlike">Import save <input id="importInput" type="file" accept=".json" hidden></label>
+      <button id="resetBtn">Reset save</button>
+    </div>
+  </section>
+</main>
+<script src="data/roster.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
