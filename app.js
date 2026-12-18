@@ -51,10 +51,12 @@ const FLOORS = 30;
 
 /* ---------- State ---------- */
 function freshState() {
-  const starters = ROSTER.slice(0, 3).map(m => m.id);
+  const starterNames = ["Mermaid", "Wood-Elf Druid", "Dragonute"];
+  const starters = starterNames.map(n => (ROSTER.find(m => m.name === n) || {}).id).filter(Boolean);
+  while (starters.length < 3) starters.push(ROSTER[starters.length].id);
   const owned = {}, hp = {};
   for (const id of starters) { owned[id] = { lvl: 1, xp: 0, form: 0, rebirth: 0 }; hp[id] = Logic.stats(byId[id], owned[id]).hp; }
-  return { v: 2, coins: 150, stones: 3, potions: 3, unlocked: 1, owned, hp,
+  return { v: 2, coins: 300, stones: 5, potions: 5, unlocked: 1, owned, hp,
            party: starters, support: [null, null, null], pity: {}, custom: [] };
 }
 let S = freshState();
@@ -103,11 +105,15 @@ function monStats(id) {
     supportId ? byId[supportId] : null, supportId ? ownedRec(supportId) : null);
 }
 function artHTML(m, form, label) {
-  let img = "";
-  if (m.forms && m.forms[form]) img = `<img class="single" src="${m.forms[form]}" alt="">`;
-  else if (m.sheet) img = `<img src="${esc(encodeURI(m.sheet))}" style="left:${-form * 100}%" onerror="this.remove()" alt="">`;
-  return `<div class="art">${img}<div class="label">${esc(label || m.name)}</div></div>`;
+  // Contributor art wins, then local placeholder sheets (dev only),
+  // then the original procedural placeholder portrait.
+  let inner = "";
+  if (m.forms && m.forms[form]) inner = `<img class="single" src="${m.forms[form]}" alt="">`;
+  else if (m.sheet) inner = `<img src="${esc(encodeURI(m.sheet))}" style="left:${-form * 100}%" onerror="this.outerHTML=window.__ph(this.dataset.mid,${form})" data-mid="${esc(m.id)}" alt="">`;
+  else inner = PlaceholderArt.portrait(m, form);
+  return `<div class="art">${inner}<div class="label">${esc(label || m.name)}</div></div>`;
 }
+window.__ph = (id, form) => PlaceholderArt.portrait(byId[id], form);
 function log(t) { $("log").textContent = t + "\n" + $("log").textContent; }
 function renderStatus() {
   $("status").textContent =
@@ -123,13 +129,15 @@ function formationLine() {
 }
 
 /* ---------- Battle ---------- */
-let B = null, needle = 0, dir = 1, raf = null;
-function tick() {
-  needle += dir * 1.7;
-  if (needle > 100 || needle < 0) dir *= -1;
+let B = null, needle = 0, raf = null, needleStart = 0;
+function tick(ts) {
+  if (!needleStart) needleStart = ts;
+  const phase = ((ts - needleStart) % 2600) / 2600;
+  needle = 50 + 50 * Math.sin(phase * Math.PI * 2 - Math.PI / 2);
   $("needle").style.left = `calc(${needle}% - 3px)`;
   raf = requestAnimationFrame(tick);
 }
+function startNeedle() { cancelAnimationFrame(raf); needleStart = 0; raf = requestAnimationFrame(tick); }
 function renderTowers() {
   const sel = $("towerSel");
   if (!sel.options.length) {
@@ -146,16 +154,27 @@ function renderTowers() {
     b.onclick = () => startBattle(ti, +b.dataset.floor));
 }
 function renderPartyArt() {
-  $("partyArt").innerHTML = S.party.map(id => artHTML(byId[id], ownedRec(id).form)).join("");
+  $("partyArt").innerHTML = S.party.map(id => {
+    const st = monStats(id), cur = Math.max(0, Math.round(S.hp[id] ?? st.hp));
+    return `<div class="partyMon">${artHTML(byId[id], ownedRec(id).form)}
+      <div class="hpbar small"><div style="width:${Math.round(cur / st.hp * 100)}%"></div></div>
+      <div class="small" style="text-align:center">Lv ${ownedRec(id).lvl} · HP ${cur}/${st.hp}</div></div>`;
+  }).join("");
   formationLine();
+}
+function healParty() { for (const id of Object.keys(S.owned)) S.hp[id] = monStats(id).hp; }
+function nextFloor() {
+  const n = Math.min(S.unlocked, TOWERS.length * FLOORS);
+  const ti = Math.floor((n - 1) / FLOORS), floor = ((n - 1) % FLOORS) + 1;
+  $("towerSel").value = ti; renderTowers(); startBattle(ti, floor);
 }
 function startBattle(ti, floor) {
   if (!S.party.length) return log("Pick a party first (Party tab).");
   const tower = TOWERS[ti];
   const pool = tower.pool;
-  const ei = pool[(floor * 7 + ti * 3) % pool.length];
+  const ei = pool[(floor - 1) % pool.length];
   const boss = floor % 10 === 0;
-  const lvl = Math.max(1, ti * 4 + Math.ceil(floor / 2));
+  const lvl = Math.max(1, ti * 3 + Math.ceil(floor / 3));
   const st = Logic.enemyStats(byId[ei], lvl, boss);
   B = { ti, floor, ei, ehp: st.hp, emax: st.hp, eatk: st.atk, edef: st.def,
         streak: 0, charged: {}, soulUsed: {} };
@@ -163,10 +182,12 @@ function startBattle(ti, floor) {
     `${tower.name} Tower, floor ${floor}${boss ? " (boss)" : ""} vs ${byId[ei].name} Lv ${lvl}`;
   const cfg = Logic.RARITY[byId[ei].rarity];
   $("enemy").innerHTML = artHTML(byId[ei], Logic.formForLevel(lvl, byId[ei].rarity)) +
+    `<div class="hpbar"><div id="ehpFill" style="width:100%"></div></div>` +
     `<p style="text-align:center">Enemy HP <b id="ehp">${B.ehp}</b>/${B.emax} · ATK ${B.eatk} · DEF ${B.edef}` +
     ` · ${byId[ei].rarity} · capture ${Math.round(cfg.capture * 100)}% (pity ${S.pity[ei] || 0}/${cfg.pity})</p>`;
+  $("result").innerHTML = "";
   $("attackBtn").disabled = false;
-  cancelAnimationFrame(raf); tick();
+  startNeedle();
   log(`Encounter: ${byId[ei].name}. Stop the pendulum in the green to strike first and hard.`);
   renderPartyArt();
 }
@@ -212,7 +233,12 @@ function enemyTurn() {
 }
 function lose() {
   $("attackBtn").disabled = true; cancelAnimationFrame(raf);
-  log("Party wiped. Rest, farm an earlier floor, or mix a stronger monster. Nothing is permanently lost.");
+  const ti = B.ti, floor = B.floor;
+  healParty();
+  log("Party wiped, but nobody is lost and everyone is healed. Try again or farm an earlier floor.");
+  $("result").innerHTML = `<div class="banner lose">Defeat on floor ${floor}. Party healed, nothing lost.
+    <button id="retryBtn">Retry floor ${floor}</button></div>`;
+  $("retryBtn").onclick = () => startBattle(ti, floor);
   B = null; save(); renderAll();
 }
 function attack() {
@@ -233,6 +259,7 @@ function attack() {
     if (B.ehp <= 0) break;
   }
   const ehpEl = $("ehp"); if (ehpEl) ehpEl.textContent = Math.max(0, B.ehp);
+  const fill = $("ehpFill"); if (fill) fill.style.width = Math.max(0, B.ehp / B.emax * 100) + "%";
   if (B.ehp <= 0) return win();
   if (q.first) enemyTurn();
   save(); renderPartyArt();
@@ -241,11 +268,11 @@ function win() {
   $("attackBtn").disabled = true; cancelAnimationFrame(raf);
   const n = B.ti * FLOORS + B.floor;
   S.unlocked = Math.max(S.unlocked, Math.min(TOWERS.length * FLOORS, n + 1));
-  const coins = 15 + B.ti * 8 + B.floor;
+  const coins = 30 + B.ti * 10 + B.floor * 2;
   S.coins += coins;
   if (B.floor % 10 === 0) { S.stones += 2; log("Boss drop: 2 evolution stones."); }
   if (Math.random() < 0.25) { S.potions++; log("Found an HP potion."); }
-  const xp = 20 + B.ti * 12 + B.floor * 2;
+  const xp = 35 + B.ti * 15 + B.floor * 3;
   for (const id of S.party) {
     const rec = ownedRec(id); rec.xp += xp;
     while (rec.xp >= Logic.xpForLevel(rec.lvl)) {
@@ -257,19 +284,28 @@ function win() {
         if ((S.hp[pid] ?? 0) > 0) S.hp[pid] = Math.min(monStats(pid).hp, S.hp[pid] + Math.round(monStats(pid).hp * 0.1));
   }
   const enemy = byId[B.ei];
+  let captureMsg = "";
   if (!S.owned[B.ei]) {
     const roll = Logic.captureRoll(enemy.rarity, S.pity[B.ei] || 0);
     if (roll.caught) {
       S.owned[B.ei] = { lvl: 1, xp: 0, form: 0, rebirth: 0 };
       S.hp[B.ei] = Logic.stats(enemy, S.owned[B.ei]).hp;
       delete S.pity[B.ei];
+      captureMsg = `${enemy.name} captured!`;
       log(`Capture coin${roll.guaranteed ? " (pity)" : ""}! ${enemy.name} joined your collection.`);
     } else {
       S.pity[B.ei] = (S.pity[B.ei] || 0) + 1;
+      captureMsg = `No coin yet (${S.pity[B.ei]}/${Logic.RARITY[enemy.rarity].pity} pity)`;
       log(`No capture coin (${S.pity[B.ei]}/${Logic.RARITY[enemy.rarity].pity} toward pity). Replay the floor to farm it.`);
     }
   } else { S.coins += 25; log("Duplicate coin converted to 25 coins."); }
   log(`Victory on floor ${B.floor}. +${coins} coins, +${xp} XP to party.`);
+  const ti = B.ti, floor = B.floor, caught = S.owned[B.ei] && captureMsg;
+  healParty();
+  $("result").innerHTML = `<div class="banner win">Victory! +${coins} coins · +${xp} XP${captureMsg ? " · " + captureMsg : ""}
+    <button id="nextBtn">Next floor</button> <button id="replayBtn">Replay floor ${floor}</button></div>`;
+  $("nextBtn").onclick = nextFloor;
+  $("replayBtn").onclick = () => startBattle(ti, floor);
   B = null; save(); renderAll();
 }
 
@@ -386,10 +422,8 @@ $("fieldBtn").onclick = () => {
   save(); renderAll();
 };
 $("restBtn").onclick = () => {
-  if (S.coins < 20) return log("Need 20 coins to rest.");
-  S.coins -= 20;
-  for (const id of Object.keys(S.owned)) S.hp[id] = monStats(id).hp;
-  log("Party fully rested. No waiting timer.");
+  healParty();
+  log("Party fully rested. Free, no waiting timer.");
   save(); renderAll();
 };
 $("potionBtn").onclick = () => {
@@ -400,6 +434,10 @@ $("potionBtn").onclick = () => {
   save(); renderPartyArt();
 };
 $("attackBtn").onclick = attack;
+$("bar").onclick = () => { if (B) attack(); };
+document.addEventListener("keydown", e => {
+  if (e.code === "Space" && B && !$("tab-battle").hidden) { e.preventDefault(); attack(); }
+});
 
 /* ---------- Tabs ---------- */
 $("tabs").querySelectorAll("button").forEach(b => b.onclick = () => {
@@ -494,4 +532,8 @@ if ("serviceWorker" in navigator && location.protocol.startsWith("http"))
 
 /* ---------- Boot ---------- */
 function renderAll() { renderStatus(); renderTowers(); renderPartyArt(); renderParty(); renderCollection(); renderMix(); }
-loadState().then(() => { netBadge(); renderAll(); log("Welcome to OpenTowers. Pick a tower floor to battle."); });
+loadState().then(() => {
+  netBadge(); renderAll();
+  log("Welcome to OpenTowers. Stop the pendulum in the green, capture monsters, climb!");
+  nextFloor();
+});

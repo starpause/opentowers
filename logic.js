@@ -2,11 +2,11 @@
 (function (root) {
   "use strict";
   const RARITY = {
-    common:   { capture: 0.40, pity: 5,  maxLevel: [20, 35, 50] },
-    uncommon: { capture: 0.28, pity: 8,  maxLevel: [30, 50, 70] },
-    rare:     { capture: 0.16, pity: 12, maxLevel: [50, 75, 100] },
-    legend:   { capture: 0.08, pity: 20, maxLevel: [50, 75, 100] },
-    unique:   { capture: 0.04, pity: 30, maxLevel: [50, 75, 100] },
+    common:   { capture: 0.60, pity: 3,  maxLevel: [20, 35, 50] },
+    uncommon: { capture: 0.45, pity: 5,  maxLevel: [30, 50, 70] },
+    rare:     { capture: 0.30, pity: 8, maxLevel: [50, 75, 100] },
+    legend:   { capture: 0.18, pity: 12, maxLevel: [50, 75, 100] },
+    unique:   { capture: 0.10, pity: 20, maxLevel: [50, 75, 100] },
   };
   const RECIPES = [
     ["Catos","Cat Woman","Dwarf Soldier"],["Death Watcher","Zombie","Vampire Spawn"],
@@ -44,14 +44,14 @@
   }
   function enemyStats(mon, level, boss) {
     const st = stats(mon, { lvl: level, form: formForLevel(level, mon.rarity) });
-    if (boss) { st.hp = Math.round(st.hp * 3); st.atk = Math.round(st.atk * 1.5); }
+    if (boss) { st.hp = Math.round(st.hp * 2.2); st.atk = Math.round(st.atk * 1.3); }
     return st;
   }
   function pendulumQuality(position) { // position 0..100, sweet spot 50
     const q = Math.abs(position - 50);
-    if (q < 5) return { mult: 1.6, first: true, label: "Perfect" };
-    if (q < 15) return { mult: 1.25, first: true, label: "Great" };
-    if (q < 30) return { mult: 1.0, first: true, label: "Good" };
+    if (q < 8) return { mult: 1.6, first: true, label: "Perfect" };
+    if (q < 20) return { mult: 1.25, first: true, label: "Great" };
+    if (q < 35) return { mult: 1.0, first: true, label: "Good" };
     return { mult: 0.55, first: false, label: "Miss" };
   }
   function damage(atk, def, mult, rand) {
@@ -77,7 +77,7 @@
   function evolveCost(form) { // form 0->1, 1->2
     return form === 0 ? { coins: 200, stones: 3, minLevel: 10 } : { coins: 800, stones: 10, minLevel: 25 };
   }
-  function xpForLevel(level) { return level * 50; }
+  function xpForLevel(level) { return level * 40; }
 
   const api = { RARITY, RECIPES, FORMATIONS, formForLevel, stats, enemyStats,
     pendulumQuality, damage, captureRoll, activeFormations, formationMults, evolveCost, xpForLevel };

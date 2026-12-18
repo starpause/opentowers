@@ -6,10 +6,15 @@ by floor, stop a pendulum in the sweet spot to strike first, capture
 monster coins, evolve through three forms, and mix pairs into new
 monsters. No gacha, no energy timers, no server, no account.
 
-Players contribute their own monster art as packs (see
-CONTRIBUTING_ART.md). The original MonTowers / MonTowers2 sprite sheets
-are used locally as placeholders during development only and must not
-be redistributed with this project.
+🎨 **The monster art is placeholder and needs you.** Every portrait in
+the game right now is generated placeholder art. Pick a monster, draw
+its three forms, and open a pull request: accepted art becomes the
+monster every player captures. See CONTRIBUTING_ART.md.
+
+The original MonTowers / MonTowers2 sprite sheets are copyrighted by
+Buffstone, so they are not in this repo and must not be redistributed
+with this project. That is exactly why contributor art matters: it is
+how this game gets real monsters.
 
 ## Play it
 
@@ -20,9 +25,8 @@ browser menu or the in-game Install button. It works fully offline
 after first load. The Pages workflow in `.github/workflows/pages.yml`
 generates the PWA icons and deploys on every push to `main`.
 
-Placeholder monster art is not in this repo, so the hosted version
-shows named placeholder panels until contributor art packs replace
-them. Running locally next to the placeholder sheet folder shows art.
+Every monster shows an original generated placeholder portrait until a
+contributor art pack replaces it via pull request.
 
 ## Run it locally
 
@@ -37,10 +41,10 @@ python3 -m http.server 8765
 ```
 
 Opening `index.html` as a file also works for play, without install or
-offline caching. If the placeholder sheet folder sits at
-`../montowers-monsters/montowers-monsters/` relative to this folder,
-monster art shows; otherwise named placeholder panels show and the
-game still plays.
+offline caching. If a local reference sheet folder sits at
+`../montowers-monsters/montowers-monsters/` relative to this folder, it
+shows during local development only; the hosted game uses generated
+placeholder portraits.
 
 Features: 22 towers x 30 floors (660 floors, boss every 10th),
 3 primary + 3 support monsters, pendulum timing with streak bonus,

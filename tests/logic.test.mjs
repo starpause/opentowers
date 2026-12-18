@@ -16,12 +16,12 @@ test("stats scale with level, form, rebirth, support", () => {
 test("pendulum quality bands", () => {
   assert.equal(Logic.pendulumQuality(50).label, "Perfect");
   assert.equal(Logic.pendulumQuality(60).label, "Great");
-  assert.equal(Logic.pendulumQuality(75).label, "Good");
+  assert.equal(Logic.pendulumQuality(80).label, "Good");
   assert.equal(Logic.pendulumQuality(95).first, false);
 });
 
 test("capture pity guarantees eventually", () => {
-  assert.equal(Logic.captureRoll("unique", 29, 0.99).caught, true);
+  assert.equal(Logic.captureRoll("unique", 19, 0.99).caught, true);
   assert.equal(Logic.captureRoll("unique", 0, 0.99).caught, false);
   assert.equal(Logic.captureRoll("common", 0, 0.1).caught, true);
 });
@@ -35,5 +35,5 @@ test("formations stack", () => {
 
 test("boss enemy is tankier", () => {
   const normal = Logic.enemyStats(mon, 20, false), boss = Logic.enemyStats(mon, 20, true);
-  assert.equal(boss.hp, normal.hp * 3);
+  assert.equal(boss.hp, Math.round(normal.hp * 2.2));
 });

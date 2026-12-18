@@ -1,0 +1,24 @@
+name: Monster art contribution
+description: Claim a monster and contribute its three forms
+title: "Art: <monster name>"
+labels: ["art"]
+body:
+  - type: input
+    id: monster
+    attributes:
+      label: Monster name
+      description: Exact name from the in-game Collection
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: License for your art
+      options: ["CC0-1.0", "CC-BY-4.0"]
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Your take on this monster
+      description: A sentence or two. Original art only, no traced or recolored game sprites.

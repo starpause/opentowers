@@ -2,8 +2,8 @@
    Placeholder art outside this scope is never cached or redistributed.
    Network-first so a new deploy reaches installed players on next load,
    with the cache as the offline fallback. */
-const CACHE = "opentowers-v2";
-const SHELL = ["./", "index.html", "styles.css", "app.js", "logic.js",
+const CACHE = "opentowers-v3";
+const SHELL = ["./", "index.html", "styles.css", "app.js", "logic.js", "art.js",
   "data/roster.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

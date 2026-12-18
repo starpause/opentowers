@@ -33,3 +33,11 @@ python3 tools/validate_pack.py packs/your-monster
 
 By submitting you license the art under the license in your pack and
 agree to be credited in-game by the name in `monster.json`.
+
+## Claim a monster
+
+Open an "Art" issue naming the monster you want to draw so two people do
+not draw the same one, then send a pull request with your pack. Every
+monster in the Collection is currently generated placeholder art, so the
+whole roster is open. Girl monsters, dragons, slimes, robots: all of it
+needs real art, and accepted packs ship in the game for every player.

@@ -36,19 +36,28 @@
         <h2>Towers</h2>
         <label>Tower <select id="towerSel"></select></label>
         <div id="floors"></div>
+        <p class="small"><b>How to play:</b> 1. A battle starts automatically on your next floor.
+        2. Stop the pendulum in the green to attack. 3. Win to earn coins, XP, and a chance
+        at the monster's capture coin. Party heals fully after every battle.</p>
         <p class="small">30 floors per tower, boss every 10th. Clear floors in order,
         replay any cleared floor to farm its capture coin. Pity guarantees a coin
         after enough wins, shown per monster in Collection.</p>
+        <p class="small">🎨 <b>Monster art is placeholder and needs you.</b> Every portrait here is
+        generated placeholder art. Draw a monster, send a
+        <a href="https://github.com/starpause/opentowers/blob/main/CONTRIBUTING_ART.md">pull request</a>,
+        and your art becomes the monster everyone captures. Original art only, CC0 or CC-BY.</p>
       </div>
       <div class="card">
         <h2 id="battleTitle">Choose a floor</h2>
         <div id="enemy"></div>
         <div class="party" id="partyArt"></div>
         <p id="formationLine" class="small"></p>
-        <div id="bar" role="img" aria-label="Pendulum timing bar, green center is the sweet spot"><div id="needle"></div></div>
-        <button id="attackBtn" disabled>Attack (stop the pendulum)</button>
+        <div id="result"></div>
+        <div id="bar" role="button" aria-label="Pendulum timing bar, tap to attack when the needle is in the green"><div id="needle"></div></div>
+        <button id="attackBtn" disabled>⚔ Attack!</button>
+        <p class="small" style="text-align:center">Tap Attack, tap the bar, or press Space when the needle crosses the green. Green = strike first and hard. Red = enemy hits first.</p>
         <button id="potionBtn">Use HP potion</button>
-        <button id="restBtn">Rest party (20 coins)</button>
+        <button id="restBtn">Rest party (free)</button>
         <div id="log" aria-live="polite"></div>
       </div>
     </div>
@@ -113,6 +122,10 @@
   <section id="tab-packs" class="tab" hidden>
     <div class="card">
       <h2>Contribute a monster</h2>
+      <p class="small">🎨 <b>Replace the placeholder art.</b> Pick any monster in the Collection,
+      draw its three forms, and open a pull request with your pack:
+      <a href="https://github.com/starpause/opentowers">github.com/starpause/opentowers</a>.
+      Accepted art ships in the game for every player.</p>
       <p class="small">Import a contributor pack: select its <code>monster.json</code>
       plus <code>form1.png</code>, <code>form2.png</code>, <code>form3.png</code> together.
       Original art only, CC0 or CC-BY. See CONTRIBUTING_ART.md in the repo.
@@ -130,6 +143,7 @@
 </main>
 <script src="data/roster.js"></script>
 <script src="logic.js"></script>
+<script src="art.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
