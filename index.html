@@ -2,145 +2,129 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>OpenTowers</title>
 <meta name="description" content="Offline-first open-source monster tower game. No gacha, no timers, no server.">
-<meta name="theme-color" content="#221a38">
+<meta name="theme-color" content="#1b1035">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
-  <header>
-    <h1>OpenTowers</h1>
-    <p id="status" aria-live="polite">Loading…</p>
-    <p>
-      <button id="installBtn" hidden>Install app</button>
-      <span id="netBadge" class="badge"></span>
-    </p>
-    <nav id="tabs">
-      <button data-tab="battle" class="sel">Battle</button>
-      <button data-tab="party">Party</button>
-      <button data-tab="collection">Collection</button>
-      <button data-tab="mix">Mix lab</button>
-      <button data-tab="field">Field</button>
-      <button data-tab="packs">Packs &amp; save</button>
-    </nav>
-  </header>
-
-  <section id="tab-battle" class="tab">
-    <div class="grid">
-      <div class="card">
-        <h2>Towers</h2>
-        <label>Tower <select id="towerSel"></select></label>
-        <div id="floors"></div>
-        <p class="small"><b>How to play:</b> 1. A battle starts automatically on your next floor.
-        2. Stop the pendulum in the green to attack. 3. Win to earn coins, XP, and a chance
-        at the monster's capture coin. Party heals fully after every battle.</p>
-        <p class="small">30 floors per tower, boss every 10th. Clear floors in order,
-        replay any cleared floor to farm its capture coin. Pity guarantees a coin
-        after enough wins, shown per monster in Collection.</p>
-        <p class="small">🎨 <b>Monster art is placeholder and needs you.</b> Every portrait here is
-        generated placeholder art. Draw a monster, send a
-        <a href="https://github.com/starpause/opentowers/blob/main/CONTRIBUTING_ART.md">pull request</a>,
-        and your art becomes the monster everyone captures. Original art only, CC0 or CC-BY.</p>
-      </div>
-      <div class="card">
-        <h2 id="battleTitle">Choose a floor</h2>
-        <div id="enemy"></div>
-        <div class="party" id="partyArt"></div>
-        <p id="formationLine" class="small"></p>
-        <div id="result"></div>
-        <div id="bar" role="button" aria-label="Pendulum timing bar, tap to attack when the needle is in the green"><div id="needle"></div></div>
-        <button id="attackBtn" disabled>⚔ Attack!</button>
-        <p class="small" style="text-align:center">Tap Attack, tap the bar, or press Space when the needle crosses the green. Green = strike first and hard. Red = enemy hits first.</p>
-        <button id="potionBtn">Use HP potion</button>
-        <button id="restBtn">Rest party (free)</button>
-        <div id="log" aria-live="polite"></div>
-      </div>
+<div id="phone">
+  <header id="hud">
+    <div id="logo">🗼 OpenTowers</div>
+    <div id="currencies">
+      <span class="pill">🪙 <b id="coinPill">0</b></span>
+      <span class="pill">💎 <b id="stonePill">0</b></span>
+      <span class="pill">🧪 <b id="potionPill">0</b></span>
     </div>
-  </section>
+    <button id="installBtn" hidden>Install</button>
+    <span id="netBadge" hidden></span>
+  </header>
+  <div id="status" hidden></div>
 
-  <section id="tab-party" class="tab" hidden>
-    <div class="card">
-      <h2>Party</h2>
-      <p class="small">Three primary monsters fight. Each can have a support monster
-      behind it granting +10% of its stats. Tap a slot to clear it, then tap a
-      monster below to assign it to the first empty slot of the chosen kind.</p>
+  <main id="screens">
+    <section id="tab-battle" class="tab">
+      <div id="scene">
+        <div id="sceneBg"></div>
+        <div id="battleTop">
+          <div id="battleTitle">Floor 1</div>
+          <div id="streak"></div>
+        </div>
+        <div id="enemy"></div>
+        <div id="floaters"></div>
+        <div id="toast"></div>
+        <div id="partyRow">
+          <div class="party" id="partyArt"></div>
+          <div id="formationLine"></div>
+        </div>
+      </div>
+      <div id="controls">
+        <div id="bar" role="button" aria-label="Pendulum timing bar, tap to attack in the green"><div id="needle"></div></div>
+        <div id="attackRow">
+          <button id="potionBtn" class="sideBtn" title="Use HP potion">🧪<span>Potion</span></button>
+          <button id="attackBtn" disabled>⚔ ATTACK</button>
+          <button id="restBtn" class="sideBtn" title="Rest party, free">💤<span>Rest</span></button>
+        </div>
+      </div>
+      <div id="result"></div>
+      <div id="log" hidden></div>
+    </section>
+
+    <section id="tab-tower" class="tab scroll" hidden>
+      <h2>🗼 Tower Map</h2>
+      <label class="picker">Tower <select id="towerSel"></select></label>
+      <div id="floors"></div>
+      <p class="small">Boss every 10th floor ★. Replay cleared floors to farm capture coins. Party heals after every battle, no energy, no waiting.</p>
+      <p class="small">🎨 <b>Monster art is placeholder and needs you.</b> Draw a monster, send a
+      <a href="https://github.com/starpause/opentowers/blob/main/CONTRIBUTING_ART.md">pull request</a>,
+      and your art becomes the monster everyone captures. Original art only, CC0 or CC-BY.</p>
+    </section>
+
+    <section id="tab-party" class="tab scroll" hidden>
+      <h2>👥 Party</h2>
+      <p class="small">Three primaries fight, each with a support behind it granting +10% stats. Tap a slot to clear it, then tap a monster to assign.</p>
       <p>Assign to:
-        <button id="assignPrimary" class="sel">Primary</button>
-        <button id="assignSupport">Support</button>
+        <button id="assignPrimary" class="sel chip">Primary</button>
+        <button id="assignSupport" class="chip">Support</button>
       </p>
       <div id="slots"></div>
       <h3>Your monsters</h3>
       <div id="owned"></div>
-    </div>
-  </section>
+    </section>
 
-  <section id="tab-collection" class="tab" hidden>
-    <div class="card">
-      <h2>Collection</h2>
-      <p>
-        <input id="search" type="search" placeholder="Search name, species, attribute…">
+    <section id="tab-collection" class="tab scroll" hidden>
+      <h2>📖 Collection <span id="collCount"></span></h2>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search…">
         <select id="rarityFilter">
-          <option value="">All rarities</option><option>common</option><option>uncommon</option>
+          <option value="">All</option><option>common</option><option>uncommon</option>
           <option>rare</option><option>legend</option><option>unique</option>
         </select>
-        <label><input type="checkbox" id="ownedOnly"> Owned only</label>
-      </p>
+        <label class="small"><input type="checkbox" id="ownedOnly"> Owned</label>
+      </div>
       <div id="collection"></div>
-    </div>
-  </section>
+    </section>
 
-  <section id="tab-mix" class="tab" hidden>
-    <div class="card">
-      <h2>Mix lab</h2>
-      <p class="small">Recipes from the original games. Ingredients are not consumed;
-      mixing costs 50 coins and the result joins at level 5. Recipes whose
-      ingredients are not in the roster yet wait for contributor equivalents.</p>
+    <section id="tab-mix" class="tab scroll" hidden>
+      <h2>🧬 Mix Lab</h2>
+      <p class="small">Mix two owned monsters into a new one for 50 coins. Ingredients are not consumed.</p>
       <div id="mixList"></div>
-    </div>
-  </section>
+    </section>
 
-  <section id="tab-field" class="tab" hidden>
-    <div class="card">
-      <h2>Field</h2>
-      <p class="small">Harvest evolution stones. No energy, no waiting: each run
-      costs 10 coins and yields 1 to 3 stones, sometimes a potion.</p>
-      <button id="fieldBtn">Harvest stones (10 coins)</button>
-      <div id="fieldLog"></div>
-      <h3>Evolution</h3>
-      <p class="small">Form 2 at level 10 (200 coins, 3 stones), form 3 at level 25
-      (800 coins, 10 stones). Rebirth at form 3 level 30 resets to level 1 with
-      +20% stats per rebirth, so early favorites stay viable. Evolve and rebirth
-      buttons are on each monster in the Party tab.</p>
-    </div>
-  </section>
-
-  <section id="tab-packs" class="tab" hidden>
-    <div class="card">
-      <h2>Contribute a monster</h2>
-      <p class="small">🎨 <b>Replace the placeholder art.</b> Pick any monster in the Collection,
-      draw its three forms, and open a pull request with your pack:
+    <section id="tab-more" class="tab scroll" hidden>
+      <h2>⛏ Field</h2>
+      <p class="small">Harvest evolution stones. 10 coins, 1 to 3 stones, no waiting.</p>
+      <button id="fieldBtn" class="bigBtn">Harvest stones (10 🪙)</button>
+      <div id="fieldLog" class="small"></div>
+      <h2>🎨 Contribute art</h2>
+      <p class="small">Pick any monster in the Collection, draw its three forms, open a pull request:
       <a href="https://github.com/starpause/opentowers">github.com/starpause/opentowers</a>.
-      Accepted art ships in the game for every player.</p>
-      <p class="small">Import a contributor pack: select its <code>monster.json</code>
-      plus <code>form1.png</code>, <code>form2.png</code>, <code>form3.png</code> together.
-      Original art only, CC0 or CC-BY. See CONTRIBUTING_ART.md in the repo.
-      Imported monsters are stored locally in IndexedDB and join your collection.</p>
+      Accepted art ships for every player.</p>
+      <p class="small">Or import a pack locally: select <code>monster.json</code> plus
+      <code>form1/2/3.png</code> together. Original art, CC0 or CC-BY.</p>
       <input id="packInput" type="file" multiple accept=".json,image/png,image/jpeg,image/webp">
-      <div id="packLog"></div>
-      <h2>Save</h2>
-      <p class="small">Save lives in IndexedDB on this device. Export regularly;
-      import restores on any device. No account, no server.</p>
-      <button id="exportBtn">Export save JSON</button>
-      <label class="buttonlike">Import save <input id="importInput" type="file" accept=".json" hidden></label>
-      <button id="resetBtn">Reset save</button>
-    </div>
-  </section>
-</main>
+      <div id="packLog" class="small"></div>
+      <h2>💾 Save</h2>
+      <p class="small">Save lives on this device. Export regularly, import anywhere. No account, no server.</p>
+      <button id="exportBtn" class="chip">Export save</button>
+      <label class="buttonlike chip">Import save <input id="importInput" type="file" accept=".json" hidden></label>
+      <button id="resetBtn" class="chip danger">Reset save</button>
+      <p class="small" id="progressLine"></p>
+    </section>
+  </main>
+
+  <nav id="tabs">
+    <button data-tab="battle" class="sel"><span>⚔️</span>Battle</button>
+    <button data-tab="tower"><span>🗼</span>Tower</button>
+    <button data-tab="party"><span>👥</span>Party</button>
+    <button data-tab="collection"><span>📖</span>Collect</button>
+    <button data-tab="mix"><span>🧬</span>Mix</button>
+    <button data-tab="more"><span>🎨</span>More</button>
+  </nav>
+</div>
 <script src="data/roster.js"></script>
 <script src="logic.js"></script>
 <script src="art.js"></script>

@@ -111,14 +111,33 @@ function artHTML(m, form, label) {
   if (m.forms && m.forms[form]) inner = `<img class="single" src="${m.forms[form]}" alt="">`;
   else if (m.sheet) inner = `<img src="${esc(encodeURI(m.sheet))}" style="left:${-form * 100}%" onerror="this.outerHTML=window.__ph(this.dataset.mid,${form})" data-mid="${esc(m.id)}" alt="">`;
   else inner = PlaceholderArt.portrait(m, form);
-  return `<div class="art">${inner}<div class="label">${esc(label || m.name)}</div></div>`;
+  return `<div class="art r-${esc(m.rarity || "common")}">${inner}<div class="label">${esc(label || m.name)}</div></div>`;
 }
 window.__ph = (id, form) => PlaceholderArt.portrait(byId[id], form);
-function log(t) { $("log").textContent = t + "\n" + $("log").textContent; }
+function log(t) {
+  $("log").textContent = t + "\n" + $("log").textContent;
+  const toast = $("toast"); if (toast) toast.textContent = t;
+}
+const STARS = { common: 1, uncommon: 2, rare: 3, legend: 4, unique: 5 };
+function stars(rarity) { return "★".repeat(STARS[rarity] || 1); }
+function floater(text, cls) {
+  const el = document.createElement("div");
+  el.className = "floater " + (cls || ""); el.textContent = text;
+  el.style.left = (38 + Math.random() * 24) + "%";
+  $("floaters").appendChild(el);
+  setTimeout(() => el.remove(), 1050);
+}
 function renderStatus() {
+  $("coinPill").textContent = S.coins;
+  $("stonePill").textContent = S.stones;
+  $("potionPill").textContent = S.potions;
   $("status").textContent =
     `Coins ${S.coins} · Stones ${S.stones} · Potions ${S.potions} · ` +
     `Monsters ${Object.keys(S.owned).length}/${ROSTER.length} · Floors unlocked ${S.unlocked}/${TOWERS.length * FLOORS}`;
+  const cc = $("collCount");
+  if (cc) cc.textContent = `${Object.keys(S.owned).length}/${ROSTER.length}`;
+  const pl = $("progressLine");
+  if (pl) pl.textContent = `Monsters ${Object.keys(S.owned).length}/${ROSTER.length} · Floors unlocked ${S.unlocked}/${TOWERS.length * FLOORS}`;
 }
 function formationLine() {
   const names = S.party.map(id => byId[id].name), attrs = S.party.map(id => byId[id].attribute);
@@ -148,17 +167,20 @@ function renderTowers() {
   const ti = +sel.value;
   $("floors").innerHTML = Array.from({ length: FLOORS }, (_, f) => {
     const n = ti * FLOORS + f + 1;
-    return `<button ${n > S.unlocked ? "disabled" : ""} data-floor="${f + 1}">${f + 1}${(f + 1) % 10 === 0 ? "★" : ""}</button>`;
+    const enemy = byId[TOWERS[ti].pool[f % TOWERS[ti].pool.length]];
+    const cls = n === S.unlocked ? "current" : n < S.unlocked ? "done" : "";
+    const icon = (f + 1) % 10 === 0 ? "👑" : n < S.unlocked ? "✅" : n === S.unlocked ? "⚔️" : "🔒";
+    return `<button class="${cls}" ${n > S.unlocked ? "disabled" : ""} data-floor="${f + 1}">${icon} Floor ${f + 1}${(f + 1) % 10 === 0 ? " BOSS" : ""}<span class="fmeta">${esc(enemy.name)} ${stars(enemy.rarity)}</span></button>`;
   }).join("");
   $("floors").querySelectorAll("button").forEach(b =>
-    b.onclick = () => startBattle(ti, +b.dataset.floor));
+    b.onclick = () => { showTab("battle"); startBattle(ti, +b.dataset.floor); });
 }
 function renderPartyArt() {
   $("partyArt").innerHTML = S.party.map(id => {
     const st = monStats(id), cur = Math.max(0, Math.round(S.hp[id] ?? st.hp));
     return `<div class="partyMon">${artHTML(byId[id], ownedRec(id).form)}
-      <div class="hpbar small"><div style="width:${Math.round(cur / st.hp * 100)}%"></div></div>
-      <div class="small" style="text-align:center">Lv ${ownedRec(id).lvl} · HP ${cur}/${st.hp}</div></div>`;
+      <div class="plabel">${esc(byId[id].name)} Lv${ownedRec(id).lvl}</div>
+      <div class="hpbar"><div style="width:${Math.round(cur / st.hp * 100)}%"></div><span>${cur}/${st.hp}</span></div></div>`;
   }).join("");
   formationLine();
 }
@@ -178,17 +200,19 @@ function startBattle(ti, floor) {
   const st = Logic.enemyStats(byId[ei], lvl, boss);
   B = { ti, floor, ei, ehp: st.hp, emax: st.hp, eatk: st.atk, edef: st.def,
         streak: 0, charged: {}, soulUsed: {} };
-  $("battleTitle").textContent =
-    `${tower.name} Tower, floor ${floor}${boss ? " (boss)" : ""} vs ${byId[ei].name} Lv ${lvl}`;
+  $("battleTitle").textContent = `🗼 ${tower.name} · Floor ${floor}${boss ? " 👑 BOSS" : ""}`;
+  $("streak").textContent = "";
   const cfg = Logic.RARITY[byId[ei].rarity];
-  $("enemy").innerHTML = artHTML(byId[ei], Logic.formForLevel(lvl, byId[ei].rarity)) +
-    `<div class="hpbar"><div id="ehpFill" style="width:100%"></div></div>` +
-    `<p style="text-align:center">Enemy HP <b id="ehp">${B.ehp}</b>/${B.emax} · ATK ${B.eatk} · DEF ${B.edef}` +
-    ` · ${byId[ei].rarity} · capture ${Math.round(cfg.capture * 100)}% (pity ${S.pity[ei] || 0}/${cfg.pity})</p>`;
+  const em = byId[ei];
+  $("enemy").className = "";
+  $("enemy").innerHTML = artHTML(em, Logic.formForLevel(lvl, em.rarity)) +
+    `<div class="nameplate">${esc(em.name)} <span class="stars">${stars(em.rarity)}</span> Lv ${lvl}</div>` +
+    `<div class="hpbar"><div id="ehpFill" style="width:100%"></div><span><b id="ehp">${B.ehp}</b>/${B.emax}</span></div>` +
+    `<div class="enemyMeta">ATK ${B.eatk} · DEF ${B.edef} · ${em.rarity} · 🪙 capture ${Math.round(cfg.capture * 100)}% (pity ${S.pity[ei] || 0}/${cfg.pity})</div>`;
   $("result").innerHTML = "";
   $("attackBtn").disabled = false;
   startNeedle();
-  log(`Encounter: ${byId[ei].name}. Stop the pendulum in the green to strike first and hard.`);
+  log(`Wild ${byId[ei].name} appeared! Stop the pendulum in the green!`);
   renderPartyArt();
 }
 function abilityOf(id, form) { return byId[id].abilities.slice(0, form + 1); }
@@ -221,6 +245,7 @@ function enemyTurn() {
   let d = Logic.damage(B.eatk, monStats(target).def, 1);
   if (abilities.includes("blocking")) d = Math.round(d * 0.6);
   S.hp[target] = (S.hp[target] ?? monStats(target).hp) - d;
+  floater(`-${d}`, "hurt");
   log(`${byId[B.ei].name} hits ${m.name} for ${d}.`);
   if (S.hp[target] <= 0 && abilities.includes("soul") && !B.soulUsed[target]) {
     B.soulUsed[target] = true;
@@ -236,8 +261,11 @@ function lose() {
   const ti = B.ti, floor = B.floor;
   healParty();
   log("Party wiped, but nobody is lost and everyone is healed. Try again or farm an earlier floor.");
-  $("result").innerHTML = `<div class="banner lose">Defeat on floor ${floor}. Party healed, nothing lost.
-    <button id="retryBtn">Retry floor ${floor}</button></div>`;
+  $("result").innerHTML = `<div class="banner lose"><h2>💀 Defeat</h2>
+    <div class="rewards">Floor ${floor} wins this round.<br>Party healed, nothing lost.</div>
+    <button id="retryBtn">⚔ Retry floor ${floor}</button>
+    <button id="mapBtn" class="alt">🗼 Tower map</button></div>`;
+  $("mapBtn").onclick = () => { $("result").innerHTML = ""; showTab("tower"); };
   $("retryBtn").onclick = () => startBattle(ti, floor);
   B = null; save(); renderAll();
 }
@@ -250,14 +278,23 @@ function attack() {
     if (!B) return;
   } else log(`${q.label} timing.`);
   B.streak = q.first ? B.streak + 1 : 0;
+  $("streak").textContent = B.streak > 1 ? `🔥 x${B.streak} streak` : "";
   const mult = q.mult * (1 + B.streak * 0.05);
+  let total = 0;
+  document.querySelectorAll(".partyMon").forEach((el, i) => {
+    el.classList.remove("lunge"); void el.offsetWidth;
+    setTimeout(() => el.classList.add("lunge"), i * 110);
+  });
   for (const id of S.party) {
     if ((S.hp[id] ?? monStats(id).hp) <= 0) continue;
     const d = partyDamage(id, mult);
-    B.ehp -= d;
+    B.ehp -= d; total += d;
     log(`${byId[id].name} hits for ${d}.`);
     if (B.ehp <= 0) break;
   }
+  const enemyEl = $("enemy");
+  enemyEl.classList.remove("hit"); void enemyEl.offsetWidth; enemyEl.classList.add("hit");
+  floater(q.label === "Perfect" ? `PERFECT -${total}` : `-${total}`, q.label === "Perfect" ? "big" : "");
   const ehpEl = $("ehp"); if (ehpEl) ehpEl.textContent = Math.max(0, B.ehp);
   const fill = $("ehpFill"); if (fill) fill.style.width = Math.max(0, B.ehp / B.emax * 100) + "%";
   if (B.ehp <= 0) return win();
@@ -300,10 +337,14 @@ function win() {
     }
   } else { S.coins += 25; log("Duplicate coin converted to 25 coins."); }
   log(`Victory on floor ${B.floor}. +${coins} coins, +${xp} XP to party.`);
-  const ti = B.ti, floor = B.floor, caught = S.owned[B.ei] && captureMsg;
+  const ti = B.ti, floor = B.floor;
+  const wasCaught = captureMsg.endsWith("captured!");
   healParty();
-  $("result").innerHTML = `<div class="banner win">Victory! +${coins} coins · +${xp} XP${captureMsg ? " · " + captureMsg : ""}
-    <button id="nextBtn">Next floor</button> <button id="replayBtn">Replay floor ${floor}</button></div>`;
+  $("result").innerHTML = `<div class="banner win"><h2>🏆 Victory!</h2>
+    ${wasCaught ? `<div class="captureCard">${artHTML(enemy, 0)}</div><div class="rewards">🪙 <b>${esc(enemy.name)}</b> captured! <span class="stars">${stars(enemy.rarity)}</span></div>` : ""}
+    <div class="rewards">+${coins} 🪙 · +${xp} XP${captureMsg && !wasCaught ? "<br>" + captureMsg : ""}</div>
+    <button id="nextBtn">▶ Next floor</button>
+    <button id="replayBtn" class="alt">Replay floor ${floor}</button></div>`;
   $("nextBtn").onclick = nextFloor;
   $("replayBtn").onclick = () => startBattle(ti, floor);
   B = null; save(); renderAll();
@@ -382,7 +423,7 @@ function renderCollection() {
     (!q || (m.name + " " + m.species + " " + m.attribute + " " + m.section).toLowerCase().includes(q)));
   $("collection").innerHTML = `<p class="small">${list.length} shown</p>` + list.slice(0, 300).map(m => {
     const owned = S.owned[m.id], cfg = Logic.RARITY[m.rarity];
-    return `<div class="mon ${owned ? "" : "unowned"}">${artHTML(m, owned ? owned.form : 0)}
+    return `<div class="mon r-${m.rarity} ${owned ? "" : "unowned"}">${artHTML(m, owned ? owned.form : 0)}
       <b>${esc(m.name)}</b><br><span class="small">${m.rarity} · ${m.attribute} · ${m.species}<br>
       ${esc(m.game)} · ${esc(m.section)}<br>
       ${owned ? `Owned · Lv ${owned.lvl} · Form ${owned.form + 1}/3`
@@ -440,11 +481,12 @@ document.addEventListener("keydown", e => {
 });
 
 /* ---------- Tabs ---------- */
-$("tabs").querySelectorAll("button").forEach(b => b.onclick = () => {
-  $("tabs").querySelectorAll("button").forEach(x => x.classList.toggle("sel", x === b));
-  document.querySelectorAll(".tab").forEach(t => t.hidden = t.id !== "tab-" + b.dataset.tab);
+function showTab(name) {
+  $("tabs").querySelectorAll("button").forEach(x => x.classList.toggle("sel", x.dataset.tab === name));
+  document.querySelectorAll(".tab").forEach(t => t.hidden = t.id !== "tab-" + name);
   renderAll();
-});
+}
+$("tabs").querySelectorAll("button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
 $("assignPrimary").onclick = () => { assignMode = "primary"; $("assignPrimary").classList.add("sel"); $("assignSupport").classList.remove("sel"); };
 $("assignSupport").onclick = () => { assignMode = "support"; $("assignSupport").classList.add("sel"); $("assignPrimary").classList.remove("sel"); };
 ["search", "rarityFilter", "ownedOnly"].forEach(id => $(id).addEventListener("input", renderCollection));
