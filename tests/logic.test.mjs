@@ -61,3 +61,24 @@ test("slider patterns move differently and stay in range", () => {
     }
   assert.notEqual(Logic.patternPosition("steady", 0.125), Logic.patternPosition("pendulum", 0.125));
 });
+
+test("slider bars are asymmetric with wandering dead zones", () => {
+  let asymmetric = 0;
+  for (const name of ["Thief","Brownie","Dragonute","Mermaid","Zombie","Bahamut","Cat Woman","Slime"]) {
+    const s = Logic.sliderFor(name, "rare", 2, false);
+    const widths = s.zones.map(z => Math.round((z.to - z.from) * 10));
+    if (new Set(widths).size > 4) asymmetric++;
+    const kinds = s.zones.map(z => z.kind);
+    for (let i = 1; i < kinds.length; i++)
+      assert.ok(!(kinds[i - 1] === "good" && kinds[i] === "miss"), name + " orange touches red");
+    assert.ok(s.zones[0].from === 0 && s.zones[s.zones.length - 1].to === 100);
+  }
+  assert.ok(asymmetric >= 6);
+});
+
+test("urgency multiplier decays from 2x to 1x", () => {
+  assert.equal(Logic.urgencyMult(0), 2);
+  assert.ok(Math.abs(Logic.urgencyMult(6000) - 1.5) < 0.001);
+  assert.equal(Logic.urgencyMult(12000), 1);
+  assert.equal(Logic.urgencyMult(60000), 1);
+});

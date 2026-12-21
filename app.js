@@ -157,6 +157,13 @@ function tick(ts) {
   needle = slider ? Logic.patternPosition(slider.pattern.id, phase)
                   : 50 + 50 * Math.sin(phase * Math.PI * 2 - Math.PI / 2);
   $("needle").style.left = `calc(${needle}% - 4px)`;
+  if (B && B.roundStart) {
+    const u = Logic.urgencyMult(ts - B.roundStart);
+    const el = $("urgencyLine");
+    el.textContent = `⚡ Damage x${u.toFixed(2)}${u > 1.05 ? " — strike fast!" : ""}`;
+    el.classList.toggle("hot", u > 1.5);
+    el.style.opacity = 0.55 + (u - 1) * 0.45;
+  }
   raf = requestAnimationFrame(tick);
 }
 const ENV_BY_ATTR = { dark: "dungeon", holy: "sky", light: "sky", earth: "forest",
@@ -213,7 +220,8 @@ function startBattle(ti, floor) {
   const st = Logic.enemyStats(byId[ei], lvl, boss);
   B = { ti, floor, ei, ehp: st.hp, emax: st.hp, eatk: st.atk, edef: st.def,
         streak: 0, charged: {}, soulUsed: {},
-        slider: Logic.sliderFor(byId[ei].name + ti + floor, byId[ei].rarity, ti, boss) };
+        slider: Logic.sliderFor(byId[ei].name + ti + floor, byId[ei].rarity, ti, boss),
+        roundStart: performance.now() };
   const env = ENV_BY_ATTR[byId[ei].attribute] || ["dungeon", "forest", "sky", "volcano"][ti % 4];
   $("sceneBg").style.backgroundImage =
     `linear-gradient(180deg,#120a2866,#120a2822 40%,#120a28cc),url("assets/env-${env}.webp")`;
@@ -297,7 +305,10 @@ function attack() {
   } else log(`${q.label} timing.`);
   B.streak = q.first ? B.streak + 1 : 0;
   $("streak").textContent = B.streak > 1 ? `🔥 x${B.streak} streak` : "";
-  const mult = q.mult * (1 + B.streak * 0.05);
+  const urgency = Logic.urgencyMult(performance.now() - B.roundStart);
+  const mult = q.mult * (1 + B.streak * 0.05) * urgency;
+  log(`Urgency bonus x${urgency.toFixed(2)}.`);
+  B.roundStart = performance.now();
   let total = 0;
   document.querySelectorAll(".partyMon").forEach((el, i) => {
     el.classList.remove("lunge"); void el.offsetWidth;

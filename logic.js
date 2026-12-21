@@ -76,29 +76,60 @@
   ];
   function sliderFor(seed, rarity, towerIndex, boss) {
     const h = hashStr(String(seed));
+    // Seeded RNG so each monster has its own stable, asymmetric bar.
+    let state = h || 1;
+    const rand = () => { state = (Math.imul(state, 1103515245) + 12345) & 0x7fffffff; return state / 0x7fffffff; };
+    const range = (lo, hi) => lo + rand() * (hi - lo);
     const rank = RARITY_RANK[rarity] ?? 0;
-    const center = 30 + (h % 41);                       // sweet spot 30..70, rarely dead center
-    let green = [17, 14, 11, 8, 6][rank];               // crazier monster, smaller green
-    if (boss) green = Math.max(4, Math.round(green * 0.8));
-    const yellow = 10 - rank;                            // flanks shrink too
-    const orange = 9;
-    const grey = 4 + rank * 2;                           // dead gap: orange never touches red
+    let green = [17, 14, 11, 8, 6][rank] * range(0.7, 1.35);
+    if (boss) green *= 0.8;
+    green = Math.max(3.5, green);
+    // Each side rolls its own flank widths: nothing is symmetrical.
+    const side = () => ({
+      yellow: Math.max(3, (10 - rank) * range(0.45, 1.6)),
+      orange: range(4, 14),
+      grey: range(2, 6 + rank * 3),                      // dead gap, orange never touches red
+    });
+    const L = side(), R = side();
+    // Fit the whole layout on the bar, leaving at least a sliver of red each side.
+    const lTotal = L.yellow + L.orange + L.grey, rTotal = R.yellow + R.orange + R.grey;
+    const lo = lTotal + green / 2 + 3, hi = 100 - rTotal - green / 2 - 3;
+    const center = lo < hi ? range(lo, hi) : 50;
     const zones = [];
-    const seg = (from, to, kind) => { if (to > from) zones.push({ from: Math.max(0, from), to: Math.min(100, to), kind }); };
-    seg(0, center - green / 2 - yellow - orange - grey, "miss");
-    seg(center - green / 2 - yellow - orange - grey, center - green / 2 - yellow - orange, "weak");
-    seg(center - green / 2 - yellow - orange, center - green / 2 - yellow, "good");
-    seg(center - green / 2 - yellow, center - green / 2, "great");
-    seg(center - green / 2, center + green / 2, "perfect");
-    seg(center + green / 2, center + green / 2 + yellow, "great");
-    seg(center + green / 2 + yellow, center + green / 2 + yellow + orange, "good");
-    seg(center + green / 2 + yellow + orange, center + green / 2 + yellow + orange + grey, "weak");
-    seg(center + green / 2 + yellow + orange + grey, 100, "miss");
-    // Pattern pool widens with rarity: commons swing simple, uniques get weird.
+    const seg = (from, to, kind) => { from = Math.max(0, from); to = Math.min(100, to); if (to > from) zones.push({ from, to, kind }); };
+    const lGreen = center - green / 2, rGreen = center + green / 2;
+    seg(0, lGreen - L.yellow - L.orange - L.grey, "miss");
+    seg(lGreen - L.yellow - L.orange - L.grey, lGreen - L.yellow - L.orange, "weak");
+    seg(lGreen - L.yellow - L.orange, lGreen - L.yellow, "good");
+    seg(lGreen - L.yellow, lGreen, "great");
+    seg(lGreen, rGreen, "perfect");
+    seg(rGreen, rGreen + R.yellow, "great");
+    seg(rGreen + R.yellow, rGreen + R.yellow + R.orange, "good");
+    seg(rGreen + R.yellow + R.orange, rGreen + R.yellow + R.orange + R.grey, "weak");
+    seg(rGreen + R.yellow + R.orange + R.grey, 100, "miss");
+    // Extra dead-zone islands dropped into the red, count and place vary per monster.
+    const islands = Math.floor(rand() * (2 + rank));
+    for (let i = 0; i < islands; i++) {
+      const missSegs = zones.filter(z => z.kind === "miss" && z.to - z.from > 9);
+      if (!missSegs.length) break;
+      const host = missSegs[Math.floor(rand() * missSegs.length)];
+      const w = Math.min(range(3, 8), host.to - host.from - 6);
+      if (w < 2) break;
+      const at = range(host.from + 2, host.to - w - 2);
+      const idx = zones.indexOf(host);
+      zones.splice(idx, 1,
+        { from: host.from, to: at, kind: "miss" },
+        { from: at, to: at + w, kind: "weak" },
+        { from: at + w, to: host.to, kind: "miss" });
+    }
     const pool = PATTERNS.slice(0, Math.min(PATTERNS.length, 2 + rank + (boss ? 1 : 0)));
-    const pattern = pool[(h >> 5) % pool.length];
-    const period = Math.max(1500, 3000 - rank * 280 - (towerIndex || 0) * 35 - (boss ? 250 : 0));
-    return { center, green, zones, pattern, period, rank };
+    const pattern = pool[Math.floor(rand() * pool.length)];
+    const period = Math.max(1500, 3000 - rank * 280 - (towerIndex || 0) * 35 - (boss ? 250 : 0)) * range(0.85, 1.15);
+    return { center: Math.round(center), green: Math.round(green * 10) / 10, zones, pattern, period: Math.round(period), rank };
+  }
+  // Urgency multiplier: strike fast for up to 2x, decays to 1x over 12s of watching.
+  function urgencyMult(elapsedMs) {
+    return 1 + Math.max(0, 1 - elapsedMs / 12000);
   }
   function patternPosition(patternId, phase) { // phase 0..1 over one full cycle, returns 0..100
     const t = phase % 1;
@@ -156,7 +187,7 @@
   function xpForLevel(level) { return level * 40; }
 
   const api = { RARITY, RECIPES, FORMATIONS, PATTERNS, formForLevel, stats, enemyStats,
-    pendulumQuality, sliderFor, patternPosition, sliderQuality, damage, captureRoll, activeFormations, formationMults, evolveCost, xpForLevel };
+    pendulumQuality, sliderFor, patternPosition, sliderQuality, urgencyMult, damage, captureRoll, activeFormations, formationMults, evolveCost, xpForLevel };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Logic = api;
 })(typeof window !== "undefined" ? window : globalThis);

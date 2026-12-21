@@ -157,3 +157,8 @@ button:disabled{opacity:.4;cursor:default}
   background:linear-gradient(180deg,#ff7ad9,#8b3fd9);cursor:pointer;margin:6px 0}
 #mixList>div{background:#241647;border:2px solid #4a357e;border-radius:14px;padding:12px;margin:8px 0;font-weight:700}
 #mixList button{float:right;background:#e04bb0;color:#fff;border:0;border-radius:99px;padding:8px 14px;font-weight:800;cursor:pointer}
+
+#urgencyLine{text-align:center;font-weight:900;font-size:1.15em;color:#ffd94d;margin:2px 0 7px;
+  text-shadow:0 2px 4px #000;transition:color .3s}
+#urgencyLine.hot{color:#ff8a3d;animation:pulse .5s ease-in-out infinite alternate}
+@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.07)}}
