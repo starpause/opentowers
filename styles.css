@@ -33,19 +33,18 @@ code{background:#0f0a24;padding:1px 5px;border-radius:5px}
 /* battle scene */
 #tab-battle{background:#170e33}
 #scene{flex:1;position:relative;display:flex;flex-direction:column;overflow:hidden}
-#sceneBg{position:absolute;inset:0;
-  background:
-    radial-gradient(340px 200px at 50% 18%,#ffffff33,transparent 70%),
-    linear-gradient(180deg,#3a1e6e 0%,#5b2a8a 34%,#2c1a56 62%,#1a0f38 100%);}
-#sceneBg::before{content:"";position:absolute;inset:auto 0 0;height:34%;
-  background:radial-gradient(ellipse 90% 100% at 50% 115%,#7a4bd8 0%,#3a2370 55%,transparent 72%);}
+#sceneBg{position:absolute;inset:0;background-size:cover;background-position:center 30%;
+  background-image:linear-gradient(180deg,#120a2866,#120a2822 40%,#120a28cc),url("assets/env-dungeon.webp");
+  transition:background-image .5s}
+#sceneBg::before{content:"";position:absolute;inset:auto 0 0;height:30%;
+  background:radial-gradient(ellipse 90% 100% at 50% 115%,#00000088,transparent 72%);}
 #sceneBg::after{content:"✦ ✧ ✦ ✧ ✦";position:absolute;top:9%;left:0;right:0;text-align:center;
   color:#ffe98a99;letter-spacing:2.2em;font-size:13px}
 #battleTop{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:10px 14px 0}
 #battleTitle{font-weight:900;font-size:1.02em;text-shadow:0 2px 3px #000;background:#0007;border:1.5px solid #ffffff33;border-radius:99px;padding:4px 14px}
 #streak{font-weight:900;color:#ffd94d;text-shadow:0 2px 3px #000}
 #enemy{position:relative;z-index:2;text-align:center;padding-top:2px}
-#enemy .art{width:min(248px,58vw);height:min(260px,34dvh);margin:auto;position:relative;overflow:hidden;
+#enemy .art{width:min(232px,54vw);height:min(244px,32dvh);margin:auto;position:relative;overflow:hidden;
   border-radius:22px;border:3px solid #ffd94d;box-shadow:0 14px 34px #000a,0 0 26px #ffd94d44;
   animation:bob 2.6s ease-in-out infinite}
 #enemy .art.r-legend{border-color:#ffb02e;box-shadow:0 14px 34px #000a,0 0 34px #ffb02e88}
@@ -81,9 +80,11 @@ code{background:#0f0a24;padding:1px 5px;border-radius:5px}
 #formationLine{text-align:center;font-size:.78em;color:#ffd94d;min-height:1.1em;font-weight:700}
 /* controls */
 #controls{padding:8px 14px 12px;background:linear-gradient(180deg,#1b1035,#120a28);border-top:2px solid #4a357e;z-index:5}
-#bar{height:34px;border-radius:12px;position:relative;cursor:pointer;border:2px solid #ffffff44;
-  background:linear-gradient(90deg,#d93a3a 0 30%,#ffd94d 30% 42%,#3ddc84 42% 58%,#ffd94d 58% 70%,#d93a3a 70%);
-  box-shadow:inset 0 3px 8px #0009}
+#bar{height:36px;border-radius:12px;position:relative;cursor:pointer;border:2px solid #ffffff66;
+  background:#d93a3a;overflow:visible;box-shadow:inset 0 3px 8px #0009,0 4px 14px #0008}
+#bar .zone{position:absolute;top:0;bottom:0}
+#bar .zone:first-child{border-radius:10px 0 0 10px}
+#patternLine{text-align:center;font-weight:800;font-size:.85em;color:#ffd94d;margin-bottom:6px;text-shadow:0 1px 3px #000}
 #needle{position:absolute;top:-5px;width:8px;height:42px;background:#fff;border-radius:4px;left:0;
   box-shadow:0 0 10px #fff,0 2px 5px #000}
 #attackRow{display:flex;gap:10px;align-items:stretch;margin-top:10px}

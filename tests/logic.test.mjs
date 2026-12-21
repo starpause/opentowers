@@ -37,3 +37,27 @@ test("boss enemy is tankier", () => {
   const normal = Logic.enemyStats(mon, 20, false), boss = Logic.enemyStats(mon, 20, true);
   assert.equal(boss.hp, Math.round(normal.hp * 2.2));
 });
+
+test("slider zones shrink and shift with rarity, orange never touches red", () => {
+  const common = Logic.sliderFor("Thief", "common", 0, false);
+  const unique = Logic.sliderFor("Bahamut", "unique", 10, true);
+  assert.ok(unique.green < common.green);
+  assert.ok(unique.period < common.period);
+  for (const s of [common, unique]) {
+    const kinds = s.zones.map(z => z.kind);
+    assert.ok(kinds.includes("perfect") && kinds.includes("weak"));
+    for (let i = 1; i < kinds.length; i++)
+      assert.ok(!(kinds[i - 1] === "good" && kinds[i] === "miss"), "orange touches red");
+    assert.equal(Logic.sliderQuality(s, s.center).kind, "perfect");
+    assert.equal(Logic.sliderQuality(s, 0).first, false);
+  }
+});
+
+test("slider patterns move differently and stay in range", () => {
+  for (const p of Logic.PATTERNS)
+    for (let i = 0; i <= 20; i++) {
+      const pos = Logic.patternPosition(p.id, i / 20);
+      assert.ok(pos >= -0.001 && pos <= 100.001, p.id + " out of range " + pos);
+    }
+  assert.notEqual(Logic.patternPosition("steady", 0.125), Logic.patternPosition("pendulum", 0.125));
+});

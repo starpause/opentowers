@@ -7,3 +7,4 @@ opentowers-save.json
 
 # Generated PWA icons (tools/make_icons.py)
 icons/*.png
+assets-src/

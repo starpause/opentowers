@@ -151,10 +151,23 @@ function formationLine() {
 let B = null, needle = 0, raf = null, needleStart = 0;
 function tick(ts) {
   if (!needleStart) needleStart = ts;
-  const phase = ((ts - needleStart) % 2600) / 2600;
-  needle = 50 + 50 * Math.sin(phase * Math.PI * 2 - Math.PI / 2);
-  $("needle").style.left = `calc(${needle}% - 3px)`;
+  const slider = B && B.slider;
+  const period = slider ? slider.period : 2600;
+  const phase = ((ts - needleStart) % period) / period;
+  needle = slider ? Logic.patternPosition(slider.pattern.id, phase)
+                  : 50 + 50 * Math.sin(phase * Math.PI * 2 - Math.PI / 2);
+  $("needle").style.left = `calc(${needle}% - 4px)`;
   raf = requestAnimationFrame(tick);
+}
+const ENV_BY_ATTR = { dark: "dungeon", holy: "sky", light: "sky", earth: "forest",
+  nature: "forest", wind: "forest", fire: "volcano", water: "volcano" };
+function renderSlider(slider) {
+  const colors = { perfect: "#2ee66b", great: "#ffd94d", good: "#ff8a3d", weak: "#5a5470", miss: "#d93a3a" };
+  $("bar").innerHTML = slider.zones.map(z =>
+    `<div class="zone" style="left:${z.from}%;width:${z.to - z.from}%;background:${colors[z.kind]}"></div>`).join("") +
+    `<div id="needle"></div>`;
+  $("patternLine").textContent =
+    `${slider.pattern.icon} ${slider.pattern.label} pattern · sweet spot ${slider.center < 42 ? "left" : slider.center > 58 ? "right" : "center"} · green ${slider.green}%`;
 }
 function startNeedle() { cancelAnimationFrame(raf); needleStart = 0; raf = requestAnimationFrame(tick); }
 function renderTowers() {
@@ -199,7 +212,12 @@ function startBattle(ti, floor) {
   const lvl = Math.max(1, ti * 3 + Math.ceil(floor / 3));
   const st = Logic.enemyStats(byId[ei], lvl, boss);
   B = { ti, floor, ei, ehp: st.hp, emax: st.hp, eatk: st.atk, edef: st.def,
-        streak: 0, charged: {}, soulUsed: {} };
+        streak: 0, charged: {}, soulUsed: {},
+        slider: Logic.sliderFor(byId[ei].name + ti + floor, byId[ei].rarity, ti, boss) };
+  const env = ENV_BY_ATTR[byId[ei].attribute] || ["dungeon", "forest", "sky", "volcano"][ti % 4];
+  $("sceneBg").style.backgroundImage =
+    `linear-gradient(180deg,#120a2866,#120a2822 40%,#120a28cc),url("assets/env-${env}.webp")`;
+  renderSlider(B.slider);
   $("battleTitle").textContent = `🗼 ${tower.name} · Floor ${floor}${boss ? " 👑 BOSS" : ""}`;
   $("streak").textContent = "";
   const cfg = Logic.RARITY[byId[ei].rarity];
@@ -271,7 +289,7 @@ function lose() {
 }
 function attack() {
   if (!B) return;
-  const q = Logic.pendulumQuality(needle);
+  const q = Logic.sliderQuality(B.slider, needle);
   if (!q.first) {
     log(`${q.label} timing, enemy strikes first.`);
     enemyTurn();
@@ -294,7 +312,7 @@ function attack() {
   }
   const enemyEl = $("enemy");
   enemyEl.classList.remove("hit"); void enemyEl.offsetWidth; enemyEl.classList.add("hit");
-  floater(q.label === "Perfect" ? `PERFECT -${total}` : `-${total}`, q.label === "Perfect" ? "big" : "");
+  floater(q.kind === "perfect" ? `PERFECT -${total}` : `${q.label} -${total}`, q.kind === "perfect" ? "big" : "");
   const ehpEl = $("ehp"); if (ehpEl) ehpEl.textContent = Math.max(0, B.ehp);
   const fill = $("ehpFill"); if (fill) fill.style.width = Math.max(0, B.ehp / B.emax * 100) + "%";
   if (B.ehp <= 0) return win();

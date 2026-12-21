@@ -54,6 +54,82 @@
     if (q < 35) return { mult: 1.0, first: true, label: "Good" };
     return { mult: 0.55, first: false, label: "Miss" };
   }
+
+  /* ----- Timing slider: per-monster zones and movement patterns -----
+     Like the original, the speed and placement of the critical zone vary
+     from monster to monster. Crazier monsters get a smaller green zone,
+     a sweet spot away from center, grey dead gaps between orange and red,
+     and stranger cursor movement to learn by pattern recognition. */
+  function hashStr(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return Math.abs(h);
+  }
+  const RARITY_RANK = { common: 0, uncommon: 1, rare: 2, legend: 3, unique: 4 };
+  const PATTERNS = [
+    { id: "pendulum", label: "Pendulum", icon: "🕰️" },
+    { id: "steady", label: "Steady", icon: "➡️" },
+    { id: "surge", label: "Surge", icon: "🌊" },
+    { id: "wave", label: "Double Wave", icon: "〰️" },
+    { id: "stutter", label: "Stutter", icon: "⚡" },
+    { id: "heartbeat", label: "Heartbeat", icon: "💓" },
+  ];
+  function sliderFor(seed, rarity, towerIndex, boss) {
+    const h = hashStr(String(seed));
+    const rank = RARITY_RANK[rarity] ?? 0;
+    const center = 30 + (h % 41);                       // sweet spot 30..70, rarely dead center
+    let green = [17, 14, 11, 8, 6][rank];               // crazier monster, smaller green
+    if (boss) green = Math.max(4, Math.round(green * 0.8));
+    const yellow = 10 - rank;                            // flanks shrink too
+    const orange = 9;
+    const grey = 4 + rank * 2;                           // dead gap: orange never touches red
+    const zones = [];
+    const seg = (from, to, kind) => { if (to > from) zones.push({ from: Math.max(0, from), to: Math.min(100, to), kind }); };
+    seg(0, center - green / 2 - yellow - orange - grey, "miss");
+    seg(center - green / 2 - yellow - orange - grey, center - green / 2 - yellow - orange, "weak");
+    seg(center - green / 2 - yellow - orange, center - green / 2 - yellow, "good");
+    seg(center - green / 2 - yellow, center - green / 2, "great");
+    seg(center - green / 2, center + green / 2, "perfect");
+    seg(center + green / 2, center + green / 2 + yellow, "great");
+    seg(center + green / 2 + yellow, center + green / 2 + yellow + orange, "good");
+    seg(center + green / 2 + yellow + orange, center + green / 2 + yellow + orange + grey, "weak");
+    seg(center + green / 2 + yellow + orange + grey, 100, "miss");
+    // Pattern pool widens with rarity: commons swing simple, uniques get weird.
+    const pool = PATTERNS.slice(0, Math.min(PATTERNS.length, 2 + rank + (boss ? 1 : 0)));
+    const pattern = pool[(h >> 5) % pool.length];
+    const period = Math.max(1500, 3000 - rank * 280 - (towerIndex || 0) * 35 - (boss ? 250 : 0));
+    return { center, green, zones, pattern, period, rank };
+  }
+  function patternPosition(patternId, phase) { // phase 0..1 over one full cycle, returns 0..100
+    const t = phase % 1;
+    const tri = t < 0.5 ? t * 2 : 2 - t * 2;            // 0..1..0
+    switch (patternId) {
+      case "steady": return tri * 100;
+      case "surge": return (tri < 0.5 ? 2 * tri * tri : 1 - Math.pow(-2 * tri + 2, 2) / 2) * 100;
+      case "wave": return 50 + 50 * Math.sin(t * Math.PI * 4 - Math.PI / 2) * (0.55 + 0.45 * Math.sin(t * Math.PI * 2));
+      case "stutter": {
+        const base = 50 + 50 * Math.sin(t * Math.PI * 2 - Math.PI / 2);
+        return Math.round(base / 9) * 9;                 // jumps in steps, pauses between
+      }
+      case "heartbeat": {
+        const s = Math.sin(t * Math.PI * 2 - Math.PI / 2);
+        return 50 + 50 * Math.sign(s) * Math.pow(Math.abs(s), 0.45); // lingers at the edges, darts through center
+      }
+      case "pendulum":
+      default: return 50 + 50 * Math.sin(t * Math.PI * 2 - Math.PI / 2);
+    }
+  }
+  const ZONE_QUALITY = {
+    perfect: { mult: 1.7, first: true, label: "PERFECT" },
+    great:   { mult: 1.3, first: true, label: "Great" },
+    good:    { mult: 1.0, first: true, label: "Good" },
+    weak:    { mult: 0.65, first: false, label: "Weak" },
+    miss:    { mult: 0.4, first: false, label: "MISS" },
+  };
+  function sliderQuality(slider, position) {
+    const zone = slider.zones.find(z => position >= z.from && position <= z.to) || { kind: "miss" };
+    return { ...ZONE_QUALITY[zone.kind], kind: zone.kind };
+  }
   function damage(atk, def, mult, rand) {
     const r = rand === undefined ? Math.random() : rand;
     return Math.max(1, Math.round((atk - def * 0.6) * mult * (0.9 + r * 0.2)));
@@ -79,8 +155,8 @@
   }
   function xpForLevel(level) { return level * 40; }
 
-  const api = { RARITY, RECIPES, FORMATIONS, formForLevel, stats, enemyStats,
-    pendulumQuality, damage, captureRoll, activeFormations, formationMults, evolveCost, xpForLevel };
+  const api = { RARITY, RECIPES, FORMATIONS, PATTERNS, formForLevel, stats, enemyStats,
+    pendulumQuality, sliderFor, patternPosition, sliderQuality, damage, captureRoll, activeFormations, formationMults, evolveCost, xpForLevel };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.Logic = api;
 })(typeof window !== "undefined" ? window : globalThis);
